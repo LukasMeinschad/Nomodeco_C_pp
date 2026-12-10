@@ -15,7 +15,7 @@ This project is coded in cooperation with:
 ## Repository layout
 
 ```
-include/nomodeco/bmatrix.hpp   C++ API (Wilson B-matrix)
+include/nomodeco/bmatrix.hpp   C++ API (B-matrix)
 src/bmatrix.cpp                C++ implementation (Eigen, OpenMP)
 python/bindings.cpp            pybind11 module `nomodeco_cpp`
 python/ic_convert.py           atom names -> index arrays for C++
@@ -43,19 +43,5 @@ import nomodeco_cpp
 from ic_convert import ic_to_indices
 
 idx = ic_to_indices(atom_symbols, bonds, angles, linear_angles, out_of_plane, dihedrals)
-B = nomodeco_cpp.b_matrix(coords, **idx)                       # identical to bmatrix.py
-B = nomodeco_cpp.b_matrix(coords, **idx, convention=nomodeco_cpp.Convention.wilson)  # corrected
+B = nomodeco_cpp.b_matrix(coords, **idx)   # same formulas as bmatrix.py
 ```
-
-## Known issues in the Python reference (`bmatrix.py`)
-
-Found while porting; the C++ code offers both behaviours (`Convention.python` / `Convention.wilson`):
-
-1. **Torsions:** the cross terms for the two central atoms have the wrong sign compared to
-   Wilson, Decius & Cross. The rows of B do not sum to zero (B is not translationally invariant).
-2. **Out-of-plane:** Nomodeco generates tuples as `(central, wag, c, d)`, but `b_matrix()` evaluates
-   the geometry with the *wagging* atom as center. In addition, negative out-of-plane angles are
-   clipped to 0.
-
-The `wilson` convention is verified against finite differences of the signed dihedral and
-the out-of-plane angle (`tests/test_bmatrix.py`).

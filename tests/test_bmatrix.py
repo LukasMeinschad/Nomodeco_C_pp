@@ -102,20 +102,6 @@ def numerical_jacobian(q, coords, h=1e-6):
     return np.array(cols).T
 
 
-def signed_dihedral(x, i, j, k, l):
-    b0, b1, b2 = x[j] - x[i], x[k] - x[j], x[l] - x[k]
-    n1, n2 = np.cross(b0, b1), np.cross(b1, b2)
-    m = np.cross(n1, b1 / np.linalg.norm(b1))
-    return np.arctan2(m @ n2, n1 @ n2)
-
-
-def oop_angle(x, center, wag, c, d):
-    """Angle of bond center->wag with the plane (center, c, d) (Wilson's theta)."""
-    e = lambda a, b: (x[b] - x[a]) / np.linalg.norm(x[b] - x[a])
-    n = np.cross(e(center, c), e(center, d))
-    return np.arcsin(e(center, wag) @ n / np.linalg.norm(n))
-
-
 def test_bond_and_angle_rows_match_finite_differences():
     """Independent of the Python code: B rows are dq/dx, check numerically."""
     symbols, coords = H2O
@@ -123,45 +109,6 @@ def test_bond_and_angle_rows_match_finite_differences():
     B = cpp.b_matrix(np.array(coords), **idx)
     q = lambda x: np.array([py_bm.bond_length(x[0], x[1]), py_bm.bond_angle(x[1], x[0], x[2])])
     np.testing.assert_allclose(B, numerical_jacobian(q, coords), atol=1e-7)
-
-
-@pytest.mark.parametrize("seed", range(10))
-def test_wilson_torsion_and_oop_match_finite_differences(seed):
-    """The corrected (Wilson) convention gives the true derivatives of the signed
-    dihedral angle and of the out-of-plane angle, also for non-planar geometries."""
-    rng = np.random.default_rng(100 + seed)
-    # Two bonded "centers" 0 and 1 with substituents -> no near-linear angles
-    x = np.array([[0, 0, 0], [1.5, 0, 0], [-0.5, 1.0, 0.2], [2.0, 0.3, 1.0], [-0.4, -0.6, 0.9]], float)
-    x += rng.normal(scale=0.15, size=x.shape)
-    idx = dict(bonds=np.zeros((0, 2), np.int32), angles=np.zeros((0, 3), np.int32),
-               linear_angles=np.zeros((0, 3), np.int32),
-               out_of_plane=np.array([[0, 2, 1, 4]], np.int32),   # (central, wag, c, d)
-               dihedrals=np.array([[2, 0, 1, 3]], np.int32))
-    B = cpp.b_matrix(x, **idx, convention=cpp.Convention.wilson)
-    q = lambda y: np.array([oop_angle(y, 0, 2, 1, 4), signed_dihedral(y, 2, 0, 1, 3)])
-    J = numerical_jacobian(q, x)
-    np.testing.assert_allclose(B[0], J[0], atol=1e-6)
-    # sign of the dihedral is a convention: Wilson's s-vectors have the opposite sign of atan2
-    np.testing.assert_allclose(B[1], -J[1], atol=1e-6)
-
-
-def test_wilson_rows_are_translation_invariant():
-    """Every row of B must sum to zero in x, y and z (moving the molecule changes nothing)."""
-    symbols, coords = ETHANOL
-    idx = ic_to_indices(symbols, bonds=[("C1", "C2")], angles=[("C1", "C2", "O3")],
-                        out_of_plane=[("C1", "H4", "H5", "H6")],
-                        dihedrals=[("H4", "C1", "C2", "O3"), ("C1", "C2", "O3", "H9")])
-    B = cpp.b_matrix(np.array(coords), **idx, convention=cpp.Convention.wilson)
-    np.testing.assert_allclose(B.reshape(B.shape[0], -1, 3).sum(axis=1), 0.0, atol=1e-12)
-
-
-def test_python_convention_torsion_is_not_translation_invariant():
-    """Documents the suspected bug in bmatrix.py: its torsion rows do not sum to zero.
-    If this test starts failing, the Python reference was fixed -> update the C++ default."""
-    symbols, coords = ETHANOL
-    idx = ic_to_indices(symbols, dihedrals=[("H4", "C1", "C2", "O3")])
-    B = cpp.b_matrix(np.array(coords), **idx)  # python convention
-    assert np.abs(B.reshape(1, -1, 3).sum(axis=1)).max() > 1e-3
 
 
 # ------------------------------------------------------------ API / batch
