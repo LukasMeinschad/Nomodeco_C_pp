@@ -8,6 +8,7 @@
 //     function call (Python recomputes bond lengths/angles up to ~10x).
 
 #include "nomodeco/bmatrix.hpp"
+#include "nomodeco/geometry.hpp"
 
 #include <algorithm>
 #include <cmath>
@@ -19,27 +20,7 @@
 #endif
 
 namespace nomodeco {
-// ----- small geometry helpers ----------------------------------------------
-// `static` = only visible in this file (internal linkage).
-
-// Unit vector pointing from P to Q (normalized_bond_vector(P, Q) in Python).
-static Vec3 unit(const Vec3& P, const Vec3& Q) { return (Q - P).normalized(); }
-
-// cos of the angle P-V-Q with vertex V, clipped to [-1, 1] like np.clip
-// in bond_angle().
-static double cos_angle(const Vec3& P, const Vec3& V, const Vec3& Q) {
-    const Vec3 a = P - V, b = Q - V;
-    return std::clamp(a.dot(b) / (a.norm() * b.norm()), -1.0, 1.0);
-}
-
-static double sin_from_cos(double c) { return std::sqrt(std::max(0.0, 1.0 - c * c)); }
-
-static Vec3 atom(const Eigen::Ref<const Coords>& X, int i) { return X.row(i).transpose(); }
-
-// Write a 3-vector into row `row`, columns 3*atom .. 3*atom+2.
-static void put(BMatrix& B, Eigen::Index row, int atom_idx, const Vec3& v) {
-    B.row(row).segment<3>(3 * atom_idx) = v.transpose();
-}
+// Geometry helpers (unit, cos_angle, sin_from_cos, atom, put): see geometry.hpp
 
 template <typename IdxMat>
 static void check_indices(const IdxMat& m, Eigen::Index n_atoms, const char* what) {

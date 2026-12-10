@@ -16,10 +16,12 @@ This project is coded in cooperation with:
 
 ```
 include/nomodeco/bmatrix.hpp   C++ API (B-matrix)
+include/nomodeco/geometry.hpp  small geometry helpers (inline)
 src/bmatrix.cpp                C++ implementation (Eigen, OpenMP)
 python/bindings.cpp            pybind11 module `nomodeco_cpp`
 python/ic_convert.py           atom names -> index arrays for C++
 tests/test_bmatrix.py          C++ vs. bmatrix.py + finite-difference checks
+tests/cpp/test_geometry.cpp    C++ unit tests (GoogleTest)
 benchmarks/bench_bmatrix.py    Python vs. C++ vs. C++/OpenMP
 bmatrix.py, icset_opt.py, topology.py   Python reference (from Nomodeco)
 ```
@@ -32,7 +34,8 @@ Requirements: C++17 compiler, CMake >= 3.18, Eigen 3, OpenMP, Python with numpy,
 # Ubuntu: sudo apt install cmake libeigen3-dev    |  conda: conda install -c conda-forge eigen cmake
 pip install numpy scipy pybind11 pytest
 cmake -S . -B build && cmake --build build -j
-python -m pytest tests -v
+ctest --test-dir build --output-on-failure   # C++ unit tests
+python -m pytest tests -v                      # C++ vs. Python
 python benchmarks/bench_bmatrix.py
 ```
 
