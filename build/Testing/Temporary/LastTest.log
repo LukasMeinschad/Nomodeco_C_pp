@@ -1,10 +1,10 @@
-Start testing: Dec 10 12:59 CET
+Start testing: Dec 10 13:13 CET
 ----------------------------------------------------------
-1/3 Testing: Unit.PointsFromPtoQ
-1/3 Test: Unit.PointsFromPtoQ
+1/8 Testing: Unit.PointsFromPtoQ
+1/8 Test: Unit.PointsFromPtoQ
 Command: "/media/storage_6/lme/nomodeco_c_pp/build/test_geometry" "--gtest_filter=Unit.PointsFromPtoQ" "--gtest_also_run_disabled_tests"
 Directory: /media/storage_6/lme/nomodeco_c_pp/build
-"Unit.PointsFromPtoQ" start time: Dec 10 12:59 CET
+"Unit.PointsFromPtoQ" start time: Dec 10 13:13 CET
 Output:
 ----------------------------------------------------------
 Running main() from /media/storage_6/lme/nomodeco_c_pp/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -23,15 +23,15 @@ Note: Google Test filter = Unit.PointsFromPtoQ
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"Unit.PointsFromPtoQ" end time: Dec 10 12:59 CET
+"Unit.PointsFromPtoQ" end time: Dec 10 13:13 CET
 "Unit.PointsFromPtoQ" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-2/3 Testing: Unit.HasLengthOne
-2/3 Test: Unit.HasLengthOne
+2/8 Testing: Unit.HasLengthOne
+2/8 Test: Unit.HasLengthOne
 Command: "/media/storage_6/lme/nomodeco_c_pp/build/test_geometry" "--gtest_filter=Unit.HasLengthOne" "--gtest_also_run_disabled_tests"
 Directory: /media/storage_6/lme/nomodeco_c_pp/build
-"Unit.HasLengthOne" start time: Dec 10 12:59 CET
+"Unit.HasLengthOne" start time: Dec 10 13:13 CET
 Output:
 ----------------------------------------------------------
 Running main() from /media/storage_6/lme/nomodeco_c_pp/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -50,15 +50,15 @@ Note: Google Test filter = Unit.HasLengthOne
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"Unit.HasLengthOne" end time: Dec 10 12:59 CET
+"Unit.HasLengthOne" end time: Dec 10 13:13 CET
 "Unit.HasLengthOne" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-3/3 Testing: CosAngle.RightAngle
-3/3 Test: CosAngle.RightAngle
+3/8 Testing: CosAngle.RightAngle
+3/8 Test: CosAngle.RightAngle
 Command: "/media/storage_6/lme/nomodeco_c_pp/build/test_geometry" "--gtest_filter=CosAngle.RightAngle" "--gtest_also_run_disabled_tests"
 Directory: /media/storage_6/lme/nomodeco_c_pp/build
-"CosAngle.RightAngle" start time: Dec 10 12:59 CET
+"CosAngle.RightAngle" start time: Dec 10 13:13 CET
 Output:
 ----------------------------------------------------------
 Running main() from /media/storage_6/lme/nomodeco_c_pp/build/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -77,8 +77,143 @@ Note: Google Test filter = CosAngle.RightAngle
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"CosAngle.RightAngle" end time: Dec 10 12:59 CET
+"CosAngle.RightAngle" end time: Dec 10 13:13 CET
 "CosAngle.RightAngle" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 10 12:59 CET
+4/8 Testing: CosAngle.KnownAngles
+4/8 Test: CosAngle.KnownAngles
+Command: "/media/storage_6/lme/nomodeco_c_pp/build/test_geometry" "--gtest_filter=CosAngle.KnownAngles" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build
+"CosAngle.KnownAngles" start time: Dec 10 13:13 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CosAngle.KnownAngles
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CosAngle
+[ RUN      ] CosAngle.KnownAngles
+[       OK ] CosAngle.KnownAngles (0 ms)
+[----------] 1 test from CosAngle (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"CosAngle.KnownAngles" end time: Dec 10 13:13 CET
+"CosAngle.KnownAngles" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/8 Testing: SinFromCos.MatchesStdSin
+5/8 Test: SinFromCos.MatchesStdSin
+Command: "/media/storage_6/lme/nomodeco_c_pp/build/test_geometry" "--gtest_filter=SinFromCos.MatchesStdSin" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build
+"SinFromCos.MatchesStdSin" start time: Dec 10 13:13 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SinFromCos.MatchesStdSin
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SinFromCos
+[ RUN      ] SinFromCos.MatchesStdSin
+[       OK ] SinFromCos.MatchesStdSin (0 ms)
+[----------] 1 test from SinFromCos (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SinFromCos.MatchesStdSin" end time: Dec 10 13:13 CET
+"SinFromCos.MatchesStdSin" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/8 Testing: Atom.ReturnsRowOfCoordinateMatrix
+6/8 Test: Atom.ReturnsRowOfCoordinateMatrix
+Command: "/media/storage_6/lme/nomodeco_c_pp/build/test_geometry" "--gtest_filter=Atom.ReturnsRowOfCoordinateMatrix" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build
+"Atom.ReturnsRowOfCoordinateMatrix" start time: Dec 10 13:13 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Atom.ReturnsRowOfCoordinateMatrix
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Atom
+[ RUN      ] Atom.ReturnsRowOfCoordinateMatrix
+[       OK ] Atom.ReturnsRowOfCoordinateMatrix (0 ms)
+[----------] 1 test from Atom (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Atom.ReturnsRowOfCoordinateMatrix" end time: Dec 10 13:13 CET
+"Atom.ReturnsRowOfCoordinateMatrix" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/8 Testing: Put.WritesIntoCorrectColumns
+7/8 Test: Put.WritesIntoCorrectColumns
+Command: "/media/storage_6/lme/nomodeco_c_pp/build/test_geometry" "--gtest_filter=Put.WritesIntoCorrectColumns" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build
+"Put.WritesIntoCorrectColumns" start time: Dec 10 13:13 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Put.WritesIntoCorrectColumns
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Put
+[ RUN      ] Put.WritesIntoCorrectColumns
+[       OK ] Put.WritesIntoCorrectColumns (0 ms)
+[----------] 1 test from Put (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Put.WritesIntoCorrectColumns" end time: Dec 10 13:13 CET
+"Put.WritesIntoCorrectColumns" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/8 Testing: Put.OverwritesInsteadOfAdding
+8/8 Test: Put.OverwritesInsteadOfAdding
+Command: "/media/storage_6/lme/nomodeco_c_pp/build/test_geometry" "--gtest_filter=Put.OverwritesInsteadOfAdding" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build
+"Put.OverwritesInsteadOfAdding" start time: Dec 10 13:13 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Put.OverwritesInsteadOfAdding
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Put
+[ RUN      ] Put.OverwritesInsteadOfAdding
+[       OK ] Put.OverwritesInsteadOfAdding (0 ms)
+[----------] 1 test from Put (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Put.OverwritesInsteadOfAdding" end time: Dec 10 13:13 CET
+"Put.OverwritesInsteadOfAdding" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 10 13:13 CET
