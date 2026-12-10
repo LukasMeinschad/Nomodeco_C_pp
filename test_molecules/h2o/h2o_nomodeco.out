@@ -1,0 +1,269 @@
+ .__   __.   ______   .___  ___.   ______    _______   _______   ______   ______      .______   ____    ____ 
+ |  \ |  |  /  __  \  |   \/   |  /  __  \  |       \ |   ____| /      | /  __  \     |   _  \  \   \  /   / 
+ |   \|  | |  |  |  | |  \  /  | |  |  |  | |  .--.  ||  |__   |  ,----'|  |  |  |    |  |_)  |  \   \/   /  
+ |  . `  | |  |  |  | |  |\/|  | |  |  |  | |  |  |  ||   __|  |  |     |  |  |  |    |   ___/    \_    _/   
+ |  |\   | |  `--'  | |  |  |  | |  `--'  | |  '--'  ||  |____ |  `----.|  `--'  |  __|  |          |  |     
+ |__| \__|  \______/  |__|  |__|  \______/  |_______/ |_______| \______| \______/  (__) _|          |__|     
+                                                                                                             
+
+
+**************************************************************************************************************
+                         Kemal Önen, Lukas Meinschad, Dennis F. Dinu, Klaus R. Liedl                          
+                                      Liedl Lab, University of Innsbruck                                      
+**************************************************************************************************************
+
+-----------------------------------------------Molecular Graph------------------------------------------------
+
+atoms: 3, bonds: 2 covalent, 0 hydrogen, 0 acceptor-donor
+covalent components:          1
+cyclomatic number (rings):    0
+degree histogram:             1: 2, 2: 1
+terminal / branching atoms:   2 / 0
+bridges:                      2
+articulation atoms:           O
+zero Laplacian eigenvalues:   1
+Laplacian spectrum:           [0.0, 1.0, 3.0]
+
+Submolecule 1: H2O (H1, O, H2)
+                       full graph
+atoms (n)                       3
+bonds (m)                       2
+diameter                        2
+radius                          1
+Wiener index               4.0000
+average path length        1.3333
+Randic index               1.4142
+Zagreb M1                       6
+Zagreb M2                       4
+Balaban J                  1.6330
+algebraic connectivity     1.0000
+Kirchhoff index            4.0000
+spectral radius            1.4142
+graph energy               2.8284
+Estrada index              5.3564
+
+Per-atom descriptors (within the covalent submolecule):
+atom  degree  in ring  eccentricity  betweenness  closeness
+  H1       1    False             2       0.0000     0.6667
+   O       2    False             1       1.0000     1.0000
+  H2       1    False             2       0.0000     0.6667
+
+Planar system detected. Therefore out-of-plane angles are used in your analysis. Note that out-of-plane angles tend to perform worse
+than the other internal coordinates in terms of computational cost and in the decomposition. However they can be
+useful for planar systems.
+
+The detected point group is C2v
+The following equivalent atoms were found: [['H1', 'H2'], ['O']] 
+
+The following primitive internals (bonds, (in-plane) angles, linear valence angles, out-of-plane angles and torsions) were generated:
+bonds: [('H1', 'O'), ('O', 'H2')]
+in-plane angles: [('H1', 'O', 'H2')]
+linear valence-angles: []
+out-of-plane angles: []
+dihedrals: []
+
+3 internal coordinates are at least needed for the decomposition scheme.
+
+--------------------------------------------Mass weighted F-Matrix--------------------------------------------
+
+In this section the mass weighted F matrix is displayed.
+   	H1x  	H1y   	H1z   	Ox   	Oy    	Oz    	H2x  	H2y   	H2z   
+H1x	0.000	0.000 	0.000 	0.000	0.000 	0.000 	0.000	0.000 	0.000 
+H1y	0.000	0.432 	0.271 	0.000	-0.100	-0.060	0.000	-0.034	-0.032
+H1z	0.000	0.271 	0.248 	0.000	-0.076	-0.067	0.000	0.032 	0.018 
+Ox 	0.000	0.000 	0.000 	0.000	0.000 	0.000 	0.000	0.000 	0.000 
+Oy 	0.000	-0.100	-0.076	0.000	0.050 	0.000 	0.000	-0.100	0.076 
+Oz 	0.000	-0.060	-0.067	0.000	0.000 	0.034 	0.000	0.060 	-0.067
+H2x	0.000	0.000 	0.000 	0.000	0.000 	0.000 	0.000	0.000 	0.000 
+H2y	0.000	-0.034	0.032 	0.000	-0.100	0.060 	0.000	0.432 	-0.271
+H2z	0.000	-0.032	0.018 	0.000	0.076 	-0.067	0.000	-0.271	0.248 
+
+---------------------------------------------------L-Matrix---------------------------------------------------
+
+In this section the L matrix is displayed. The L matrix gives the vibrational normal modes in cartesian coordinates
+The eigenvalues of the mass weighted force constant matrix are: [-6.20786332e-08 -5.55092980e-09 -4.58564508e-09 -3.92192545e-18
+  0.00000000e+00  3.91174035e-25  1.16000058e-01  6.49168225e-01
+  6.79371418e-01]
+
+   	q1    	q2    	q3    	q4    	q5   	q6    	q7    	q8    	q9    
+H1x	0.000 	0.000 	-0.000	0.000 	1.000	-0.000	0.000 	-0.000	0.000 
+H1y	0.445 	-0.000	0.092 	-0.000	0.000	-0.000	0.415 	-0.572	-0.542
+H1z	-0.541	-0.237	0.193 	-0.000	0.000	-0.000	-0.539	-0.391	-0.412
+Ox 	0.000 	0.000 	0.000 	1.000 	0.000	0.000 	0.000 	0.000 	-0.000
+Oy 	0.134 	-0.000	0.953 	-0.000	0.000	-0.000	-0.000	-0.000	0.272 
+Oz 	-0.000	-0.942	-0.000	0.000 	0.000	-0.000	0.271 	0.196 	0.000 
+H2x	0.000 	0.000 	0.000 	-0.000	0.000	1.000 	0.000 	0.000 	0.000 
+H2y	0.445 	0.000 	0.092 	-0.000	0.000	-0.000	-0.415	0.572 	-0.542
+H2z	0.541 	-0.237	-0.193	0.000 	0.000	-0.000	-0.539	-0.391	0.412 
+
+1 of 1 generated IC sets are complete (rank of the B matrix = 3)
+---------------------------------------------B-Matrix argumented----------------------------------------------
+
+The following block displays the argumented b matrix, with appended rows to make it quadratic
+Shape of the B-Matrix is 9 x 9
+                 	H1x   	H1y   	H1z   	Ox   	Oy    	Oz    	H2x   	H2y   	H2z   
+('H1', 'O')      	0.000 	0.796 	0.606 	0.000	-0.796	-0.606	0.000 	0.000 	0.000 
+('O', 'H2')      	0.000 	0.000 	0.000 	0.000	0.796 	-0.606	0.000 	-0.796	0.606 
+('H1', 'O', 'H2')	-0.000	0.644 	-0.846	0.000	-0.000	1.691 	-0.000	-0.644	-0.846
+Rottra 1         	0.000 	0.445 	-0.541	0.000	0.134 	-0.000	0.000 	0.445 	0.541 
+Rottra 2         	0.000 	-0.000	-0.237	0.000	-0.000	-0.942	0.000 	0.000 	-0.237
+Rottra 3         	-0.000	0.092 	0.193 	0.000	0.953 	-0.000	0.000 	0.092 	-0.193
+Rottra 4         	0.000 	-0.000	-0.000	1.000	-0.000	0.000 	-0.000	-0.000	0.000 
+Rottra 5         	1.000 	0.000 	0.000 	0.000	0.000 	0.000 	0.000 	0.000 	0.000 
+Rottra 6         	-0.000	-0.000	-0.000	0.000	-0.000	-0.000	1.000 	-0.000	-0.000
+
+
+-------------------------------- Initialization of an internal coordinate set --------------------------------
+
+The following 3 Internal Coordinates are used in your analysis:
+bonds: [('H1', 'O'), ('O', 'H2')]
+in-plane angles: [('H1', 'O', 'H2')]
+linear valence-angles: []
+out-of-plane angles: []
+dihedrals: []
+
+
+---------------------------------------------------B-Matrix---------------------------------------------------
+
+The following block displays the non-argumented B matrix, with the ICs as rows and the coordinates as columns.
+Shape of the B-Matrix is 3 x 9
+
+                 	H1x   	H1y  	H1z   	Ox   	Oy    	Oz    	H2x   	H2y   	H2z   
+('H1', 'O')      	0.000 	0.796	0.606 	0.000	-0.796	-0.606	0.000 	0.000 	0.000 
+('O', 'H2')      	0.000 	0.000	0.000 	0.000	0.796 	-0.606	0.000 	-0.796	0.606 
+('H1', 'O', 'H2')	-0.000	0.644	-0.846	0.000	-0.000	1.691 	-0.000	-0.644	-0.846
+
+---------------------------------------------B-Matrix Diagnostics---------------------------------------------
+
+Shape 3 x 9, internal degrees of freedom 3
+numerical rank:               3 (complete: True, redundant: 0)
+largest singular value:       2.3780e+00
+smallest vib. singular value: 1.0947e+00
+condition number (vib.):      2.1723e+00
+spectral gap:                 inf
+max. translation residual:    1.59e-17
+max. rotation residual:       7.34e-17
+max. |cos| between B rows:    0.3201
+
+---------------------------------------------------D-Matrix---------------------------------------------------
+
+Shape of the D-Matrix is 9 x 9
+
+The following block displays the D matrix, which contains eigenvectors of the mass weighted normal modes in internal coordinates
+                 	q1    	q2    	q3    	q4    	q5   	q6    	q7    	q8    	q9    
+('H1', 'O')      	0.000 	0.000 	0.000 	0.000 	0.000	0.000 	-0.037	-0.719	-0.732
+('O', 'H2')      	-0.000	0.000 	-0.000	-0.000	0.000	0.000 	-0.037	-0.719	0.732 
+('H1', 'O', 'H2')	0.000 	-0.000	0.000 	-0.000	0.000	-0.000	1.556 	0.008 	0.000 
+Rottra 1         	0.983 	-0.000	-0.095	0.000 	0.000	0.000 	0.000 	0.000 	-0.027
+Rottra 2         	-0.000	0.333 	0.000 	-0.000	0.000	0.000 	0.190 	0.138 	0.000 
+Rottra 3         	-0.095	0.000 	0.318 	-0.000	0.000	-0.000	0.000 	0.000 	-0.193
+Rottra 4         	0.000 	-0.000	-0.000	0.250 	0.000	-0.000	-0.000	-0.000	0.000 
+Rottra 5         	0.000 	0.000 	0.000 	0.000 	0.996	0.000 	0.000 	0.000 	0.000 
+Rottra 6         	0.000 	0.000 	-0.000	-0.000	0.000	0.996 	0.000 	0.000 	0.000 
+
+-------------------------- Results of the Decomposition Scheme ---------------------------
+
+1.) Intrinsic Frequencies for all normal-coordinate frequencies and
+    vibrational distribution matrix (exact approximation) at the following
+    harmonic frequencies (all frequency values in cm-1):
+
+Internal Coordinate Intrinsic Frequencies  1751  4142 4237
+            (H1, O)               4189.88 -0.00  0.50 0.50
+            (O, H2)               4189.88 -0.00  0.50 0.50
+        (H1, O, H2)               1749.70  1.00 -0.00 0.00
+
+Check if matrix is normalized: 1.0
+
+2.) Intrinsic Frequencies for all normal-coordinate frequencies and
+    diagonal elements of the PED matrix at the following
+    harmonic frequencies (all frequency values in cm-1):
+
+Internal Coordinate Intrinsic Frequencies 1751 4142 4237
+            (H1, O)               4189.88 0.01 0.50 0.50
+            (O, H2)               4189.88 0.01 0.50 0.50
+        (H1, O, H2)               1749.70 1.02 0.00 0.00
+
+3.) Intrinsic Frequencies for all normal-coordinate frequencies and
+    contribution table calculated from the diagonal elements of the PED at the following
+    harmonic frequencies (all frequency values in cm-1):
+
+Internal Coordinate Intrinsic Frequencies  1751  4142  4237
+            (H1, O)               4189.88  0.74 50.00 50.00
+            (O, H2)               4189.88  0.74 50.00 50.00
+        (H1, O, H2)               1749.70 98.52  0.00  0.00
+
+----- Extended Results: Exact PED, KED and TED analysis per mode -----
+
+Normal mode at the following harmonic frequency: 1751 cm-1
+
+Potential energy distribution matrix (normalization check: 1.0)
+
+Internal Coordinate (H1, O) (O, H2) (H1, O, H2)
+            (H1, O)    0.01   -0.00       -0.01
+            (O, H2)   -0.00    0.01       -0.01
+        (H1, O, H2)   -0.01   -0.01        1.02
+
+Kinetic energy distribution matrix (normalization check: 1.0)
+
+Internal Coordinate (H1, O) (O, H2) (H1, O, H2)
+            (H1, O)    0.00   -0.00        0.00
+            (O, H2)   -0.00    0.00        0.00
+        (H1, O, H2)    0.00    0.00        1.31
+
+Total energy distribution matrix (normalization check: 1.0)
+
+Internal Coordinate (H1, O) (O, H2) (H1, O, H2)
+            (H1, O)    0.00   -0.00       -0.00
+            (O, H2)   -0.00    0.00       -0.00
+        (H1, O, H2)   -0.00   -0.00        1.16
+
+----- Extended Results: Exact PED, KED and TED analysis per mode -----
+
+Normal mode at the following harmonic frequency: 4142 cm-1
+
+Potential energy distribution matrix (normalization check: 1.0)
+
+Internal Coordinate (H1, O) (O, H2) (H1, O, H2)
+            (H1, O)    0.50   -0.00       -0.00
+            (O, H2)   -0.00    0.50       -0.00
+        (H1, O, H2)   -0.00   -0.00        0.00
+
+Kinetic energy distribution matrix (normalization check: 1.0)
+
+Internal Coordinate (H1, O) (O, H2) (H1, O, H2)
+            (H1, O)    0.63   -0.05        0.00
+            (O, H2)   -0.05    0.63        0.00
+        (H1, O, H2)    0.00    0.00        0.00
+
+Total energy distribution matrix (normalization check: 1.0)
+
+Internal Coordinate (H1, O) (O, H2) (H1, O, H2)
+            (H1, O)    0.57   -0.03        0.00
+            (O, H2)   -0.03    0.57        0.00
+        (H1, O, H2)    0.00    0.00        0.00
+
+----- Extended Results: Exact PED, KED and TED analysis per mode -----
+
+Normal mode at the following harmonic frequency: 4237 cm-1
+
+Potential energy distribution matrix (normalization check: 1.0)
+
+Internal Coordinate (H1, O) (O, H2) (H1, O, H2)
+            (H1, O)    0.50    0.00       -0.00
+            (O, H2)    0.00    0.50        0.00
+        (H1, O, H2)   -0.00    0.00        0.00
+
+Kinetic energy distribution matrix (normalization check: 1.0)
+
+Internal Coordinate (H1, O) (O, H2) (H1, O, H2)
+            (H1, O)    0.65    0.05        0.00
+            (O, H2)    0.05    0.65       -0.00
+        (H1, O, H2)    0.00   -0.00        0.00
+
+Total energy distribution matrix (normalization check: 1.0)
+
+Internal Coordinate (H1, O) (O, H2) (H1, O, H2)
+            (H1, O)    0.58    0.03        0.00
+            (O, H2)    0.03    0.58       -0.00
+        (H1, O, H2)    0.00   -0.00        0.00
+

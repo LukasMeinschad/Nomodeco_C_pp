@@ -1,0 +1,19 @@
+ memory, 100, m 
+ gthresh, optgrad=1.d-7,twoint=1.d-14,prefac=1.d-16 ! Guntram Rezept um numerischen Schmutz zu entfernen
+ orient,mass
+ geometry = {
+ H,    0.7493682,    0.0000000,    0.4424329
+ O,    0.0000000,    0.0000000,   -0.1653507
+ H,   -0.7493682,    0.0000000,    0.4424329
+ }
+ 
+ mass, iso
+ basis=6-311g(d,p)
+ 
+ {hf
+ start,atden}
+ 
+ optg
+ {frequencies, symm=auto, print=0,analytical}
+ put,molden,h2o.molden
+
