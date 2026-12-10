@@ -1,0 +1,7 @@
+add_test( Unit.PointsFromPtoQ /media/storage_6/lme/nomodeco_c_pp/build/test_geometry [==[--gtest_filter=Unit.PointsFromPtoQ]==] --gtest_also_run_disabled_tests)
+set_tests_properties( Unit.PointsFromPtoQ PROPERTIES WORKING_DIRECTORY /media/storage_6/lme/nomodeco_c_pp/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test( Unit.HasLengthOne /media/storage_6/lme/nomodeco_c_pp/build/test_geometry [==[--gtest_filter=Unit.HasLengthOne]==] --gtest_also_run_disabled_tests)
+set_tests_properties( Unit.HasLengthOne PROPERTIES WORKING_DIRECTORY /media/storage_6/lme/nomodeco_c_pp/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test( CosAngle.RightAngle /media/storage_6/lme/nomodeco_c_pp/build/test_geometry [==[--gtest_filter=CosAngle.RightAngle]==] --gtest_also_run_disabled_tests)
+set_tests_properties( CosAngle.RightAngle PROPERTIES WORKING_DIRECTORY /media/storage_6/lme/nomodeco_c_pp/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set( test_geometry_TESTS Unit.PointsFromPtoQ Unit.HasLengthOne CosAngle.RightAngle)

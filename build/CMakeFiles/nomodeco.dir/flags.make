@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = 
+CXX_INCLUDES = -I/media/storage_6/lme/nomodeco_c_pp/include -isystem /usr/include/eigen3
 
-CXX_FLAGS = 
+CXX_FLAGS = -std=gnu++17
 

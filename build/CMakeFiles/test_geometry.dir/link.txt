@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/test_geometry.dir/tests/cpp/test_geometry.cpp.o -o test_geometry  lib/libgtest_main.a lib/libgtest.a -lpthread 

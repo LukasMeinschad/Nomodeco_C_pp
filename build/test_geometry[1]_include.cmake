@@ -1,0 +1,5 @@
+if(EXISTS "/media/storage_6/lme/nomodeco_c_pp/build/test_geometry[1]_tests.cmake")
+  include("/media/storage_6/lme/nomodeco_c_pp/build/test_geometry[1]_tests.cmake")
+else()
+  add_test(test_geometry_NOT_BUILT test_geometry_NOT_BUILT)
+endif()
