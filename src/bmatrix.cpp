@@ -19,39 +19,36 @@
 #endif
 
 namespace nomodeco {
-namespace {
-
 // ----- small geometry helpers ----------------------------------------------
+// `static` = only visible in this file (internal linkage).
 
 // Unit vector pointing from P to Q (normalized_bond_vector(P, Q) in Python).
-inline Vec3 unit(const Vec3& P, const Vec3& Q) { return (Q - P).normalized(); }
+static Vec3 unit(const Vec3& P, const Vec3& Q) { return (Q - P).normalized(); }
 
 // cos of the angle P-V-Q with vertex V, clipped to [-1, 1] like np.clip
 // in bond_angle().
-inline double cos_angle(const Vec3& P, const Vec3& V, const Vec3& Q) {
+static double cos_angle(const Vec3& P, const Vec3& V, const Vec3& Q) {
     const Vec3 a = P - V, b = Q - V;
     return std::clamp(a.dot(b) / (a.norm() * b.norm()), -1.0, 1.0);
 }
 
-inline double sin_from_cos(double c) { return std::sqrt(std::max(0.0, 1.0 - c * c)); }
+static double sin_from_cos(double c) { return std::sqrt(std::max(0.0, 1.0 - c * c)); }
 
-inline Vec3 atom(const Eigen::Ref<const Coords>& X, int i) { return X.row(i).transpose(); }
+static Vec3 atom(const Eigen::Ref<const Coords>& X, int i) { return X.row(i).transpose(); }
 
 // Write a 3-vector into row `row`, columns 3*atom .. 3*atom+2.
-inline void put(BMatrix& B, Eigen::Index row, int atom_idx, const Vec3& v) {
+static void put(BMatrix& B, Eigen::Index row, int atom_idx, const Vec3& v) {
     B.row(row).segment<3>(3 * atom_idx) = v.transpose();
 }
 
 template <typename IdxMat>
-void check_indices(const IdxMat& m, Eigen::Index n_atoms, const char* what) {
+static void check_indices(const IdxMat& m, Eigen::Index n_atoms, const char* what) {
     for (Eigen::Index r = 0; r < m.rows(); ++r)
         for (Eigen::Index c = 0; c < m.cols(); ++c)
             if (m(r, c) < 0 || m(r, c) >= n_atoms)
                 throw std::out_of_range(std::string("atom index out of range in ") + what +
                                         " (row " + std::to_string(r) + ")");
 }
-
-}  // namespace
 
 // ----- angle bending:  C <- A -> B,  A = central atom -----------------------
 AngleEntries angle_entries(const Vec3& A, const Vec3& B, const Vec3& C) {
