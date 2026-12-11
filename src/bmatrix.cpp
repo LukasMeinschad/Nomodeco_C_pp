@@ -1,6 +1,9 @@
 // B-Matrix C++ port
+// Formulas itself are taken 1:1 from bmatrix.py (Out of the book Wilson, Decius & Cross)
+
 
 #include "nomodeco/bmatrix.hpp"
+#include "nomodeco/geometry.hpp"
 
 #include <algorithm>
 #include <cmath>
@@ -11,34 +14,34 @@
 #include <omp.h>
 #endif
 
-// Write everything in the nomodeco namespace
 namespace nomodeco {
 
-// Unit vector pointing from P to Q
-static Vec3 unit(const Vec3& P, const Vec3& Q) {
-    return (Q - P).normalized();
-}
-// Cos of the Angle P-V-Q clipped to [-1, 1]
-static double cos_angle(const Vec3& P, const Vec3& V, const Vec3& Q) {
-    const Vec3 a = P - V, b = Q - V;
-    return std::clamp(a.dot(b) / (a.norm() * b.norm()), -1.0, 1.0);
-}
+    // Check function for different molecule indices
+    // Here we use a template because it needs to work for Idx2, Idx3 and Idx4
+    template <typename IdxMat>
+    static void check_indices(const IdxMat& m, Eigen::Index n_atoms, const char* what) {
+        // m is index matrix, n_atoms is how many atoms there are and what is a name for the error message
+        for (Eigen::Index r = 0; r < m.rows(); ++r) 
+            for (Eigen::Index c = 0; c < m.cols(); ++c) 
+                if (m(r, c) < 0 || m(r, c) >= n_atoms) // either negative or larger than n_atoms-1
+                    throw std::out_of_range(std::string("atom index out of range in ") + what + " (row " + std::to_string(r) + ")");
+    }
 
-// Sinus from Cosinus
-static double sin_from_cos(double c) {
-    return std::sqrt(std::max(0.0, 1.0 - c * c));
-}
+// ----- angle bending entries C-A-B with A = central atom
 
-// Get the coordinates of atom i from the coordinate matrix X
-static Vec3 atom(const Eigen::Ref<const Coords>& X, int i) {
-    return X.row(i).transpose();
-}
+AngleEntries angle_entries(const Vec3& A, const Vec3& B, const Vec3& C) {
+    const double r_ab = (B-A).norm();
+    const double r_ac = (C-A).norm();
+    const Vec3 e_ab = (B - A) / r_ab;
+    const Vec3 e_ac = (C - A) / r_ac;
+    const double cos_phi = cos_angle(C, A, B);
+    const double sin_phi = sin_from_cos(cos_phi);
 
-// Write a 3-vector into row
-static void put(BMatrix& B, Eigen::Index row, int atom_idx, const Vec3& v) {
-    // Segment of 3 starting at 3*atom_idx
-    B.row(row).segment<3>(3* atom_idx) = v.transpose();
+    AngleEntries e;
+    e.b = (e_ab * cos_phi - e_ac) / (r_ab * sin_phi);
+    e.c = (e_ac * cos_phi - e_ab) / (r_ac * sin_phi);
+    e.a = -(e.b + e.c);  
+    return e; 
 }
-
 
 }

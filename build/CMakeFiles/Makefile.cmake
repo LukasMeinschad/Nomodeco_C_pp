@@ -33,8 +33,6 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/usr/share/cmake-3.18/Modules/CMakeSystemSpecificInformation.cmake"
   "/usr/share/cmake-3.18/Modules/CMakeSystemSpecificInitialize.cmake"
   "/usr/share/cmake-3.18/Modules/CheckCSourceCompiles.cmake"
-  "/usr/share/cmake-3.18/Modules/CheckFunctionExists.c"
-  "/usr/share/cmake-3.18/Modules/CheckIncludeFile.c.in"
   "/usr/share/cmake-3.18/Modules/CheckIncludeFile.cmake"
   "/usr/share/cmake-3.18/Modules/CheckLibraryExists.cmake"
   "/usr/share/cmake-3.18/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
@@ -85,7 +83,9 @@ set(CMAKE_MAKEFILE_PRODUCTS
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
+  "CMakeFiles/test_bmatrix.dir/DependInfo.cmake"
   "CMakeFiles/test_geometry.dir/DependInfo.cmake"
+  "CMakeFiles/nomodeco_core.dir/DependInfo.cmake"
   "CMakeFiles/nomodeco.dir/DependInfo.cmake"
   "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/DependInfo.cmake"
   "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/DependInfo.cmake"

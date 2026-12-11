@@ -20,8 +20,9 @@ add_executable(nomodeco main.cpp)
 target_link_libraries(nomodeco PRIVATE nomodeco_headers)
 
 # TODO: once src/bmatrix.cpp compiles, add it as a library:
-# add_library(nomodeco_core src/bmatrix.cpp)
-# target_link_libraries(nomodeco_core PUBLIC nomodeco_headers)
+add_library(nomodeco_core src/bmatrix.cpp)
+target_link_libraries(nomodeco_core PUBLIC nomodeco_headers)
+
 
 # ---------- Tests (GoogleTest) ----------
 include(FetchContent)
@@ -35,6 +36,8 @@ enable_testing()
 
 add_executable(test_geometry tests/cpp/test_geometry.cpp)
 target_link_libraries(test_geometry PRIVATE nomodeco_headers GTest::gtest_main)
-
+add_executable(test_bmatrix tests/cpp/test_bmatrix.cpp)
+target_link_libraries(test_bmatrix PRIVATE nomodeco_core GTest::gtest_main)
 include(GoogleTest)
 gtest_discover_tests(test_geometry)
+gtest_discover_tests(test_bmatrix)

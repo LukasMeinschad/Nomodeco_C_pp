@@ -1,0 +1,2 @@
+/usr/bin/ar qc libnomodeco_core.a CMakeFiles/nomodeco_core.dir/src/bmatrix.cpp.o
+/usr/bin/ranlib libnomodeco_core.a

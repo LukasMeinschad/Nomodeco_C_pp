@@ -187,6 +187,19 @@ depend:
 .PHONY : depend
 
 #=============================================================================
+# Target rules for targets named test_bmatrix
+
+# Build rule for target.
+test_bmatrix: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_bmatrix
+.PHONY : test_bmatrix
+
+# fast build rule for target.
+test_bmatrix/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix.dir/build.make CMakeFiles/test_bmatrix.dir/build
+.PHONY : test_bmatrix/fast
+
+#=============================================================================
 # Target rules for targets named test_geometry
 
 # Build rule for target.
@@ -198,6 +211,19 @@ test_geometry: cmake_check_build_system
 test_geometry/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_geometry.dir/build.make CMakeFiles/test_geometry.dir/build
 .PHONY : test_geometry/fast
+
+#=============================================================================
+# Target rules for targets named nomodeco_core
+
+# Build rule for target.
+nomodeco_core: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nomodeco_core
+.PHONY : nomodeco_core
+
+# fast build rule for target.
+nomodeco_core/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/build
+.PHONY : nomodeco_core/fast
 
 #=============================================================================
 # Target rules for targets named nomodeco
@@ -291,6 +317,60 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco.dir/build.make CMakeFiles/nomodeco.dir/main.cpp.s
 .PHONY : main.cpp.s
 
+src/bmatrix.o: src/bmatrix.cpp.o
+
+.PHONY : src/bmatrix.o
+
+# target to build an object file
+src/bmatrix.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/bmatrix.cpp.o
+.PHONY : src/bmatrix.cpp.o
+
+src/bmatrix.i: src/bmatrix.cpp.i
+
+.PHONY : src/bmatrix.i
+
+# target to preprocess a source file
+src/bmatrix.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/bmatrix.cpp.i
+.PHONY : src/bmatrix.cpp.i
+
+src/bmatrix.s: src/bmatrix.cpp.s
+
+.PHONY : src/bmatrix.s
+
+# target to generate assembly for a file
+src/bmatrix.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/bmatrix.cpp.s
+.PHONY : src/bmatrix.cpp.s
+
+tests/cpp/test_bmatrix.o: tests/cpp/test_bmatrix.cpp.o
+
+.PHONY : tests/cpp/test_bmatrix.o
+
+# target to build an object file
+tests/cpp/test_bmatrix.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix.dir/build.make CMakeFiles/test_bmatrix.dir/tests/cpp/test_bmatrix.cpp.o
+.PHONY : tests/cpp/test_bmatrix.cpp.o
+
+tests/cpp/test_bmatrix.i: tests/cpp/test_bmatrix.cpp.i
+
+.PHONY : tests/cpp/test_bmatrix.i
+
+# target to preprocess a source file
+tests/cpp/test_bmatrix.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix.dir/build.make CMakeFiles/test_bmatrix.dir/tests/cpp/test_bmatrix.cpp.i
+.PHONY : tests/cpp/test_bmatrix.cpp.i
+
+tests/cpp/test_bmatrix.s: tests/cpp/test_bmatrix.cpp.s
+
+.PHONY : tests/cpp/test_bmatrix.s
+
+# target to generate assembly for a file
+tests/cpp/test_bmatrix.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix.dir/build.make CMakeFiles/test_bmatrix.dir/tests/cpp/test_bmatrix.cpp.s
+.PHONY : tests/cpp/test_bmatrix.cpp.s
+
 tests/cpp/test_geometry.o: tests/cpp/test_geometry.cpp.o
 
 .PHONY : tests/cpp/test_geometry.o
@@ -336,10 +416,18 @@ help:
 	@echo "... gtest"
 	@echo "... gtest_main"
 	@echo "... nomodeco"
+	@echo "... nomodeco_core"
+	@echo "... test_bmatrix"
 	@echo "... test_geometry"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
+	@echo "... src/bmatrix.o"
+	@echo "... src/bmatrix.i"
+	@echo "... src/bmatrix.s"
+	@echo "... tests/cpp/test_bmatrix.o"
+	@echo "... tests/cpp/test_bmatrix.i"
+	@echo "... tests/cpp/test_bmatrix.s"
 	@echo "... tests/cpp/test_geometry.o"
 	@echo "... tests/cpp/test_geometry.i"
 	@echo "... tests/cpp/test_geometry.s"
