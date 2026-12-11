@@ -54,3 +54,34 @@ TEST (AngleEntries, RightAngleKnownValues) {
     expect_vec_near(e.c, Vec3(-1, 0, 0));
     expect_vec_near(e.a, Vec3(1, 1, 0));
 }
+
+TEST (AngleEntries, ScalesWithOneOverBondLength) {
+    // Doubling A-B halves the derivative with respect to B
+    const auto e = angle_entries(Vec3(0,0,0), Vec3(2,0,0), Vec3(0,1,0));
+    expect_vec_near(e.b, Vec3(0, -0.5, 0));
+    expect_vec_near(e.c, Vec3(-1, 0, 0));
+}
+
+TEST (AngleEntries, SumIsZero) {
+    // Moving all the atoms does not change the angle!
+    const auto e = angle_entries(Vec3(0.1,0.2,0.3), Vec3(1.2, -0.4, 0.5), Vec3(-0.7, 0.9, 0.1));
+    expect_vec_near(e.a + e.b + e.c, Vec3::Zero());
+}
+
+
+TEST(AngleEntries, MatchesFiniteDifferences) {
+    // Several geometries: 30, 60, 104.5 (water), 150 degrees, plus a 3D one
+    const std::vector<std::vector<Vec3>> geometries = {
+        {Vec3(0, 0, 0), Vec3(1, 0, 0), Vec3(std::cos(M_PI / 6), std::sin(M_PI / 6), 0)},
+        {Vec3(0, 0, 0), Vec3(1.5, 0, 0), Vec3(0.5, 0.8, 0)},
+        {Vec3(0, 0, 0.1173), Vec3(0, 0.7572, -0.4692), Vec3(0, -0.7572, -0.4692)},
+        {Vec3(0, 0, 0), Vec3(1, 0, 0), Vec3(-0.9, 0.5, 0)},
+        {Vec3(0.1, 0.2, 0.3), Vec3(1.2, -0.4, 0.5), Vec3(-0.7, 0.9, 0.1)},
+    };
+    for (const auto& p : geometries) {
+        const auto e = angle_entries(p[0], p[1], p[2]);
+        expect_vec_near(e.a, numerical_gradient(angle, p, 0), FD_TOL);
+        expect_vec_near(e.b, numerical_gradient(angle, p, 1), FD_TOL);
+        expect_vec_near(e.c, numerical_gradient(angle, p, 2), FD_TOL);
+    }
+}
