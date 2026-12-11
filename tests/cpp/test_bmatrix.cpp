@@ -85,3 +85,49 @@ TEST(AngleEntries, MatchesFiniteDifferences) {
         expect_vec_near(e.c, numerical_gradient(angle, p, 2), FD_TOL);
     }
 }
+
+// ---- Test the Linear Angle Entries ----
+
+// Linear molecule along the z-axis 
+static const Vec3 LIN_A(0, 0, 0), LIN_B(0, 0, 1.16), LIN_C(0, 0, -1.16);
+
+TEST(LinearAngleEntries, KnownValuesFirstPlane) {
+    // e_AB = (0,0,1) rotated about y -> u = (1,0,0), bending in xz plane
+    const auto e = linear_angle_entries(Vec3(0,0,0), Vec3(0,0,1), Vec3(0,0,-1), false);
+    expect_vec_near(e.b, Vec3(-1, 0, 0));
+    expect_vec_near(e.c, Vec3(-1, 0, 0));
+    expect_vec_near(e.a, Vec3(2, 0, 0));
+}
+
+TEST(LinearAngleEntries, KnownValuesSecondPlane) {
+    // e_AB x u = (0,0,1) x (1,0,0) = (0,1,0) bending in yz plane
+    const auto e = linear_angle_entries(Vec3(0,0,0), Vec3(0,0,1), Vec3(0,0,-1), true);
+    expect_vec_near(e.b, Vec3(0, -1, 0));
+    expect_vec_near(e.c, Vec3(0, -1, 0));
+    expect_vec_near(e.a, Vec3(0, 2, 0));
+}
+
+TEST(LinearAngleEntries, SumIsZero) {
+    // Moving all the atoms does not change the angle!
+    for (bool second: {false, true}) {
+        const auto e = linear_angle_entries(LIN_A, LIN_B, LIN_C, second);
+        expect_vec_near(e.a + e.b + e.c, Vec3::Zero());
+    }
+}
+
+TEST(LinearAngleEntries, MatchesFiniteDifferences) {
+    // The linear bend as a function: both bonds are tilted away from the axis
+    for (bool second : {false, true}) {
+        const Vec3 axis = unit(LIN_A, LIN_B);
+        const Vec3 d = -linear_angle_entries(LIN_A, LIN_B, LIN_C, second).b.normalized();
+        const ScalarFn q = [&](const std::vector<Vec3>& p) {  // p = {A, B, C}
+            const Vec3 ab = p[1] - p[0], ac = p[2] - p[0];
+            return -(std::atan2(ab.dot(d), ab.dot(axis)) + std::atan2(ac.dot(d), -ac.dot(axis)));
+        };
+        const std::vector<Vec3> p = {LIN_A, LIN_B, LIN_C};
+        const auto e = linear_angle_entries(LIN_A, LIN_B, LIN_C, second);
+        expect_vec_near(e.a, numerical_gradient(q, p, 0), FD_TOL);
+        expect_vec_near(e.b, numerical_gradient(q, p, 1), FD_TOL);
+        expect_vec_near(e.c, numerical_gradient(q, p, 2), FD_TOL);
+    }
+}
