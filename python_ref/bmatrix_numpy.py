@@ -120,21 +120,18 @@ def out_of_plane_entries(
     cos_b = _cos_angle(e_ac, e_ad)  # angle C-A-D
     cos_c = _cos_angle(e_ab, e_ad)  # angle B-A-D
     cos_d = _cos_angle(e_ab, e_ac)  # angle B-A-C
-    sin_b, sin_c, sin_d = _sin_from_cos(cos_b), _sin_from_cos(cos_c), _sin_from_cos(cos_d)
+    sin_b = _sin_from_cos(cos_b)
 
     n = np.cross(e_ac, e_ad) / sin_b[:, None]  # unit normal of plane C-A-D
-    theta = np.arcsin(np.clip(_dot(e_ab, n), 0.0, 1.0))  # clipped to [0, 1] as in the original
-    planar = np.isclose(theta, 0)[:, None]
+    # signed theta, clip to [-1, 1]
+    theta = np.arcsin(np.clip(_dot(e_ab, n), -1.0, 1.0))
     cos_t, tan_t = np.cos(theta)[:, None], np.tan(theta)[:, None]
     sin2_b = (sin_b**2)[:, None]
 
-    d_b = np.where(planar, n, n / cos_t - tan_t * e_ab) / r_ab[:, None]
-    d_c = n * np.where(
-        planar, (sin_c / sin_b)[:, None], (cos_b * cos_c - cos_d)[:, None] / (cos_t * sin2_b)
-    ) / r_ac[:, None]
-    d_d = n * np.where(
-        planar, (sin_d / sin_b)[:, None], (cos_b * cos_d - cos_c)[:, None] / (cos_t * sin2_b)
-    ) / r_ad[:, None]
+    # general formula, also valid at theta = 0
+    d_b = (n / cos_t - tan_t * e_ab) / r_ab[:, None]
+    d_c = n * (cos_b * cos_c - cos_d)[:, None] / (cos_t * sin2_b) / r_ac[:, None]
+    d_d = n * (cos_b * cos_d - cos_c)[:, None] / (cos_t * sin2_b) / r_ad[:, None]
     return -(d_b + d_c + d_d), d_b, d_c, d_d
 
 
@@ -195,11 +192,11 @@ def b_matrix(coords, bonds, angles, linear_angles, out_of_plane, dihedrals) -> n
         _put(B, rows, t1, d_a)
         _put(B, rows, t2, d_c)
 
-    # Out-of-plane (t0, t1, t2, t3): A = t1, B = t0, C = t2, D = t3 (as in the original)
+    # Out-of-plane (t0, t1, t2, t3): A = t0 (central), B = t1 (wagging), C = t2, D = t3
     if len(out_of_plane):
         rows = offsets[3] + np.arange(len(out_of_plane))
         t0, t1, t2, t3 = out_of_plane.T
-        d_a, d_b, d_c, d_d = out_of_plane_entries(X[t1], X[t0], X[t2], X[t3])
+        d_a, d_b, d_c, d_d = out_of_plane_entries(X[t0], X[t1], X[t2], X[t3])
         _put(B, rows, t0, d_a)
         _put(B, rows, t1, d_b)
         _put(B, rows, t2, d_c)

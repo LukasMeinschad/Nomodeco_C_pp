@@ -131,3 +131,52 @@ TEST(LinearAngleEntries, MatchesFiniteDifferences) {
         expect_vec_near(e.c, numerical_gradient(q, p, 2), FD_TOL);
     }
 }
+
+
+// ---- Test for the torsion entries of the chain B - A - C - D with A and C Central ----
+
+static double signed_dihedral(const Vec3& p0, const Vec3& p1, const Vec3& p2, const Vec3& p3) {
+    const Vec3 b0 = p1 - p0, b1 = p2 - p1, b2 = p3 - p2;
+    const Vec3 n1 = b0.cross(b1), n2 = b1.cross(b2);
+    const Vec3 m = n1.cross(b1.normalized());
+    return std::atan2(m.dot(n2), n1.dot(n2));
+}
+
+// Test geometry with a diehdral of -62 deg
+
+static const Vec3 TOR_A(0, 0, 0), TOR_B(-0.5, 1.0, 0.2), TOR_C(1.5, 0, 0), TOR_D(2.0, 0.3, 1.0);
+
+TEST(TorsionEntries, KnownValuesOuterAtoms) {
+    // Put B on y-axis, A-C on x axis and D above C in the Z-axis this gives a dihedral of 90° 
+    // All bond lengths with 1, both bond angles with 90°
+    const auto e = torsion_entries(Vec3(0, 0, 0), Vec3(0, 1, 0), Vec3(1, 0, 0), Vec3(1, 0, 1));
+    expect_vec_near(e.b, Vec3(0, 0, -1));
+    expect_vec_near(e.d, Vec3(0, -1, 0));
+}
+
+TEST(TorsionEntries, OuterAtomsPerpendicularToTheirPlane) {
+    // e.b is the normal of plane B-A-C, e.d the normal of plane A-C-D
+    const auto e = torsion_entries(TOR_A, TOR_B, TOR_C, TOR_D);
+    EXPECT_NEAR(e.b.dot(TOR_B - TOR_A), 0.0, TOL);
+    EXPECT_NEAR(e.b.dot(TOR_C - TOR_A), 0.0, TOL);
+    EXPECT_NEAR(e.d.dot(TOR_D - TOR_C), 0.0, TOL);
+    EXPECT_NEAR(e.d.dot(TOR_A - TOR_C), 0.0, TOL);
+}
+
+TEST(TorsionEntries, OuterAtomsMatchFiniteDifferences) {
+    // dihedral of the chanin B - A - C - D; B-matrix uses the opposite sign
+    // This is a convention of the atan2 formula
+    const ScalarFn dihedral = [](const std::vector<Vec3>& p) {  // p = {A, B, C, D}
+        return signed_dihedral(p[1], p[0], p[2], p[3]);
+    };
+    const std::vector<std::vector<Vec3>> geometries = {
+        {TOR_A, TOR_B, TOR_C, TOR_D},
+        {Vec3(0, 0, 0), Vec3(-0.6, 0.9, -0.4), Vec3(1.4, 0.1, 0.2), Vec3(1.9, -0.8, 0.5)},  // ~ 175 deg (trans)
+        {Vec3(0.2, 0.1, 0), Vec3(-0.3, 1.1, 0.0), Vec3(1.6, 0, 0.1), Vec3(2.2, 1.0, 0.3)},  // ~ -6 deg (cis)
+    };
+    for (const auto& p : geometries) {
+        const auto e = torsion_entries(p[0], p[1], p[2], p[3]);
+        expect_vec_near(e.b, -numerical_gradient(dihedral, p, 1), FD_TOL);
+        expect_vec_near(e.d, -numerical_gradient(dihedral, p, 3), FD_TOL);
+    }    
+}

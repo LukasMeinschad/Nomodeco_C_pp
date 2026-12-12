@@ -607,15 +607,14 @@ def B_Matrix_Entry_OutOfPlane_AtomB(
     e_ad = normalized_bond_vector(Coordinates_AtomA, Coordinates_AtomD)
     phi_b = bond_angle(Coordinates_AtomC, Coordinates_AtomA, Coordinates_AtomD)
     sin_theta = np.inner(e_ab, (np.cross(e_ac, e_ad) / np.sin(phi_b)))
-    theta = np.arcsin(np.clip(sin_theta, 0, 1.0))
+    # signed theta, clip to [-1, 1]
+    theta = np.arcsin(np.clip(sin_theta, -1.0, 1.0))
 
-    if np.isclose(theta, 0):
-        return np.cross(e_ac, e_ad) / (np.sin(phi_b) * r_ab)
-    else:
-        return (1 / r_ab) * (
-            (np.cross(e_ac, e_ad) / (np.cos(theta) * np.sin(phi_b)))
-            - np.tan(theta) * e_ab
-        )
+    # general formula, also valid at theta = 0
+    return (1 / r_ab) * (
+        (np.cross(e_ac, e_ad) / (np.cos(theta) * np.sin(phi_b)))
+        - np.tan(theta) * e_ab
+    )
 
 
 def B_Matrix_Entry_OutOfPlane_AtomC(    
@@ -642,20 +641,17 @@ def B_Matrix_Entry_OutOfPlane_AtomC(
     phi_c = bond_angle(Coordinates_AtomB, Coordinates_AtomA, Coordinates_AtomD)
     phi_d = bond_angle(Coordinates_AtomB, Coordinates_AtomA, Coordinates_AtomC)
     sin_theta = np.inner(e_ab, (np.cross(e_ac, e_ad) / np.sin(phi_b)))
-    theta = np.arcsin(np.clip(sin_theta, 0, 1.0))
+    # signed theta, clip to [-1, 1]
+    theta = np.arcsin(np.clip(sin_theta, -1.0, 1.0))
 
-    if np.isclose(theta, 0):
-        return (1 / r_ac) * (
-            (np.cross(e_ac, e_ad) / (np.sin(phi_b))) * (np.sin(phi_c) / np.sin(phi_b))
+    # general formula, also valid at theta = 0
+    return (1 / r_ac) * (
+        (np.cross(e_ac, e_ad) / (np.sin(phi_b)))
+        * (
+            (np.cos(phi_b) * np.cos(phi_c) - np.cos(phi_d))
+            / (np.cos(theta) * np.square(np.sin(phi_b)))
         )
-    else:
-        return (1 / r_ac) * (
-            (np.cross(e_ac, e_ad) / (np.sin(phi_b)))
-            * (
-                (np.cos(phi_b) * np.cos(phi_c) - np.cos(phi_d))
-                / (np.cos(theta) * np.square(np.sin(phi_b)))
-            )
-        )
+    )
 
 
 def B_Matrix_Entry_OutOfPlane_AtomD(
@@ -683,20 +679,17 @@ def B_Matrix_Entry_OutOfPlane_AtomD(
     phi_c = bond_angle(Coordinates_AtomB, Coordinates_AtomA, Coordinates_AtomD)
     phi_d = bond_angle(Coordinates_AtomB, Coordinates_AtomA, Coordinates_AtomC)
     sin_theta = np.inner(e_ab, (np.cross(e_ac, e_ad) / np.sin(phi_b)))
-    theta = np.arcsin(np.clip(sin_theta, 0, 1.0))
+    # signed theta, clip to [-1, 1]
+    theta = np.arcsin(np.clip(sin_theta, -1.0, 1.0))
 
-    if np.isclose(theta, 0):
-        return (1 / r_ad) * (
-            (np.cross(e_ac, e_ad) / (np.sin(phi_b))) * (np.sin(phi_d) / np.sin(phi_b))
+    # general formula, also valid at theta = 0
+    return (1 / r_ad) * (
+        (np.cross(e_ac, e_ad) / (np.sin(phi_b)))
+        * (
+            (np.cos(phi_b) * np.cos(phi_d) - np.cos(phi_c))
+            / (np.cos(theta) * np.square(np.sin(phi_b)))
         )
-    else:
-        return (1 / r_ad) * (
-            (np.cross(e_ac, e_ad) / (np.sin(phi_b)))
-            * (
-                (np.cos(phi_b) * np.cos(phi_d) - np.cos(phi_c))
-                / (np.cos(theta) * np.square(np.sin(phi_b)))
-            )
-        )
+    )
 
 
 def B_Matrix_Entry_OutOfPlane_AtomA(
@@ -823,19 +816,20 @@ def b_matrix(atoms, bonds, angles, linear_angles, out_of_plane, dihedrals, idof)
             i_internal += 1
             n_used_linear_angles += 1
     for outofplane in out_of_plane:
+        # (central, wagging, C, D): A = coord[0], B = coord[1]
         index = [atom_index[a] * 3 for a in outofplane]
         coord = [coordinates[atom_index[a]] for a in outofplane]
         matrix[i_internal, index[0] : index[0] + 3] = B_Matrix_Entry_OutOfPlane_AtomA(
-            coord[1], coord[0], coord[2], coord[3]
+            coord[0], coord[1], coord[2], coord[3]
         )
         matrix[i_internal, index[1] : index[1] + 3] = B_Matrix_Entry_OutOfPlane_AtomB(
-            coord[1], coord[0], coord[2], coord[3]
+            coord[0], coord[1], coord[2], coord[3]
         )
         matrix[i_internal, index[2] : index[2] + 3] = B_Matrix_Entry_OutOfPlane_AtomC(
-            coord[1], coord[0], coord[2], coord[3]
+            coord[0], coord[1], coord[2], coord[3]
         )
         matrix[i_internal, index[3] : index[3] + 3] = B_Matrix_Entry_OutOfPlane_AtomD(
-            coord[1], coord[0], coord[2], coord[3]
+            coord[0], coord[1], coord[2], coord[3]
         )
         i_internal += 1
     for dihedral in dihedrals:

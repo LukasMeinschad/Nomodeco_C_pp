@@ -17,3 +17,71 @@ int age = 20;
 status = (age >= 18) ? "Adult" : "Minor";
 }
 ``` 
+
+# Some Notes about Special Python Code
+
+Einstein Summation omits the $(\Sigma)$ symbol whenever an index appears twice in a single term. Core rules are:
+
++ When a variable appears twice in a single product term, you automatically sum over all possible values
++ A repeated index that gets summed over is a **dummy index**.
+
+Some common examples:
+
++ Dot Product $\sum_{i=1}^n a_i b_i \to a_ib_i \lor a^i b_i$ (where $i$ is a dummy index)
++ Matrix-vector product $y_i = \sum_{j=1}^n A_{ij} x_j \to y_i = A_{ij} x_j$ (where $j$ is a dummy index)
++ Matrix multiplication $C_{ik} = \sum_{j=1}^n A_{ij} B_{jk} \to C_{ik} = A_{ij} B_{jk}$ (where $j$ is a dummy index)
++ Matrix trace $\sum_{i=1}^n A_{ii} \to A_{ii}$ (where $i$ is a dummy index)
++ Divergence of a vector field $\nabla \cdot \mathbf{F} = \sum_{i=1}^n \frac{\partial F_i}{\partial x_i} \to \frac{\partial F_i}{\partial x_i}$ (where $i$ is a dummy index)
+
+In `numpy`, the `einsum` function can be used to perform this operations efficiently:
+
+```python
+import numpy as np
+np.einsum('inputs -> outputs', array1, array2)
+```
+
+Lets take $v$ and $w$ as 1D vectors and $A$ and $B$ are 2D matrices. Some common operations are:
+
+**Transpose**
+
+```python
+np.einsum('ij -> ji', A)  # Transpose of matrix A
+```
+
+**Sum all elements**
+
+```python
+np.einsum('ij ->', A)  # Sum of all elements in matrix A
+```
+
+**Column and Row Sums**
+
+```python
+np.einsum('ij -> i', A)  # Sum of each row in matrix A
+np.einsum('ij -> j', A)  # Sum of each column in matrix A
+```
+**Dot Product*
+
+```python
+np.einsum('i,i->', v, w)  # Dot product of vectors
+```
+
+**Outer product**
+
+```python
+np.einsum('i,j->ij', v, w)  # Outer product of vectors
+```
+
+**Matrix Multiplication**
+
+```python
+np.einsum('ik,kj->ij', A, B)  # Matrix multiplication of A and B
+```
+
+## Numba Specialities
+
+The decorates `@njit` compiles a python function into machine code without Python interpreter overhead
+
++ `cache=True` allows the compiled function to be stored (typically inside `__pycache__` folder) so that it can be reused in future runs without recompilation, which can save time if the function is called multiple times.
+
++ `inline=True`instruct numba to inline the function at the IR level, this can improve performance by eliminating function call overhead, especially for small functions that are called frequently.
