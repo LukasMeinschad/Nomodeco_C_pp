@@ -187,19 +187,6 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named nomodeco
-
-# Build rule for target.
-nomodeco: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nomodeco
-.PHONY : nomodeco
-
-# fast build rule for target.
-nomodeco/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco.dir/build.make CMakeFiles/nomodeco.dir/build
-.PHONY : nomodeco/fast
-
-#=============================================================================
 # Target rules for targets named test_finite_difference
 
 # Build rule for target.
@@ -237,6 +224,32 @@ test_internal_coords: cmake_check_build_system
 test_internal_coords/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_internal_coords.dir/build.make CMakeFiles/test_internal_coords.dir/build
 .PHONY : test_internal_coords/fast
+
+#=============================================================================
+# Target rules for targets named nomodeco
+
+# Build rule for target.
+nomodeco: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nomodeco
+.PHONY : nomodeco
+
+# fast build rule for target.
+nomodeco/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco.dir/build.make CMakeFiles/nomodeco.dir/build
+.PHONY : nomodeco/fast
+
+#=============================================================================
+# Target rules for targets named test_bmatrix_fd
+
+# Build rule for target.
+test_bmatrix_fd: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_bmatrix_fd
+.PHONY : test_bmatrix_fd
+
+# fast build rule for target.
+test_bmatrix_fd/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_fd.dir/build.make CMakeFiles/test_bmatrix_fd.dir/build
+.PHONY : test_bmatrix_fd/fast
 
 #=============================================================================
 # Target rules for targets named test_geometry
@@ -370,6 +383,33 @@ src/bmatrix.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/bmatrix.cpp.s
 .PHONY : src/bmatrix.cpp.s
 
+src/bmatrix_fd.o: src/bmatrix_fd.cpp.o
+
+.PHONY : src/bmatrix_fd.o
+
+# target to build an object file
+src/bmatrix_fd.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.o
+.PHONY : src/bmatrix_fd.cpp.o
+
+src/bmatrix_fd.i: src/bmatrix_fd.cpp.i
+
+.PHONY : src/bmatrix_fd.i
+
+# target to preprocess a source file
+src/bmatrix_fd.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.i
+.PHONY : src/bmatrix_fd.cpp.i
+
+src/bmatrix_fd.s: src/bmatrix_fd.cpp.s
+
+.PHONY : src/bmatrix_fd.s
+
+# target to generate assembly for a file
+src/bmatrix_fd.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.s
+.PHONY : src/bmatrix_fd.cpp.s
+
 tests/cpp/test_bmatrix.o: tests/cpp/test_bmatrix.cpp.o
 
 .PHONY : tests/cpp/test_bmatrix.o
@@ -396,6 +436,33 @@ tests/cpp/test_bmatrix.s: tests/cpp/test_bmatrix.cpp.s
 tests/cpp/test_bmatrix.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix.dir/build.make CMakeFiles/test_bmatrix.dir/tests/cpp/test_bmatrix.cpp.s
 .PHONY : tests/cpp/test_bmatrix.cpp.s
+
+tests/cpp/test_bmatrix_fd.o: tests/cpp/test_bmatrix_fd.cpp.o
+
+.PHONY : tests/cpp/test_bmatrix_fd.o
+
+# target to build an object file
+tests/cpp/test_bmatrix_fd.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_fd.dir/build.make CMakeFiles/test_bmatrix_fd.dir/tests/cpp/test_bmatrix_fd.cpp.o
+.PHONY : tests/cpp/test_bmatrix_fd.cpp.o
+
+tests/cpp/test_bmatrix_fd.i: tests/cpp/test_bmatrix_fd.cpp.i
+
+.PHONY : tests/cpp/test_bmatrix_fd.i
+
+# target to preprocess a source file
+tests/cpp/test_bmatrix_fd.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_fd.dir/build.make CMakeFiles/test_bmatrix_fd.dir/tests/cpp/test_bmatrix_fd.cpp.i
+.PHONY : tests/cpp/test_bmatrix_fd.cpp.i
+
+tests/cpp/test_bmatrix_fd.s: tests/cpp/test_bmatrix_fd.cpp.s
+
+.PHONY : tests/cpp/test_bmatrix_fd.s
+
+# target to generate assembly for a file
+tests/cpp/test_bmatrix_fd.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_fd.dir/build.make CMakeFiles/test_bmatrix_fd.dir/tests/cpp/test_bmatrix_fd.cpp.s
+.PHONY : tests/cpp/test_bmatrix_fd.cpp.s
 
 tests/cpp/test_finite_difference.o: tests/cpp/test_finite_difference.cpp.o
 
@@ -498,6 +565,7 @@ help:
 	@echo "... nomodeco"
 	@echo "... nomodeco_core"
 	@echo "... test_bmatrix"
+	@echo "... test_bmatrix_fd"
 	@echo "... test_finite_difference"
 	@echo "... test_geometry"
 	@echo "... test_internal_coords"
@@ -507,9 +575,15 @@ help:
 	@echo "... src/bmatrix.o"
 	@echo "... src/bmatrix.i"
 	@echo "... src/bmatrix.s"
+	@echo "... src/bmatrix_fd.o"
+	@echo "... src/bmatrix_fd.i"
+	@echo "... src/bmatrix_fd.s"
 	@echo "... tests/cpp/test_bmatrix.o"
 	@echo "... tests/cpp/test_bmatrix.i"
 	@echo "... tests/cpp/test_bmatrix.s"
+	@echo "... tests/cpp/test_bmatrix_fd.o"
+	@echo "... tests/cpp/test_bmatrix_fd.i"
+	@echo "... tests/cpp/test_bmatrix_fd.s"
 	@echo "... tests/cpp/test_finite_difference.o"
 	@echo "... tests/cpp/test_finite_difference.i"
 	@echo "... tests/cpp/test_finite_difference.s"

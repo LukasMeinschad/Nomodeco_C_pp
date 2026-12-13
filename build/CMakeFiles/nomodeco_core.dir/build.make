@@ -89,17 +89,32 @@ CMakeFiles/nomodeco_core.dir/src/bmatrix.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/nomodeco_core.dir/src/bmatrix.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/storage_6/lme/nomodeco_c_pp/src/bmatrix.cpp -o CMakeFiles/nomodeco_core.dir/src/bmatrix.cpp.s
 
+CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.o: CMakeFiles/nomodeco_core.dir/flags.make
+CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.o: ../src/bmatrix_fd.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.o -c /media/storage_6/lme/nomodeco_c_pp/src/bmatrix_fd.cpp
+
+CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/storage_6/lme/nomodeco_c_pp/src/bmatrix_fd.cpp > CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.i
+
+CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/storage_6/lme/nomodeco_c_pp/src/bmatrix_fd.cpp -o CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.s
+
 # Object files for target nomodeco_core
 nomodeco_core_OBJECTS = \
-"CMakeFiles/nomodeco_core.dir/src/bmatrix.cpp.o"
+"CMakeFiles/nomodeco_core.dir/src/bmatrix.cpp.o" \
+"CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.o"
 
 # External object files for target nomodeco_core
 nomodeco_core_EXTERNAL_OBJECTS =
 
 libnomodeco_core.a: CMakeFiles/nomodeco_core.dir/src/bmatrix.cpp.o
+libnomodeco_core.a: CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.o
 libnomodeco_core.a: CMakeFiles/nomodeco_core.dir/build.make
 libnomodeco_core.a: CMakeFiles/nomodeco_core.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libnomodeco_core.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX static library libnomodeco_core.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/nomodeco_core.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/nomodeco_core.dir/link.txt --verbose=$(VERBOSE)
 

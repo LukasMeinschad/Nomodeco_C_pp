@@ -12,7 +12,19 @@ Eigen/Dense
 vector
 -
 
-../include/nomodeco/geometry.hpp
+../include/nomodeco/bmatrix_fd.hpp
+nomodeco/bmatrix.hpp
+../include/nomodeco/nomodeco/bmatrix.hpp
+nomodeco/finite_difference.hpp
+../include/nomodeco/nomodeco/finite_difference.hpp
+
+../include/nomodeco/finite_difference.hpp
+functional
+-
+stdexcept
+-
+
+../include/nomodeco/internal_coords.hpp
 algorithm
 -
 cmath
@@ -20,21 +32,21 @@ cmath
 nomodeco/bmatrix.hpp
 ../include/nomodeco/nomodeco/bmatrix.hpp
 
-/media/storage_6/lme/nomodeco_c_pp/src/bmatrix.cpp
-nomodeco/bmatrix.hpp
-/media/storage_6/lme/nomodeco_c_pp/src/nomodeco/bmatrix.hpp
-nomodeco/geometry.hpp
-/media/storage_6/lme/nomodeco_c_pp/src/nomodeco/geometry.hpp
-algorithm
--
+/media/storage_6/lme/nomodeco_c_pp/src/bmatrix_fd.cpp
+nomodeco/bmatrix_fd.hpp
+/media/storage_6/lme/nomodeco_c_pp/src/nomodeco/bmatrix_fd.hpp
 cmath
+-
+functional
 -
 stdexcept
 -
 string
 -
-omp.h
+vector
 -
+nomodeco/internal_coords.hpp
+/media/storage_6/lme/nomodeco_c_pp/src/nomodeco/internal_coords.hpp
 
 /usr/include/eigen3/Eigen/Cholesky
 Core

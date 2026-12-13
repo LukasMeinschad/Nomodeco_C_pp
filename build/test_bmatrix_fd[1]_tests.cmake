@@ -1,0 +1,7 @@
+add_test( WaterFD.GeometryValues /media/storage_6/lme/nomodeco_c_pp/build/test_bmatrix_fd [==[--gtest_filter=WaterFD.GeometryValues]==] --gtest_also_run_disabled_tests)
+set_tests_properties( WaterFD.GeometryValues PROPERTIES WORKING_DIRECTORY /media/storage_6/lme/nomodeco_c_pp/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test( WaterFD.MatchesAnalyticBMatrix /media/storage_6/lme/nomodeco_c_pp/build/test_bmatrix_fd [==[--gtest_filter=WaterFD.MatchesAnalyticBMatrix]==] --gtest_also_run_disabled_tests)
+set_tests_properties( WaterFD.MatchesAnalyticBMatrix PROPERTIES WORKING_DIRECTORY /media/storage_6/lme/nomodeco_c_pp/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test( WaterFD.BondRowIsUnit /media/storage_6/lme/nomodeco_c_pp/build/test_bmatrix_fd [==[--gtest_filter=WaterFD.BondRowIsUnit]==] --gtest_also_run_disabled_tests)
+set_tests_properties( WaterFD.BondRowIsUnit PROPERTIES WORKING_DIRECTORY /media/storage_6/lme/nomodeco_c_pp/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set( test_bmatrix_fd_TESTS WaterFD.GeometryValues WaterFD.MatchesAnalyticBMatrix WaterFD.BondRowIsUnit)
