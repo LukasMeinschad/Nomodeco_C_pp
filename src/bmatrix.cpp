@@ -84,10 +84,10 @@ TorsionEntries torsion_entries(const Vec3& A, const Vec3& B, const Vec3& C, cons
     e.d = -x_c / (r_cd * sin2_c);       // = (e_ca x e_dc) / (r_cd sin^2)
     e.a = x_a / (r_ab * sin2_a)
         - (cos_a / (r_ac * sin2_a)) * x_a
-        - (cos_c / (r_ac * sin2_c)) * x_c;
+        + (cos_c / (r_ac * sin2_c)) * x_c;  // cross-plane term is + (Wilson)
     e.c = x_c / (r_cd * sin2_c)
         - (cos_c / (r_ac * sin2_c)) * x_c
-        - (cos_a / (r_ac * sin2_a)) * x_a;
+        + (cos_a / (r_ac * sin2_a)) * x_a;  // cross-plane term is + (Wilson)
     return e;
 }
 
