@@ -1,0 +1,7 @@
+add_test( FiniteDifference.DerivativeOfSine /media/storage_6/lme/nomodeco_c_pp/build/test_finite_difference [==[--gtest_filter=FiniteDifference.DerivativeOfSine]==] --gtest_also_run_disabled_tests)
+set_tests_properties( FiniteDifference.DerivativeOfSine PROPERTIES WORKING_DIRECTORY /media/storage_6/lme/nomodeco_c_pp/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test( FiniteDifference.ExactForPolynomials /media/storage_6/lme/nomodeco_c_pp/build/test_finite_difference [==[--gtest_filter=FiniteDifference.ExactForPolynomials]==] --gtest_also_run_disabled_tests)
+set_tests_properties( FiniteDifference.ExactForPolynomials PROPERTIES WORKING_DIRECTORY /media/storage_6/lme/nomodeco_c_pp/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test( FiniteDifference.ConvergenceOrder /media/storage_6/lme/nomodeco_c_pp/build/test_finite_difference [==[--gtest_filter=FiniteDifference.ConvergenceOrder]==] --gtest_also_run_disabled_tests)
+set_tests_properties( FiniteDifference.ConvergenceOrder PROPERTIES WORKING_DIRECTORY /media/storage_6/lme/nomodeco_c_pp/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set( test_finite_difference_TESTS FiniteDifference.DerivativeOfSine FiniteDifference.ExactForPolynomials FiniteDifference.ConvergenceOrder)

@@ -87,49 +87,17 @@ install/strip/fast: preinstall/fast
 	/usr/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
 .PHONY : install/strip/fast
 
-# Special rule for the target install
-install: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Install the project..."
-	/usr/bin/cmake -P cmake_install.cmake
-.PHONY : install
+# Special rule for the target install/local
+install/local: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
+	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+.PHONY : install/local
 
-# Special rule for the target install
-install/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Install the project..."
-	/usr/bin/cmake -P cmake_install.cmake
-.PHONY : install/fast
-
-# Special rule for the target list_install_components
-list_install_components:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Available install components are: \"gmock\" \"gtest\""
-.PHONY : list_install_components
-
-# Special rule for the target list_install_components
-list_install_components/fast: list_install_components
-
-.PHONY : list_install_components/fast
-
-# Special rule for the target rebuild_cache
-rebuild_cache:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Running CMake to regenerate build system..."
-	/usr/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
-.PHONY : rebuild_cache
-
-# Special rule for the target rebuild_cache
-rebuild_cache/fast: rebuild_cache
-
-.PHONY : rebuild_cache/fast
-
-# Special rule for the target edit_cache
-edit_cache:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Running CMake cache editor..."
-	/usr/bin/ccmake -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
-.PHONY : edit_cache
-
-# Special rule for the target edit_cache
-edit_cache/fast: edit_cache
-
-.PHONY : edit_cache/fast
+# Special rule for the target install/local
+install/local/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
+	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+.PHONY : install/local/fast
 
 # Special rule for the target test
 test:
@@ -142,17 +110,49 @@ test/fast: test
 
 .PHONY : test/fast
 
-# Special rule for the target install/local
-install/local: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
-	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
-.PHONY : install/local
+# Special rule for the target edit_cache
+edit_cache:
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Running CMake cache editor..."
+	/usr/bin/ccmake -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+.PHONY : edit_cache
 
-# Special rule for the target install/local
-install/local/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
-	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
-.PHONY : install/local/fast
+# Special rule for the target edit_cache
+edit_cache/fast: edit_cache
+
+.PHONY : edit_cache/fast
+
+# Special rule for the target rebuild_cache
+rebuild_cache:
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Running CMake to regenerate build system..."
+	/usr/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+.PHONY : rebuild_cache
+
+# Special rule for the target rebuild_cache
+rebuild_cache/fast: rebuild_cache
+
+.PHONY : rebuild_cache/fast
+
+# Special rule for the target list_install_components
+list_install_components:
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Available install components are: \"gmock\" \"gtest\""
+.PHONY : list_install_components
+
+# Special rule for the target list_install_components
+list_install_components/fast: list_install_components
+
+.PHONY : list_install_components/fast
+
+# Special rule for the target install
+install: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Install the project..."
+	/usr/bin/cmake -P cmake_install.cmake
+.PHONY : install
+
+# Special rule for the target install
+install/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Install the project..."
+	/usr/bin/cmake -P cmake_install.cmake
+.PHONY : install/fast
 
 # The main all target
 all: cmake_check_build_system
@@ -187,17 +187,30 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named test_internal_coords
+# Target rules for targets named nomodeco
 
 # Build rule for target.
-test_internal_coords: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_internal_coords
-.PHONY : test_internal_coords
+nomodeco: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nomodeco
+.PHONY : nomodeco
 
 # fast build rule for target.
-test_internal_coords/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_internal_coords.dir/build.make CMakeFiles/test_internal_coords.dir/build
-.PHONY : test_internal_coords/fast
+nomodeco/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco.dir/build.make CMakeFiles/nomodeco.dir/build
+.PHONY : nomodeco/fast
+
+#=============================================================================
+# Target rules for targets named test_finite_difference
+
+# Build rule for target.
+test_finite_difference: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_finite_difference
+.PHONY : test_finite_difference
+
+# fast build rule for target.
+test_finite_difference/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_finite_difference.dir/build.make CMakeFiles/test_finite_difference.dir/build
+.PHONY : test_finite_difference/fast
 
 #=============================================================================
 # Target rules for targets named test_bmatrix
@@ -211,6 +224,19 @@ test_bmatrix: cmake_check_build_system
 test_bmatrix/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix.dir/build.make CMakeFiles/test_bmatrix.dir/build
 .PHONY : test_bmatrix/fast
+
+#=============================================================================
+# Target rules for targets named test_internal_coords
+
+# Build rule for target.
+test_internal_coords: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_internal_coords
+.PHONY : test_internal_coords
+
+# fast build rule for target.
+test_internal_coords/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_internal_coords.dir/build.make CMakeFiles/test_internal_coords.dir/build
+.PHONY : test_internal_coords/fast
 
 #=============================================================================
 # Target rules for targets named test_geometry
@@ -237,19 +263,6 @@ nomodeco_core: cmake_check_build_system
 nomodeco_core/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/build
 .PHONY : nomodeco_core/fast
-
-#=============================================================================
-# Target rules for targets named nomodeco
-
-# Build rule for target.
-nomodeco: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nomodeco
-.PHONY : nomodeco
-
-# fast build rule for target.
-nomodeco/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco.dir/build.make CMakeFiles/nomodeco.dir/build
-.PHONY : nomodeco/fast
 
 #=============================================================================
 # Target rules for targets named gmock_main
@@ -384,6 +397,33 @@ tests/cpp/test_bmatrix.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix.dir/build.make CMakeFiles/test_bmatrix.dir/tests/cpp/test_bmatrix.cpp.s
 .PHONY : tests/cpp/test_bmatrix.cpp.s
 
+tests/cpp/test_finite_difference.o: tests/cpp/test_finite_difference.cpp.o
+
+.PHONY : tests/cpp/test_finite_difference.o
+
+# target to build an object file
+tests/cpp/test_finite_difference.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_finite_difference.dir/build.make CMakeFiles/test_finite_difference.dir/tests/cpp/test_finite_difference.cpp.o
+.PHONY : tests/cpp/test_finite_difference.cpp.o
+
+tests/cpp/test_finite_difference.i: tests/cpp/test_finite_difference.cpp.i
+
+.PHONY : tests/cpp/test_finite_difference.i
+
+# target to preprocess a source file
+tests/cpp/test_finite_difference.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_finite_difference.dir/build.make CMakeFiles/test_finite_difference.dir/tests/cpp/test_finite_difference.cpp.i
+.PHONY : tests/cpp/test_finite_difference.cpp.i
+
+tests/cpp/test_finite_difference.s: tests/cpp/test_finite_difference.cpp.s
+
+.PHONY : tests/cpp/test_finite_difference.s
+
+# target to generate assembly for a file
+tests/cpp/test_finite_difference.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_finite_difference.dir/build.make CMakeFiles/test_finite_difference.dir/tests/cpp/test_finite_difference.cpp.s
+.PHONY : tests/cpp/test_finite_difference.cpp.s
+
 tests/cpp/test_geometry.o: tests/cpp/test_geometry.cpp.o
 
 .PHONY : tests/cpp/test_geometry.o
@@ -458,6 +498,7 @@ help:
 	@echo "... nomodeco"
 	@echo "... nomodeco_core"
 	@echo "... test_bmatrix"
+	@echo "... test_finite_difference"
 	@echo "... test_geometry"
 	@echo "... test_internal_coords"
 	@echo "... main.o"
@@ -469,6 +510,9 @@ help:
 	@echo "... tests/cpp/test_bmatrix.o"
 	@echo "... tests/cpp/test_bmatrix.i"
 	@echo "... tests/cpp/test_bmatrix.s"
+	@echo "... tests/cpp/test_finite_difference.o"
+	@echo "... tests/cpp/test_finite_difference.i"
+	@echo "... tests/cpp/test_finite_difference.s"
 	@echo "... tests/cpp/test_geometry.o"
 	@echo "... tests/cpp/test_geometry.i"
 	@echo "... tests/cpp/test_geometry.s"
