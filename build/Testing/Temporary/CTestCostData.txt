@@ -1,9 +1,0 @@
-Unit.PointsFromPtoQ 3 0.0012461
-Unit.HasLengthOne 3 0.00141009
-CosAngle.RightAngle 3 0.00125083
-CosAngle.KnownAngles 2 0.00167246
-SinFromCos.MatchesStdSin 2 0.00190557
-Atom.ReturnsRowOfCoordinateMatrix 2 0.001672
-Put.WritesIntoCorrectColumns 2 0.00173447
-Put.OverwritesInsteadOfAdding 2 0.00164681
----

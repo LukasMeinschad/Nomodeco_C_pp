@@ -72,6 +72,7 @@ CMAKE_BINARY_DIR = /media/storage_6/lme/nomodeco_c_pp/build
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
+all: CMakeFiles/test_internal_coords.dir/all
 all: CMakeFiles/test_bmatrix.dir/all
 all: CMakeFiles/test_geometry.dir/all
 all: CMakeFiles/nomodeco_core.dir/all
@@ -86,6 +87,7 @@ preinstall: _deps/googletest-build/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
+clean: CMakeFiles/test_internal_coords.dir/clean
 clean: CMakeFiles/test_bmatrix.dir/clean
 clean: CMakeFiles/test_geometry.dir/clean
 clean: CMakeFiles/nomodeco_core.dir/clean
@@ -155,12 +157,41 @@ _deps/googletest-build/googletest/clean: _deps/googletest-build/googletest/CMake
 .PHONY : _deps/googletest-build/googletest/clean
 
 #=============================================================================
+# Target rules for target CMakeFiles/test_internal_coords.dir
+
+# All Build rule for target.
+CMakeFiles/test_internal_coords.dir/all: CMakeFiles/nomodeco_core.dir/all
+CMakeFiles/test_internal_coords.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
+CMakeFiles/test_internal_coords.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_internal_coords.dir/build.make CMakeFiles/test_internal_coords.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_internal_coords.dir/build.make CMakeFiles/test_internal_coords.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build/CMakeFiles --progress-num=17,18 "Built target test_internal_coords"
+.PHONY : CMakeFiles/test_internal_coords.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/test_internal_coords.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build/CMakeFiles 8
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_internal_coords.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build/CMakeFiles 0
+.PHONY : CMakeFiles/test_internal_coords.dir/rule
+
+# Convenience name for target.
+test_internal_coords: CMakeFiles/test_internal_coords.dir/rule
+
+.PHONY : test_internal_coords
+
+# clean rule for target.
+CMakeFiles/test_internal_coords.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_internal_coords.dir/build.make CMakeFiles/test_internal_coords.dir/clean
+.PHONY : CMakeFiles/test_internal_coords.dir/clean
+
+#=============================================================================
 # Target rules for target CMakeFiles/test_bmatrix.dir
 
 # All Build rule for target.
+CMakeFiles/test_bmatrix.dir/all: CMakeFiles/nomodeco_core.dir/all
 CMakeFiles/test_bmatrix.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
 CMakeFiles/test_bmatrix.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
-CMakeFiles/test_bmatrix.dir/all: CMakeFiles/nomodeco_core.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix.dir/build.make CMakeFiles/test_bmatrix.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix.dir/build.make CMakeFiles/test_bmatrix.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build/CMakeFiles --progress-num=13,14 "Built target test_bmatrix"

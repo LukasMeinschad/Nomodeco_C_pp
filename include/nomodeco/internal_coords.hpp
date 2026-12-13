@@ -22,6 +22,29 @@ namespace nomodeco {
         const Vec3 u = p - vertex, w = q - vertex;
         return std::acos(std::clamp(u.dot(w) / (u.norm() * w.norm()), -1.0, 1.0));
     }
-    
 
+    // Dihedral angle of the chain p0-p1-p2-p3 in radiands with range (-pi, pi]
+    inline double dihedral(const Vec3& p0, const Vec3& p1, const Vec3& p2, const Vec3& p3) {
+        const Vec3 b0 = p1 - p0, b1 = p2 - p1, b2 = p3 - p2;
+        const Vec3 n1 = b0.cross(b1), n2 = b1.cross(b2); // Normal vectors
+        return std::atan2(b1.norm() * b0.dot(n2), n1.dot(n2));
+    }
+
+    // Out-of-plance angle:
+    // Bond center -> wag and the planne spanned by center -> c and d 
+    inline double out_of_plane_angle(const Vec3& center, const Vec3& wag, const Vec3& c, const Vec3& d) {
+        const Vec3 e_w = (wag - center).normalized();
+        const Vec3 n = (c - center).normalized().cross((d - center).normalized());
+        return std::asin(std::clamp(e_w.dot(n) / n.norm(), -1.0, 1.0));
+    }
+
+    // Linear bend of chain c - center - b with:
+    // Axis is unit vector along molecule
+    // direction is the unit vector of the bend direction, perpencidular to the axis
+    inline double linear_bend(const Vec3& center, const Vec3& b, const Vec3& c,
+                          const Vec3& axis, const Vec3& direction) {
+    const Vec3 cb = b - center, cc = c - center;
+    return -(std::atan2(cb.dot(direction), cb.dot(axis)) +
+             std::atan2(cc.dot(direction), -cc.dot(axis)));
+}
 }

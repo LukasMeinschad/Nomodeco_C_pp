@@ -87,18 +87,6 @@ install/strip/fast: preinstall/fast
 	/usr/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
 .PHONY : install/strip/fast
 
-# Special rule for the target install/local
-install/local: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
-	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
-.PHONY : install/local
-
-# Special rule for the target install/local
-install/local/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
-	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
-.PHONY : install/local/fast
-
 # Special rule for the target install
 install: preinstall
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Install the project..."
@@ -154,6 +142,18 @@ test/fast: test
 
 .PHONY : test/fast
 
+# Special rule for the target install/local
+install/local: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
+	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+.PHONY : install/local
+
+# Special rule for the target install/local
+install/local/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
+	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+.PHONY : install/local/fast
+
 # The main all target
 all: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build/CMakeFiles /media/storage_6/lme/nomodeco_c_pp/build//CMakeFiles/progress.marks
@@ -185,6 +185,19 @@ preinstall/fast:
 depend:
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
+
+#=============================================================================
+# Target rules for targets named test_internal_coords
+
+# Build rule for target.
+test_internal_coords: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_internal_coords
+.PHONY : test_internal_coords
+
+# fast build rule for target.
+test_internal_coords/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_internal_coords.dir/build.make CMakeFiles/test_internal_coords.dir/build
+.PHONY : test_internal_coords/fast
 
 #=============================================================================
 # Target rules for targets named test_bmatrix
@@ -398,6 +411,33 @@ tests/cpp/test_geometry.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_geometry.dir/build.make CMakeFiles/test_geometry.dir/tests/cpp/test_geometry.cpp.s
 .PHONY : tests/cpp/test_geometry.cpp.s
 
+tests/cpp/test_internal_coords.o: tests/cpp/test_internal_coords.cpp.o
+
+.PHONY : tests/cpp/test_internal_coords.o
+
+# target to build an object file
+tests/cpp/test_internal_coords.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_internal_coords.dir/build.make CMakeFiles/test_internal_coords.dir/tests/cpp/test_internal_coords.cpp.o
+.PHONY : tests/cpp/test_internal_coords.cpp.o
+
+tests/cpp/test_internal_coords.i: tests/cpp/test_internal_coords.cpp.i
+
+.PHONY : tests/cpp/test_internal_coords.i
+
+# target to preprocess a source file
+tests/cpp/test_internal_coords.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_internal_coords.dir/build.make CMakeFiles/test_internal_coords.dir/tests/cpp/test_internal_coords.cpp.i
+.PHONY : tests/cpp/test_internal_coords.cpp.i
+
+tests/cpp/test_internal_coords.s: tests/cpp/test_internal_coords.cpp.s
+
+.PHONY : tests/cpp/test_internal_coords.s
+
+# target to generate assembly for a file
+tests/cpp/test_internal_coords.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_internal_coords.dir/build.make CMakeFiles/test_internal_coords.dir/tests/cpp/test_internal_coords.cpp.s
+.PHONY : tests/cpp/test_internal_coords.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -419,6 +459,7 @@ help:
 	@echo "... nomodeco_core"
 	@echo "... test_bmatrix"
 	@echo "... test_geometry"
+	@echo "... test_internal_coords"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
@@ -431,6 +472,9 @@ help:
 	@echo "... tests/cpp/test_geometry.o"
 	@echo "... tests/cpp/test_geometry.i"
 	@echo "... tests/cpp/test_geometry.s"
+	@echo "... tests/cpp/test_internal_coords.o"
+	@echo "... tests/cpp/test_internal_coords.i"
+	@echo "... tests/cpp/test_internal_coords.s"
 .PHONY : help
 
 

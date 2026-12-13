@@ -18,6 +18,10 @@ status = (age >= 18) ? "Adult" : "Minor";
 }
 ``` 
 
++ `#pragma once` is a preprocessor directive in C++ which ensures that a header file is included only once during a single compilation. This helps to prevent issues related to multiple inclusions of the same header file, such as redefinition errors.
+
+
+
 # Some Notes about Special Python Code
 
 Einstein Summation omits the $(\Sigma)$ symbol whenever an index appears twice in a single term. Core rules are:
