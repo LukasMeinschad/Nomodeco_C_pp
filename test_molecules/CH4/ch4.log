@@ -1,0 +1,1063 @@
+
+ Running default procedure: HF-SCF000
+
+ PROGRAM * ALASKA (Gradient of the energy)     Author: R. Lindh
+
+ Orbitals from record         2100.2
+
+ Number of closed-shell orbitals:  5 (  5 )
+ Number of occupied orbitals:      5 (  5 )
+
+ Number of electrons= 10     Singlet     Space symmetry=1      Wavefunction type: CLOSED          
+
+
+ SCF GRADIENT FOR STATE 1.1
+
+ Atom          dE/dx               dE/dy               dE/dz
+
+   1        -0.000000000         0.000000000         0.000000000
+   2         0.002206685         0.002206685         0.002206685
+   3        -0.002206685        -0.002206685         0.002206685
+   4        -0.002206685         0.002206685        -0.002206685
+   5         0.002206685        -0.002206685        -0.002206685
+
+ Nuclear force contribution to virial =         0.031481293
+
+ PQS Optimization using delocalized internal coordinates
+
+ Initial coordinates:
+
+ Atom          Charge        Mass          Coord
+ C             6.0000     12.0000     0.00000000     0.00000000     0.00000000
+ H             1.0000      1.0078     1.18886072     1.18886072     1.18886072
+ H             1.0000      1.0078    -1.18886072    -1.18886072     1.18886072
+ H             1.0000      1.0078    -1.18886072     1.18886072    -1.18886072
+ H             1.0000      1.0078     1.18886072    -1.18886072    -1.18886072
+
+ Options:  IOptC=   -1  IGen=     1  IType=    0  NMol=     1  NFix=     0  NDum=     0  NCons=    0  NCOMP=    0  NPCOMP=   0
+           NCnnct=   0  NDrive=   0  MaxDis=   0  IUpDAT=  -1  MaxCYC= 100  IHess=   -1  LThrsh= 165  IQmm=     0  IPRNT=    2  SCAN=     F  TSFlag=   F
+
+
+** GENERATION OF INTERNAL COORDINATES **
+
+ Generating primitive internal coordinates
+
+ OPTIMIZATION WILL USE DELOCALIZED INTERNAL COORDINATES
+ Reading points 1 to 1 from record 700.2,  wavefunction type=HF-SCF000       
+
+ Initial coordinates:
+
+ Atom          Charge        Mass          Coord
+ C             6.0000     12.0000     0.00000000     0.00000000     0.00000000
+ H             1.0000      1.0078     1.18886072     1.18886072     1.18886072
+ H             1.0000      1.0078    -1.18886072    -1.18886072     1.18886072
+ H             1.0000      1.0078    -1.18886072     1.18886072    -1.18886072
+ H             1.0000      1.0078     1.18886072    -1.18886072    -1.18886072
+
+
+** GEOMETRY OPTIMIZATION IN DELOCALIZED INTERNAL COORDINATES **
+   Searching for a Minimum
+
+                       Coordinates (Angstroms)
+     ATOM              X           Y           Z
+    1  c           0.000000    0.000000    0.000000
+    2  h           0.629118    0.629118    0.629118
+    3  h          -0.629118   -0.629118    0.629118
+    4  h          -0.629118    0.629118   -0.629118
+    5  h           0.629118   -0.629118   -0.629118
+   Point Group: TD    Number of degrees of freedom:   1
+
+
+   Energy is    -40.208933050
+
+
+ Generating delocalized internal coordinates
+
+ Transformed gradient to internal coordinates by solving linear equations directly
+ calling defhes,  ndeg=   1  nprim=   10  ihess=-1
+ Setting up Default Primitive Hessian
+ calling defHPRIM
+
+ Optimization cycle:  0  IOptC=-1  IGen= 1  NPrim=  10  NDEG=   1
+ calling ConINT
+ calling optint1
+
+  1 Hessian modes will be used to form the next step
+  Hessian Eigenvalues:
+     0.348515
+
+ Minimum Search - Taking Simple RFO Step
+
+ Solving AH equations explicitly.
+
+ eigenvalues of AH matrix
+     1-   2   -0.000168    0.348682
+
+ Taking root 1 of AH matrix
+ Value Taken    Lambda =  -0.00016758
+
+ D
+     1-   1   -0.021923
+ Step Taken.  Stepsize is  0.021923
+
+                             Maximum     Tolerance    Cnvgd?
+         Gradient           0.007644      0.000300      NO
+         Displacement       0.021923      0.000300      NO
+         Energy change    -40.208933      0.000001      NO
+
+
+ ** Cycle    1  Energy    -40.208933050   RMSG  0.00764   RMSD  0.02192 **
+ calling GetCART
+
+ Computing New Cartesian Coordinates by Inverse Iteration. Initial steplength=  0.021923, threshold=  5.0D-09, MAXIT=40,  MAXREP=10
+ it=   1, steplength=  0.2192D-01, stepmax=  0.2192D-01
+ it=   2, steplength=  0.1776D-14, stepmax=  0.1776D-14
+ Full backtransformation converged in  2 cycles. Step lengths:  0.021923 (internal),  0.021923 (cartesian)
+
+                       Coordinates (Angstroms)
+     ATOM              X           Y           Z
+    1  c           0.000000    0.000000    0.000000
+    2  h           0.625769    0.625769    0.625769
+    3  h          -0.625769   -0.625769    0.625769
+    4  h          -0.625769    0.625769   -0.625769
+    5  h           0.625769   -0.625769   -0.625769
+
+ Displacement from previous Coordinates is:  0.021923
+
+ Geometry written to block  2 of record 700
+
+
+ Recomputing integrals since geometry changed
+
+
+ PROGRAM * SEWARD (Integral evaluation for generally contracted gaussian basis sets)     Author: Roland Lindh, 1990
+
+ Geometry written to block  2 of record 700
+
+
+ Point group  C1  
+
+
+
+ ATOMIC COORDINATES
+
+ NR  ATOM    CHARGE       X              Y              Z
+
+   1  C       6.00    0.000000000    0.000000000    0.000000000
+   2  H       1.00    1.182532077    1.182532077    1.182532077
+   3  H       1.00   -1.182532077   -1.182532077    1.182532077
+   4  H       1.00   -1.182532077    1.182532077   -1.182532077
+   5  H       1.00    1.182532077   -1.182532077   -1.182532077
+
+ Bond lengths in Bohr (Angstrom)
+
+ 1-2  2.048205639  1-3  2.048205639  1-4  2.048205639  1-5  2.048205639
+     ( 1.083863747)     ( 1.083863747)     ( 1.083863747)     ( 1.083863747)
+
+ Bond angles
+
+  2-1-3  109.47122063   2-1-4  109.47122063   2-1-5  109.47122063   3-1-4  109.47122063
+
+  3-1-5  109.47122063   4-1-5  109.47122063
+
+ NUCLEAR CHARGE:                   10
+ NUMBER OF PRIMITIVE AOS:          64
+ NUMBER OF SYMMETRY AOS:           63
+ NUMBER OF CONTRACTIONS:           42   (   42A   )
+ NUMBER OF INNER CORE ORBITALS:     0   (    0A   )
+ NUMBER OF OUTER CORE ORBITALS:     1   (    1A   )
+ NUMBER OF VALENCE ORBITALS:        8   (    8A   )
+
+
+ NUCLEAR REPULSION ENERGY 13.51145319
+
+
+ Eigenvalues of metric
+
+         1 0.125E-01 0.227E-01 0.227E-01 0.227E-01 0.542E-01 0.542E-01 0.542E-01 0.543E-01
+
+
+ Contracted 2-electron integrals neglected if value below      1.0D-14
+ AO integral compression algorithm  1   Integral accuracy      1.0D-14
+
+     3.932 MB (compressed) written to integral file (100.0%)
+
+
+ NUMBER OF SORTED TWO-ELECTRON INTEGRALS:     408156.     BUFFER LENGTH:  32768
+ NUMBER OF SEGMENTS:   1  SEGMENT LENGTH:     408156      RECORD LENGTH: 524288
+
+ Memory used in sort:       0.97 MW
+
+ SORT1 READ      509930. AND WROTE      377919. INTEGRALS IN      2 RECORDS. CPU TIME:     0.01 SEC, REAL TIME:     0.01 SEC
+ SORT2 READ      377919. AND WROTE      408156. INTEGRALS IN     15 RECORDS. CPU TIME:     0.02 SEC, REAL TIME:     0.02 SEC
+
+ FILE SIZES:   FILE 1:    34.5 MBYTE,  FILE 4:     8.5 MBYTE,   TOTAL:     43.0 MBYTE
+
+ OPERATOR DM      FOR CENTER  0  COORDINATES:    0.000000    0.000000    0.000000
+
+ Program * Restricted Hartree-Fock
+
+ Molecular orbitals read from record     2100.2  Type=RHF/CANONICAL (state 1.1)
+
+ NELEC=   10   SYM=1   MS2= 0   THRE=1.0D-08   THRD=1.0D-06   THRG=1.0D-06  HFMA2=F  DIIS_START=2   DIIS_MAX=10   DIIS_INCORE=F
+
+ Level shifts:    0.00 (CLOSED)    0.00 (OPEN)    0.30 (GAP_MIN)
+
+ ITER           ETOT              DE          GRAD        DDIFF     DIIS  NEXP   TIME(IT)  TIME(TOT)  DIAG
+   1      -40.20899009     -40.20899009     0.00D+00     0.48D-01     0     0       0.00      0.00    start
+   2      -40.20900963      -0.00001954     0.36D-03     0.16D-03     1     0       0.00      0.01    diag
+   3      -40.20901117      -0.00000154     0.10D-03     0.53D-04     2     0       0.00      0.01    diag
+   4      -40.20901131      -0.00000014     0.26D-04     0.13D-04     3     0       0.00      0.01    diag
+   5      -40.20901131      -0.00000000     0.23D-05     0.29D-05     4     0       0.00      0.02    diag
+   6      -40.20901131      -0.00000000     0.25D-06     0.36D-06     5     0       0.00      0.02    diag
+   7      -40.20901131      -0.00000000     0.38D-07     0.44D-07     0     0       0.00      0.02    diag
+
+ Final occupancy:   5
+
+ !RHF STATE 1.1 Energy                -40.209011307581
+  RHF One-electron energy             -79.863837493801
+  RHF Two-electron energy              26.143372994975
+  RHF Kinetic energy                   40.189525275091
+  RHF Nuclear energy                   13.511453191245
+  RHF Virial quotient                  -1.000484853512
+
+ !RHF STATE 1.1 Dipole moment          -0.00000000     0.00000000    -0.00000000
+ Dipole moment /Debye                  -0.00000000     0.00000000    -0.00000000
+
+ Orbital energies:
+
+           1.1          2.1          3.1          4.1          5.1          6.1          7.1
+    -11.204812    -0.945180    -0.546185    -0.546185    -0.546185     0.162294     0.237512
+
+
+ HOMO      5.1    -0.546185 =     -14.8624eV
+ LUMO      6.1     0.162294 =       4.4162eV
+ LUMO-HOMO         0.708479 =      19.2787eV
+
+ Orbitals saved in record  2100.2
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      19       32.19       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER   
+
+              2       4        0.47       700     1000      520     2100   
+                                         GEOM     BASIS   MCVARS     RHF  
+
+ PROGRAMS   *          TOTAL      HF-SCF      HF-SCF         INT
+ CPU TIMES  *           0.68        0.15        0.06        0.21
+ REAL TIME  *           0.79 SEC
+ DISK USED  *          32.74 MB
+ **********************************************************************************************************************************
+
+ PROGRESS OF GEOMETRY OPTIMIZATION.    TOTAL CPU:         0.3 SEC
+   1   -40.20893305   -40.20901131    -0.00007826  0.00764418  0.00764418  0.00764418  0.02192306  0.02192306  0.02192306
+
+ **********************************************************************************************************************************
+
+ Current geometry (xyz format, in Angstrom)
+
+    5
+ HF-SCF000/6-311G(D,P)  ENERGY=-40.20901131
+ C           0.0000000000        0.0000000000        0.0000000000
+ H           0.6257690263        0.6257690263        0.6257690263
+ H          -0.6257690263       -0.6257690263        0.6257690263
+ H          -0.6257690263        0.6257690263       -0.6257690263
+ H           0.6257690263       -0.6257690263       -0.6257690263
+
+ **********************************************************************************************************************************
+
+ PROGRAM * ALASKA (Gradient of the energy)     Author: R. Lindh
+
+ Orbitals from record         2100.2
+
+ Number of closed-shell orbitals:  5 (  5 )
+ Number of occupied orbitals:      5 (  5 )
+
+ Number of electrons= 10     Singlet     Space symmetry=1      Wavefunction type: CLOSED          
+
+
+ SCF GRADIENT FOR STATE 1.1
+
+ Atom          dE/dx               dE/dy               dE/dz
+
+   1        -0.000000000         0.000000000        -0.000000000
+   2        -0.000157855        -0.000157855        -0.000157855
+   3         0.000157855         0.000157855        -0.000157855
+   4         0.000157855        -0.000157855         0.000157855
+   5        -0.000157855         0.000157855         0.000157855
+
+ Nuclear force contribution to virial =        -0.002240026
+
+ PQS Optimization using delocalized internal coordinates
+ Reading points 1 to 2 from record 700.2,  wavefunction type=HF-SCF000       
+
+ Initial coordinates:
+
+ Atom          Charge        Mass          Coord
+ C             6.0000     12.0000     0.00000000     0.00000000     0.00000000
+ H             1.0000      1.0078     1.18253208     1.18253208     1.18253208
+ H             1.0000      1.0078    -1.18253208    -1.18253208     1.18253208
+ H             1.0000      1.0078    -1.18253208     1.18253208    -1.18253208
+ H             1.0000      1.0078     1.18253208    -1.18253208    -1.18253208
+
+** REGENERATION OF INTERNAL COORDINATES **
+
+ Generating primitive internal coordinates
+
+ Cartesian Hessian Update
+ Hessian Updated using BFGS Update
+
+
+** GEOMETRY OPTIMIZATION IN DELOCALIZED INTERNAL COORDINATES **
+   Searching for a Minimum
+
+                       Coordinates (Angstroms)
+     ATOM              X           Y           Z
+    1  c           0.000000    0.000000    0.000000
+    2  h           0.625769    0.625769    0.625769
+    3  h          -0.625769   -0.625769    0.625769
+    4  h          -0.625769    0.625769   -0.625769
+    5  h           0.625769   -0.625769   -0.625769
+   Point Group: TD    Number of degrees of freedom:   1
+
+
+   Energy is    -40.209011308
+
+
+ Generating delocalized internal coordinates
+
+ Transformed gradient to internal coordinates by solving linear equations directly
+ calling UTPrim, igen= 1
+ calling updhes1, igen= 1  change=F  nprim=   10  ihess= 1  iupdat= 4
+ Hessian Updated using BFGS Update
+
+ Optimization cycle:  1  IOptC=-1  IGen= 1  NPrim=  10  NDEG=   1
+ calling ConINT
+ calling optint1
+
+  1 Hessian modes will be used to form the next step
+  Hessian Eigenvalues:
+     0.373625
+
+ Minimum Search - Taking Simple RFO Step
+
+ Solving AH equations explicitly.
+
+ eigenvalues of AH matrix
+     1-   2   -0.000001    0.373626
+
+ Taking root 1 of AH matrix
+ Value Taken    Lambda =  -0.00000080
+
+ D
+     1-   1    0.001464
+ Step Taken.  Stepsize is  0.001464
+
+                             Maximum     Tolerance    Cnvgd?
+         Gradient           0.007644      0.000300      NO
+         Displacement       0.021923      0.000300      NO
+         Energy change     -0.000078      0.000001      NO
+
+
+ ** Cycle    2  Energy    -40.209011308   RMSG  0.00055   RMSD  0.00146 **
+ calling GetCART
+
+ Computing New Cartesian Coordinates by Inverse Iteration. Initial steplength=  0.001464, threshold=  5.0D-09, MAXIT=40,  MAXREP=10
+ it=   1, steplength=  0.1464D-02, stepmax=  0.1464D-02
+ it=   2, steplength=  0.8882D-15, stepmax=  0.8882D-15
+ Full backtransformation converged in  2 cycles. Step lengths:  0.001464 (internal),  0.001464 (cartesian)
+
+                       Coordinates (Angstroms)
+     ATOM              X           Y           Z
+    1  c           0.000000    0.000000    0.000000
+    2  h           0.625993    0.625993    0.625993
+    3  h          -0.625993   -0.625993    0.625993
+    4  h          -0.625993    0.625993   -0.625993
+    5  h           0.625993   -0.625993   -0.625993
+
+ Displacement from previous Coordinates is:  0.001464
+
+ Geometry written to block  3 of record 700
+
+
+ Recomputing integrals since geometry changed
+
+
+ PROGRAM * SEWARD (Integral evaluation for generally contracted gaussian basis sets)     Author: Roland Lindh, 1990
+
+ Geometry written to block  3 of record 700
+
+
+ Point group  C1  
+
+
+
+ ATOMIC COORDINATES
+
+ NR  ATOM    CHARGE       X              Y              Z
+
+   1  C       6.00    0.000000000    0.000000000    0.000000000
+   2  H       1.00    1.182954572    1.182954572    1.182954572
+   3  H       1.00   -1.182954572   -1.182954572    1.182954572
+   4  H       1.00   -1.182954572    1.182954572   -1.182954572
+   5  H       1.00    1.182954572   -1.182954572   -1.182954572
+
+ Bond lengths in Bohr (Angstrom)
+
+ 1-2  2.048937422  1-3  2.048937422  1-4  2.048937422  1-5  2.048937422
+     ( 1.084250990)     ( 1.084250990)     ( 1.084250990)     ( 1.084250990)
+
+ Bond angles
+
+  2-1-3  109.47122063   2-1-4  109.47122063   2-1-5  109.47122063   3-1-4  109.47122063
+
+  3-1-5  109.47122063   4-1-5  109.47122063
+
+ NUCLEAR CHARGE:                   10
+ NUMBER OF PRIMITIVE AOS:          64
+ NUMBER OF SYMMETRY AOS:           63
+ NUMBER OF CONTRACTIONS:           42   (   42A   )
+ NUMBER OF INNER CORE ORBITALS:     0   (    0A   )
+ NUMBER OF OUTER CORE ORBITALS:     1   (    1A   )
+ NUMBER OF VALENCE ORBITALS:        8   (    8A   )
+
+
+ NUCLEAR REPULSION ENERGY 13.50662754
+
+
+ Eigenvalues of metric
+
+         1 0.125E-01 0.228E-01 0.228E-01 0.228E-01 0.542E-01 0.542E-01 0.542E-01 0.544E-01
+
+
+ Contracted 2-electron integrals neglected if value below      1.0D-14
+ AO integral compression algorithm  1   Integral accuracy      1.0D-14
+
+     3.932 MB (compressed) written to integral file (100.0%)
+
+
+ NUMBER OF SORTED TWO-ELECTRON INTEGRALS:     408156.     BUFFER LENGTH:  32768
+ NUMBER OF SEGMENTS:   1  SEGMENT LENGTH:     408156      RECORD LENGTH: 524288
+
+ Memory used in sort:       0.97 MW
+
+ SORT1 READ      509930. AND WROTE      377919. INTEGRALS IN      2 RECORDS. CPU TIME:     0.01 SEC, REAL TIME:     0.01 SEC
+ SORT2 READ      377919. AND WROTE      408156. INTEGRALS IN     15 RECORDS. CPU TIME:     0.02 SEC, REAL TIME:     0.02 SEC
+
+ FILE SIZES:   FILE 1:    34.5 MBYTE,  FILE 4:     8.5 MBYTE,   TOTAL:     43.0 MBYTE
+
+ OPERATOR DM      FOR CENTER  0  COORDINATES:    0.000000    0.000000    0.000000
+
+ Program * Restricted Hartree-Fock
+
+ Molecular orbitals read from record     2100.2  Type=RHF/CANONICAL (state 1.1)
+
+ NELEC=   10   SYM=1   MS2= 0   THRE=1.0D-08   THRD=1.0D-07   THRG=1.0D-07  HFMA2=F  DIIS_START=2   DIIS_MAX=10   DIIS_INCORE=F
+
+ Level shifts:    0.00 (CLOSED)    0.00 (OPEN)    0.30 (GAP_MIN)
+
+ ITER           ETOT              DE          GRAD        DDIFF     DIIS  NEXP   TIME(IT)  TIME(TOT)  DIAG
+   1      -40.20901161     -40.20901161     0.00D+00     0.48D-01     0     0       0.00      0.00    start
+   2      -40.20901169      -0.00000009     0.24D-04     0.11D-04     1     0       0.00      0.01    diag
+   3      -40.20901170      -0.00000001     0.67D-05     0.35D-05     2     0       0.00      0.01    diag
+   4      -40.20901170      -0.00000000     0.18D-05     0.87D-06     3     0       0.00      0.01    diag
+   5      -40.20901170      -0.00000000     0.15D-06     0.20D-06     4     0       0.00      0.01    diag
+   6      -40.20901170      -0.00000000     0.17D-07     0.24D-07     5     0       0.00      0.02    diag
+   7      -40.20901170       0.00000000     0.25D-08     0.29D-08     0     0       0.00      0.02    diag
+
+ Final occupancy:   5
+
+ !RHF STATE 1.1 Energy                -40.209011701819
+  RHF One-electron energy             -79.854722089493
+  RHF Two-electron energy              26.139082847139
+  RHF Kinetic energy                   40.187302023059
+  RHF Nuclear energy                   13.506627540535
+  RHF Virial quotient                  -1.000540212397
+
+ !RHF STATE 1.1 Dipole moment           0.00000000     0.00000000    -0.00000000
+ Dipole moment /Debye                   0.00000000     0.00000000    -0.00000000
+
+ Orbital energies:
+
+           1.1          2.1          3.1          4.1          5.1          6.1          7.1
+    -11.205005    -0.945018    -0.546085    -0.546085    -0.546085     0.162256     0.237482
+
+
+ HOMO      5.1    -0.546085 =     -14.8597eV
+ LUMO      6.1     0.162256 =       4.4152eV
+ LUMO-HOMO         0.708341 =      19.2750eV
+
+ Orbitals saved in record  2100.2
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      19       32.19       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER   
+
+              2       4        0.47       700     1000      520     2100   
+                                         GEOM     BASIS   MCVARS     RHF  
+
+ PROGRAMS   *          TOTAL      HF-SCF      HF-SCF         INT
+ CPU TIMES  *           0.94        0.13        0.06        0.21
+ REAL TIME  *           1.05 SEC
+ DISK USED  *          32.74 MB
+ **********************************************************************************************************************************
+
+ PROGRESS OF GEOMETRY OPTIMIZATION.    TOTAL CPU:         0.5 SEC
+   1   -40.20893305   -40.20901131    -0.00007826  0.00764418  0.00764418  0.00764418  0.02192306  0.02192306  0.02192306
+   2   -40.20901131   -40.20901170    -0.00000039  0.00054683  0.00054683  0.00054683  0.00146357  0.00146357  0.00146357
+
+ **********************************************************************************************************************************
+
+ Current geometry (xyz format, in Angstrom)
+
+    5
+ HF-SCF000/6-311G(D,P)  ENERGY=-40.20901170
+ C           0.0000000000        0.0000000000        0.0000000000
+ H           0.6259926011        0.6259926011        0.6259926011
+ H          -0.6259926011       -0.6259926011        0.6259926011
+ H          -0.6259926011        0.6259926011       -0.6259926011
+ H           0.6259926011       -0.6259926011       -0.6259926011
+
+ **********************************************************************************************************************************
+
+ PROGRAM * ALASKA (Gradient of the energy)     Author: R. Lindh
+
+ Orbitals from record         2100.2
+
+ Number of closed-shell orbitals:  5 (  5 )
+ Number of occupied orbitals:      5 (  5 )
+
+ Number of electrons= 10     Singlet     Space symmetry=1      Wavefunction type: CLOSED          
+
+
+ SCF GRADIENT FOR STATE 1.1
+
+ Atom          dE/dx               dE/dy               dE/dz
+
+   1        -0.000000000         0.000000000         0.000000000
+   2         0.000002274         0.000002274         0.000002274
+   3        -0.000002274        -0.000002274         0.000002274
+   4        -0.000002274         0.000002274        -0.000002274
+   5         0.000002274        -0.000002274        -0.000002274
+
+ Nuclear force contribution to virial =         0.000032281
+
+ PQS Optimization using delocalized internal coordinates
+ Reading points 1 to 3 from record 700.2,  wavefunction type=HF-SCF000       
+
+ Initial coordinates:
+
+ Atom          Charge        Mass          Coord
+ C             6.0000     12.0000     0.00000000     0.00000000     0.00000000
+ H             1.0000      1.0078     1.18295457     1.18295457     1.18295457
+ H             1.0000      1.0078    -1.18295457    -1.18295457     1.18295457
+ H             1.0000      1.0078    -1.18295457     1.18295457    -1.18295457
+ H             1.0000      1.0078     1.18295457    -1.18295457    -1.18295457
+
+** REGENERATION OF INTERNAL COORDINATES **
+
+ Generating primitive internal coordinates
+
+ Cartesian Hessian Update
+ Hessian Updated using BFGS Update
+
+
+** GEOMETRY OPTIMIZATION IN DELOCALIZED INTERNAL COORDINATES **
+   Searching for a Minimum
+
+                       Coordinates (Angstroms)
+     ATOM              X           Y           Z
+    1  c           0.000000    0.000000    0.000000
+    2  h           0.625993    0.625993    0.625993
+    3  h          -0.625993   -0.625993    0.625993
+    4  h          -0.625993    0.625993   -0.625993
+    5  h           0.625993   -0.625993   -0.625993
+   Point Group: TD    Number of degrees of freedom:   1
+
+
+   Energy is    -40.209011702
+
+
+ Generating delocalized internal coordinates
+
+ Transformed gradient to internal coordinates by solving linear equations directly
+ calling UTPrim, igen= 1
+ calling updhes1, igen= 1  change=F  nprim=   10  ihess= 1  iupdat= 4
+ Hessian Updated using BFGS Update
+
+ Optimization cycle:  2  IOptC=-1  IGen= 1  NPrim=  10  NDEG=   1
+ calling ConINT
+ calling optint1
+
+  1 Hessian modes will be used to form the next step
+  Hessian Eigenvalues:
+     0.379008
+
+ Minimum Search - Taking Simple RFO Step
+
+ Solving AH equations explicitly.
+
+ eigenvalues of AH matrix
+     1-   2    0.000000    0.379008
+
+ Taking root 1 of AH matrix
+ Value Taken    Lambda =  -0.00000000
+
+ D
+     1-   1   -0.000021
+ Step Taken.  Stepsize is  0.000021
+
+                             Maximum     Tolerance    Cnvgd?
+         Gradient           0.000547      0.000300      NO
+         Displacement       0.001464      0.000300      NO
+         Energy change     -0.000000      0.000001      NO
+
+
+ ** Cycle    3  Energy    -40.209011702   RMSG  0.00001   RMSD  0.00002 **
+ calling GetCART
+
+ Computing New Cartesian Coordinates by Inverse Iteration. Initial steplength=  0.000021, threshold=  5.0D-09, MAXIT=40,  MAXREP=10
+ it=   1, steplength=  0.2078D-04, stepmax=  0.2078D-04
+ it=   2, steplength=  0.8882D-15, stepmax=  0.8882D-15
+ Full backtransformation converged in  2 cycles. Step lengths:  0.000021 (internal),  0.000021 (cartesian)
+
+                       Coordinates (Angstroms)
+     ATOM              X           Y           Z
+    1  c           0.000000    0.000000    0.000000
+    2  h           0.625989    0.625989    0.625989
+    3  h          -0.625989   -0.625989    0.625989
+    4  h          -0.625989    0.625989   -0.625989
+    5  h           0.625989   -0.625989   -0.625989
+
+ Displacement from previous Coordinates is:  0.000021
+
+ Geometry written to block  4 of record 700
+
+
+ Recomputing integrals since geometry changed
+
+
+ PROGRAM * SEWARD (Integral evaluation for generally contracted gaussian basis sets)     Author: Roland Lindh, 1990
+
+ Geometry written to block  4 of record 700
+
+
+ Point group  C1  
+
+
+
+ ATOMIC COORDINATES
+
+ NR  ATOM    CHARGE       X              Y              Z
+
+   1  C       6.00    0.000000000    0.000000000    0.000000000
+   2  H       1.00    1.182948572    1.182948572    1.182948572
+   3  H       1.00   -1.182948572   -1.182948572    1.182948572
+   4  H       1.00   -1.182948572    1.182948572   -1.182948572
+   5  H       1.00    1.182948572   -1.182948572   -1.182948572
+
+ Bond lengths in Bohr (Angstrom)
+
+ 1-2  2.048927030  1-3  2.048927030  1-4  2.048927030  1-5  2.048927030
+     ( 1.084245491)     ( 1.084245491)     ( 1.084245491)     ( 1.084245491)
+
+ Bond angles
+
+  2-1-3  109.47122063   2-1-4  109.47122063   2-1-5  109.47122063   3-1-4  109.47122063
+
+  3-1-5  109.47122063   4-1-5  109.47122063
+
+ NUCLEAR CHARGE:                   10
+ NUMBER OF PRIMITIVE AOS:          64
+ NUMBER OF SYMMETRY AOS:           63
+ NUMBER OF CONTRACTIONS:           42   (   42A   )
+ NUMBER OF INNER CORE ORBITALS:     0   (    0A   )
+ NUMBER OF OUTER CORE ORBITALS:     1   (    1A   )
+ NUMBER OF VALENCE ORBITALS:        8   (    8A   )
+
+
+ NUCLEAR REPULSION ENERGY 13.50669605
+
+
+ Eigenvalues of metric
+
+         1 0.125E-01 0.228E-01 0.228E-01 0.228E-01 0.542E-01 0.542E-01 0.542E-01 0.544E-01
+
+
+ Contracted 2-electron integrals neglected if value below      1.0D-14
+ AO integral compression algorithm  1   Integral accuracy      1.0D-14
+
+     3.932 MB (compressed) written to integral file (100.0%)
+
+
+ NUMBER OF SORTED TWO-ELECTRON INTEGRALS:     408156.     BUFFER LENGTH:  32768
+ NUMBER OF SEGMENTS:   1  SEGMENT LENGTH:     408156      RECORD LENGTH: 524288
+
+ Memory used in sort:       0.97 MW
+
+ SORT1 READ      509930. AND WROTE      377919. INTEGRALS IN      2 RECORDS. CPU TIME:     0.01 SEC, REAL TIME:     0.01 SEC
+ SORT2 READ      377919. AND WROTE      408156. INTEGRALS IN     15 RECORDS. CPU TIME:     0.02 SEC, REAL TIME:     0.02 SEC
+
+ FILE SIZES:   FILE 1:    34.5 MBYTE,  FILE 4:     8.5 MBYTE,   TOTAL:     43.0 MBYTE
+
+ OPERATOR DM      FOR CENTER  0  COORDINATES:    0.000000    0.000000    0.000000
+
+ Program * Restricted Hartree-Fock
+
+ Molecular orbitals read from record     2100.2  Type=RHF/CANONICAL (state 1.1)
+
+ NELEC=   10   SYM=1   MS2= 0   THRE=1.0D-08   THRD=1.0D-07   THRG=1.0D-07  HFMA2=F  DIIS_START=2   DIIS_MAX=10   DIIS_INCORE=F
+
+ Level shifts:    0.00 (CLOSED)    0.00 (OPEN)    0.30 (GAP_MIN)
+
+ ITER           ETOT              DE          GRAD        DDIFF     DIIS  NEXP   TIME(IT)  TIME(TOT)  DIAG
+   1      -40.20901170     -40.20901170     0.00D+00     0.48D-01     0     0       0.00      0.00    start
+   2      -40.20901170      -0.00000000     0.35D-06     0.15D-06     1     0       0.00      0.01    diag
+   3      -40.20901170      -0.00000000     0.95D-07     0.50D-07     2     0       0.00      0.01    diag
+   4      -40.20901170      -0.00000000     0.25D-07     0.15D-07     0     0       0.00      0.01    diag
+
+ Final occupancy:   5
+
+ !RHF STATE 1.1 Energy                -40.209011701903
+  RHF One-electron energy             -79.854852200476
+  RHF Two-electron energy              26.139144451111
+  RHF Kinetic energy                   40.187334110562
+  RHF Nuclear energy                   13.506696047462
+  RHF Virial quotient                  -1.000539413520
+
+ !RHF STATE 1.1 Dipole moment          -0.00000000     0.00000000     0.00000000
+ Dipole moment /Debye                  -0.00000000     0.00000000     0.00000000
+
+ Orbital energies:
+
+           1.1          2.1          3.1          4.1          5.1          6.1          7.1
+    -11.205003    -0.945021    -0.546086    -0.546086    -0.546086     0.162257     0.237483
+
+
+ HOMO      5.1    -0.546086 =     -14.8598eV
+ LUMO      6.1     0.162257 =       4.4152eV
+ LUMO-HOMO         0.708343 =      19.2750eV
+
+ Orbitals saved in record  2100.2
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      19       32.19       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER   
+
+              2       4        0.47       700     1000      520     2100   
+                                         GEOM     BASIS   MCVARS     RHF  
+
+ PROGRAMS   *          TOTAL      HF-SCF      HF-SCF         INT
+ CPU TIMES  *           1.18        0.13        0.06        0.21
+ REAL TIME  *           1.30 SEC
+ DISK USED  *          32.74 MB
+ **********************************************************************************************************************************
+
+ PROGRESS OF GEOMETRY OPTIMIZATION.    TOTAL CPU:         0.8 SEC
+   1   -40.20893305   -40.20901131    -0.00007826  0.00764418  0.00764418  0.00764418  0.02192306  0.02192306  0.02192306
+   2   -40.20901131   -40.20901170    -0.00000039  0.00054683  0.00054683  0.00054683  0.00146357  0.00146357  0.00146357
+   3   -40.20901170   -40.20901170    -0.00000000  0.00000788  0.00000788  0.00000788  0.00002078  0.00002078  0.00002078
+
+ **********************************************************************************************************************************
+
+ Current geometry (xyz format, in Angstrom)
+
+    5
+ HF-SCF000/6-311G(D,P)  ENERGY=-40.20901170
+ C           0.0000000000        0.0000000000        0.0000000000
+ H           0.6259894261        0.6259894261        0.6259894261
+ H          -0.6259894261       -0.6259894261        0.6259894261
+ H          -0.6259894261        0.6259894261       -0.6259894261
+ H           0.6259894261       -0.6259894261       -0.6259894261
+
+ **********************************************************************************************************************************
+
+ PROGRAM * ALASKA (Gradient of the energy)     Author: R. Lindh
+
+ Orbitals from record         2100.2
+
+ Number of closed-shell orbitals:  5 (  5 )
+ Number of occupied orbitals:      5 (  5 )
+
+ Number of electrons= 10     Singlet     Space symmetry=1      Wavefunction type: CLOSED          
+
+
+ SCF GRADIENT FOR STATE 1.1
+
+ Atom          dE/dx               dE/dy               dE/dz
+
+   1        -0.000000000        -0.000000000        -0.000000000
+   2        -0.000000015        -0.000000015        -0.000000015
+   3         0.000000015         0.000000015        -0.000000015
+   4         0.000000015        -0.000000015         0.000000015
+   5        -0.000000015         0.000000015         0.000000015
+
+ Nuclear force contribution to virial =        -0.000000219
+
+ PQS Optimization using delocalized internal coordinates
+ Reading points 1 to 4 from record 700.2,  wavefunction type=HF-SCF000       
+
+ Initial coordinates:
+
+ Atom          Charge        Mass          Coord
+ C             6.0000     12.0000     0.00000000     0.00000000     0.00000000
+ H             1.0000      1.0078     1.18294857     1.18294857     1.18294857
+ H             1.0000      1.0078    -1.18294857    -1.18294857     1.18294857
+ H             1.0000      1.0078    -1.18294857     1.18294857    -1.18294857
+ H             1.0000      1.0078     1.18294857    -1.18294857    -1.18294857
+
+** REGENERATION OF INTERNAL COORDINATES **
+
+ Generating primitive internal coordinates
+
+ Cartesian Hessian Update
+ Hessian Updated using BFGS Update
+**WARNING** Hereditary positive definiteness endangered
+**WARNING** Small Scalar Product
+ Hessian Update Skipped this cycle
+
+
+** GEOMETRY OPTIMIZATION IN DELOCALIZED INTERNAL COORDINATES **
+   Searching for a Minimum
+
+                       Coordinates (Angstroms)
+     ATOM              X           Y           Z
+    1  c           0.000000    0.000000    0.000000
+    2  h           0.625989    0.625989    0.625989
+    3  h          -0.625989   -0.625989    0.625989
+    4  h          -0.625989    0.625989   -0.625989
+    5  h           0.625989   -0.625989   -0.625989
+   Point Group: TD    Number of degrees of freedom:   1
+
+
+   Energy is    -40.209011702
+
+
+ Generating delocalized internal coordinates
+
+ Transformed gradient to internal coordinates by solving linear equations directly
+ calling UTPrim, igen= 1
+ calling updhes1, igen= 1  change=F  nprim=   10  ihess= 1  iupdat= 4
+ Hessian Updated using BFGS Update
+**WARNING** Hereditary positive definiteness endangered
+**WARNING** Small Scalar Product
+ Hessian Update Skipped this cycle
+
+ Optimization cycle:  3  IOptC=-1  IGen= 1  NPrim=  10  NDEG=   1
+ calling ConINT
+ calling optint1
+
+  1 Hessian modes will be used to form the next step
+  Hessian Eigenvalues:
+     0.379008
+
+ Minimum Search - Taking Simple RFO Step
+
+ Solving AH equations explicitly.
+
+ eigenvalues of AH matrix
+     1-   2    0.000000    0.379008
+
+ Taking root 1 of AH matrix
+ Value Taken    Lambda =  -0.00000000
+
+ D
+     1-   1    0.000000
+ Step Taken.  Stepsize is  0.000000
+
+                             Maximum     Tolerance    Cnvgd?
+         Gradient           0.000008      0.000300     YES
+         Displacement       0.000021      0.000300     YES
+         Energy change     -0.000000      0.000001     YES
+
+
+ ** Cycle    4  Energy    -40.209011702   RMSG  0.00000   RMSD  0.00000 **
+ calling GetCART
+
+ Computing New Cartesian Coordinates by Inverse Iteration. Initial steplength=  0.000000, threshold=  5.0D-09, MAXIT=40,  MAXREP=10
+ it=   1, steplength=  0.1412D-06, stepmax=  0.1412D-06
+ it=   2, steplength=  0.8882D-15, stepmax=  0.8882D-15
+ Full backtransformation converged in  2 cycles. Step lengths:  0.000000 (internal),  0.000000 (cartesian)
+
+                       Coordinates (Angstroms)
+     ATOM              X           Y           Z
+    1  c           0.000000    0.000000    0.000000
+    2  h           0.625989    0.625989    0.625989
+    3  h          -0.625989   -0.625989    0.625989
+    4  h          -0.625989    0.625989   -0.625989
+    5  h           0.625989   -0.625989   -0.625989
+
+ Displacement from previous Coordinates is:  0.000000
+
+ Geometry written to block  5 of record 700
+
+
+ Recomputing integrals since geometry changed
+
+
+ PROGRAM * SEWARD (Integral evaluation for generally contracted gaussian basis sets)     Author: Roland Lindh, 1990
+
+ Geometry written to block  5 of record 700
+
+
+ Point group  C1  
+
+
+
+ ATOMIC COORDINATES
+
+ NR  ATOM    CHARGE       X              Y              Z
+
+   1  C       6.00    0.000000000    0.000000000    0.000000000
+   2  H       1.00    1.182948613    1.182948613    1.182948613
+   3  H       1.00   -1.182948613   -1.182948613    1.182948613
+   4  H       1.00   -1.182948613    1.182948613   -1.182948613
+   5  H       1.00    1.182948613   -1.182948613   -1.182948613
+
+ Bond lengths in Bohr (Angstrom)
+
+ 1-2  2.048927100  1-3  2.048927100  1-4  2.048927100  1-5  2.048927100
+     ( 1.084245528)     ( 1.084245528)     ( 1.084245528)     ( 1.084245528)
+
+ Bond angles
+
+  2-1-3  109.47122063   2-1-4  109.47122063   2-1-5  109.47122063   3-1-4  109.47122063
+
+  3-1-5  109.47122063   4-1-5  109.47122063
+
+ NUCLEAR CHARGE:                   10
+ NUMBER OF PRIMITIVE AOS:          64
+ NUMBER OF SYMMETRY AOS:           63
+ NUMBER OF CONTRACTIONS:           42   (   42A   )
+ NUMBER OF INNER CORE ORBITALS:     0   (    0A   )
+ NUMBER OF OUTER CORE ORBITALS:     1   (    1A   )
+ NUMBER OF VALENCE ORBITALS:        8   (    8A   )
+
+
+ NUCLEAR REPULSION ENERGY 13.50669558
+
+
+ Eigenvalues of metric
+
+         1 0.125E-01 0.228E-01 0.228E-01 0.228E-01 0.542E-01 0.542E-01 0.542E-01 0.544E-01
+
+
+ Contracted 2-electron integrals neglected if value below      1.0D-14
+ AO integral compression algorithm  1   Integral accuracy      1.0D-14
+
+     3.932 MB (compressed) written to integral file (100.0%)
+
+
+ NUMBER OF SORTED TWO-ELECTRON INTEGRALS:     408156.     BUFFER LENGTH:  32768
+ NUMBER OF SEGMENTS:   1  SEGMENT LENGTH:     408156      RECORD LENGTH: 524288
+
+ Memory used in sort:       0.97 MW
+
+ SORT1 READ      509930. AND WROTE      377919. INTEGRALS IN      2 RECORDS. CPU TIME:     0.01 SEC, REAL TIME:     0.01 SEC
+ SORT2 READ      377919. AND WROTE      408156. INTEGRALS IN     15 RECORDS. CPU TIME:     0.02 SEC, REAL TIME:     0.02 SEC
+
+ FILE SIZES:   FILE 1:    34.5 MBYTE,  FILE 4:     8.5 MBYTE,   TOTAL:     43.0 MBYTE
+
+ OPERATOR DM      FOR CENTER  0  COORDINATES:    0.000000    0.000000    0.000000
+
+ Program * Restricted Hartree-Fock
+
+ Molecular orbitals read from record     2100.2  Type=RHF/CANONICAL (state 1.1)
+
+ NELEC=   10   SYM=1   MS2= 0   THRE=1.0D-08   THRD=1.0D-07   THRG=1.0D-07  HFMA2=F  DIIS_START=2   DIIS_MAX=10   DIIS_INCORE=F
+
+ Level shifts:    0.00 (CLOSED)    0.00 (OPEN)    0.30 (GAP_MIN)
+
+ ITER           ETOT              DE          GRAD        DDIFF     DIIS  NEXP   TIME(IT)  TIME(TOT)  DIAG
+   1      -40.20901170     -40.20901170     0.00D+00     0.48D-01     0     0       0.00      0.00    start
+   2      -40.20901170       0.00000000     0.11D-07     0.68D-08     1     0       0.00      0.01    diag
+
+ Final occupancy:   5
+
+ !RHF STATE 1.1 Energy                -40.209011701911
+  RHF One-electron energy             -79.854850323224
+  RHF Two-electron energy              26.139143039292
+  RHF Kinetic energy                   40.187333097543
+  RHF Nuclear energy                   13.506695582021
+  RHF Virial quotient                  -1.000539438741
+
+ !RHF STATE 1.1 Dipole moment          -0.00000000     0.00000000    -0.00000000
+ Dipole moment /Debye                  -0.00000000     0.00000000    -0.00000000
+
+ Orbital energies:
+
+           1.1          2.1          3.1          4.1          5.1          6.1          7.1
+    -11.205002    -0.945021    -0.546086    -0.546086    -0.546086     0.162257     0.237483
+
+
+ HOMO      5.1    -0.546086 =     -14.8598eV
+ LUMO      6.1     0.162257 =       4.4152eV
+ LUMO-HOMO         0.708343 =      19.2750eV
+
+ Orbitals saved in record  2100.2
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      19       32.19       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER   
+
+              2       4        0.47       700     1000      520     2100   
+                                         GEOM     BASIS   MCVARS     RHF  
+
+ PROGRAMS   *          TOTAL      HF-SCF      HF-SCF         INT
+ CPU TIMES  *           1.43        0.13        0.06        0.21
+ REAL TIME  *           1.55 SEC
+ DISK USED  *          32.74 MB
+ **********************************************************************************************************************************
+
+ PROGRESS OF GEOMETRY OPTIMIZATION.    TOTAL CPU:         1.0 SEC
+   1   -40.20893305   -40.20901131    -0.00007826  0.00764418  0.00764418  0.00764418  0.02192306  0.02192306  0.02192306
+   2   -40.20901131   -40.20901170    -0.00000039  0.00054683  0.00054683  0.00054683  0.00146357  0.00146357  0.00146357
+   3   -40.20901170   -40.20901170    -0.00000000  0.00000788  0.00000788  0.00000788  0.00002078  0.00002078  0.00002078
+   4   -40.20901170   -40.20901170    -0.00000000  0.00000005  0.00000005  0.00000005  0.00000014  0.00000014  0.00000014
+
+ **********************************************************************************************************************************
+
+ Current geometry (xyz format, in Angstrom)
+
+    5
+ HF-SCF000/6-311G(D,P)  ENERGY=-40.20901170
+ C           0.0000000000        0.0000000000        0.0000000000
+ H           0.6259894476        0.6259894476        0.6259894476
+ H          -0.6259894476       -0.6259894476        0.6259894476
+ H          -0.6259894476        0.6259894476       -0.6259894476
+ H           0.6259894476       -0.6259894476       -0.6259894476
+
+ **********************************************************************************************************************************
+ Cartesian Coordinates are in [bohr]
+ Creating new Variables:
+ CX1               0.00000000
+ CY1               0.00000000
+ CZ1               0.00000000
+ HX2               1.18294861
+ HY2               1.18294861
+ HZ2               1.18294861
+ HX3              -1.18294861
+ HY3              -1.18294861
+ HZ3               1.18294861
+ HX4              -1.18294861
+ HY4               1.18294861
+ HZ4              -1.18294861
+ HX5               1.18294861
+ HY5              -1.18294861
+ HZ5              -1.18294861

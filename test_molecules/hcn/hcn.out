@@ -1,0 +1,538 @@
+
+ Working directory              : /home/lme/../../scratch/lme//molpro.kAgLLYCG6B/
+ Global scratch directory       : /home/lme/../../scratch/lme//molpro.kAgLLYCG6B/
+ Wavefunction directory         : /home/lme/wfu/
+ Main file repository           : /home/lme/../../scratch/lme//molpro.kAgLLYCG6B/
+
+ id        : liedlgroup
+
+ Nodes     nprocs
+ sv1-c724     5
+ Distribution of processes:   nprocs(total)=    6   nprocs(compute)=    5   nprocs(helper)=    1
+ GA implementation: MPI file
+ GA implementation (serial work in mppx): MPI file
+
+ Using customized tuning parameters: mindgm=1; mindgv=20; mindgc=4; mindgr=1; noblas=0; minvec=7
+ default implementation of scratch files=sf  
+
+
+ Variables initialized (1066), CPU time= 0.01 sec
+ memory, 100, m
+  gthresh, optgrad=1.d-7,twoint=1.d-14,prefac=1.d-16                           ! Guntram Rezept um numerischen Schmutz zu entfernen
+  orient,mass
+  geometry = {
+      3
+ HCN molecule
+ C        0.000000    0.000000    0.000000
+ H        0.000000    0.000000    1.064000
+ N        0.000000    0.000000   -1.156000
+ }
+ 
+  mass, iso
+  basis=6-311g(d,p)
+ 
+  {hf
+  start,atden}
+ 
+  optg
+  {frequencies, symm=auto, print=0,analytical}
+  put,molden,hcn.molden
+ 
+
+ Commands initialized (848), CPU time= 0.01 sec, 732 directives.
+ Default parameters read. Elapsed time= 0.10 sec
+
+ Checking input...
+ Passed
+1
+
+
+                                         ***  PROGRAM SYSTEM MOLPRO  ***
+                                       Copyright, TTI GmbH Stuttgart, 2015
+                                  Version 2026.1 linked Wed Jun  3 17:57:24 2026
+
+
+ **********************************************************************************************************************************
+ LABEL *                                                                                                                                                                 
+                                                                                         DATE: 15-Dec-26          TIME: 12:23:41  
+ **********************************************************************************************************************************
+
+ SHA1:             6d9f1312673b6313bee3f063234a8989bae25437
+ **********************************************************************************************************************************
+
+ Memory per process:       100 MW
+ Total memory per node:    500 MW
+
+ GA preallocation disabled
+ GA check disabled
+
+ Variable memory set to 100.0 MW
+
+
+ THRESHOLDS:
+
+ ZERO    =  1.00D-12  ONEINT  =  1.00D-12  TWOINT  =  1.00D-14  PREFAC  =  1.00D-16  XXXXXX  =  1.00D-09  EORDER  =  1.00D-04
+ ENERGY  =  0.00D+00  ETEST   =  0.00D+00  EDENS   =  0.00D+00  THRDEDEF=  1.00D-06  GRADIENT=  1.00D-05  STEP    =  1.00D-03
+ ORBITAL =  1.00D-05  CIVEC   =  1.00D-05  COEFF   =  1.00D-04  PRINTCI =  5.00D-02  PUNCHCI =  9.90D+01  OPTGRAD =  1.00D-07
+ OPTENERG=  1.00D-06  OPTSTEP =  3.00D-04  THRGRAD =  1.00D-10  COMPRESS=  1.00D-11  VARMIN  =  1.00D-07  VARMAX  =  1.00D-03
+ THRDOUB =  0.00D+00  THRDIV  =  1.00D-05  THRRED  =  1.00D-07  THRPSP  =  1.00D+00  THRDC   =  1.00D-10  THRCS   =  1.00D-10
+ THRNRM  =  1.00D-08  THREQ   =  0.00D+00  THRDE   =  1.00D+00  THRREF  =  1.00D-05  SPARFAC =  1.00D+00  THRDLP  =  1.00D-07
+ THRDIA  =  1.00D-10  THRDLS  =  1.00D-07  THRGPS  =  0.00D+00  THRKEX  =  0.00D+00  THRDIS  =  2.00D-01  THRVAR  =  1.00D-10
+ THRLOC  =  1.00D-06  THRGAP  =  1.00D-06  THRLOCT = -1.00D+00  THRGAPT = -1.00D+00  THRORB  =  1.00D-06  THRMLTP =  0.00D+00
+ THRCPQCI=  1.00D-10  KEXTA   =  0.00D+00  THRCOARS=  0.00D+00  SYMTOL  =  1.00D-06  GRADTOL =  1.00D-06  THROVL  =  1.00D-08
+ THRORTH =  1.00D-08  THRDLOVL=  1.00D-08  GRID    =  1.00D-06  GRIDMAX =  1.00D-03  DTMAX   =  0.00D+00  THROCCDE=  1.00D-01
+ THROCCDE=  1.00D-01  THRPRINT=  2.50D-01  SCALEFAC=  1.20D+00
+
+ ZCENTRE=MASS
+
+
+ Geometry recognized as XYZ
+
+ Symmetry detected as Cinfv and geometry refined to conform
+
+
+ Using masses of most abundant isotopes
+
+ **********************************************************************************************************************************
+ SETTING BASIS          =    6-311G(D,P)
+
+
+ Recomputing integrals since basis changed
+
+
+ Using spherical harmonics
+
+ Library entry C      S 6-311G               selected for orbital group  1
+ Library entry C      P 6-311G               selected for orbital group  1
+ Library entry C      D 6-311G*              selected for orbital group  1
+ Library entry H      S 6-311G               selected for orbital group  2
+ Library entry H      P 6-311G**             selected for orbital group  2
+ Library entry N      S 6-311G               selected for orbital group  3
+ Library entry N      P 6-311G               selected for orbital group  3
+ Library entry N      D 6-311G*              selected for orbital group  3
+
+
+ PROGRAM * SEWARD (Integral evaluation for generally contracted gaussian basis sets)     Author: Roland Lindh, 1990
+
+ Geometry written to block  1 of record 700
+
+ Orientation using atomic masses  
+ Molecule type: Linear
+ Symmetry elements: X,Y
+ Rotational constants:      44.3496837     44.3496837      0.0000000 GHz
+
+ Point group  C2v 
+
+
+
+ ATOMIC COORDINATES
+
+ NR  ATOM    CHARGE       X              Y              Z
+
+   1  C       6.00    0.000000000    0.000000000    1.057485582
+   2  H       1.00    0.000000000    0.000000000    3.068154178
+   3  N       7.00    0.000000000    0.000000000   -1.127037818
+
+ Bond lengths in Bohr (Angstrom)
+
+ 1-2  2.010668597  1-3  2.184523400
+     ( 1.064000000)     ( 1.156000000)
+
+ Bond angles
+
+  2-1-3  179.99999879
+
+ NUCLEAR CHARGE:                   14
+ NUMBER OF PRIMITIVE AOS:          72
+ NUMBER OF SYMMETRY AOS:           70
+ NUMBER OF CONTRACTIONS:           42   (   22A1  +    9B1  +    9B2  +    2A2  )
+ NUMBER OF INNER CORE ORBITALS:     0   (    0A1  +    0B1  +    0B2  +    0A2  )
+ NUMBER OF OUTER CORE ORBITALS:     2   (    2A1  +    0B1  +    0B2  +    0A2  )
+ NUMBER OF VALENCE ORBITALS:        9   (    5A1  +    2B1  +    2B2  +    0A2  )
+
+
+ NUCLEAR REPULSION ENERGY 23.87882045
+
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 1:   1 1 1 1 1 1 1 1 2 1   1 1 1 1 1 1 1 1 1 1   1 2
+
+ Eigenvalues of metric
+
+         1 0.443E-02 0.201E-01 0.326E-01 0.420E-01 0.101E+00 0.113E+00 0.117E+00 0.191E+00
+         2 0.127E+00 0.214E+00 0.259E+00 0.451E+00 0.857E+00 0.935E+00 0.141E+01 0.186E+01
+         3 0.127E+00 0.214E+00 0.259E+00 0.451E+00 0.857E+00 0.935E+00 0.141E+01 0.186E+01
+         4 0.840E+00 0.116E+01
+
+
+ Contracted 2-electron integrals neglected if value below      1.0D-14
+ AO integral compression algorithm  1   Integral accuracy      1.0D-14
+
+     1.573 MB (compressed) written to integral file (100.0%)
+
+     Node minimum: 0.262 MB, node maximum: 0.524 MB
+
+
+ NUMBER OF SORTED TWO-ELECTRON INTEGRALS:      24078.     BUFFER LENGTH:  32768
+ NUMBER OF SEGMENTS:   1  SEGMENT LENGTH:      24078      RECORD LENGTH: 524288
+
+ Memory used in sort:       0.58 MW
+
+ SORT1 READ      160579. AND WROTE       21587. INTEGRALS IN      1 RECORDS. CPU TIME:     0.01 SEC, REAL TIME:     0.01 SEC
+ SORT2 READ      109026. AND WROTE      122371. INTEGRALS IN     10 RECORDS. CPU TIME:     0.00 SEC, REAL TIME:     0.00 SEC
+
+ Node minimum:       23416.  Node maximum:       25157. integrals
+
+ OPERATOR DM      FOR CENTER  0  COORDINATES:    0.000000    0.000000    0.000000
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      18       29.08       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    OPER   
+
+ PROGRAMS   *          TOTAL         INT
+ CPU TIMES  *           0.38        0.21
+ REAL TIME  *           0.39 SEC
+ DISK USED  *          29.43 MB (local),      148.13 MB (total)
+ GA USED    *           0.00 MB       (max)       0.00 MB       (current)
+ **********************************************************************************************************************************
+
+
+ Program * Restricted Hartree-Fock
+
+ Orbital guess generated from atomic densities.
+
+ Initial occupancy:   5   1   1   0
+
+ NELEC=   14   SYM=1   MS2= 0   THRE=1.0D-08   THRD=1.0D-06   THRG=1.0D-06  HFMA2=F  DIIS_START=2   DIIS_MAX=10   DIIS_INCORE=F
+
+ Level shifts:    0.00 (CLOSED)    0.00 (OPEN)    0.30 (GAP_MIN)
+
+ ITER           ETOT              DE          GRAD        DDIFF     DIIS  NEXP   TIME(IT)  TIME(TOT)  DIAG
+   1      -92.87355327     -92.87355327     0.00D+00     0.12D+00     0     0       0.00      0.01    start
+   2      -92.88216714      -0.00861387     0.15D-01     0.13D-01     1     0       0.00      0.01    diag
+   3      -92.89743433      -0.01526718     0.14D-01     0.60D-02     2     0       0.00      0.01    diag
+   4      -92.89764580      -0.00021148     0.11D-02     0.12D-02     3     0       0.00      0.01    diag
+   5      -92.89765788      -0.00001208     0.24D-03     0.29D-03     4     0       0.00      0.01    diag
+   6      -92.89765869      -0.00000081     0.68D-04     0.76D-04     5     0       0.00      0.01    diag
+   7      -92.89765876      -0.00000007     0.24D-04     0.21D-04     6     0       0.00      0.01    diag
+   8      -92.89765877      -0.00000000     0.44D-05     0.50D-05     7     0       0.00      0.02    fixocc
+   9      -92.89765877      -0.00000000     0.50D-06     0.70D-06     8     0       0.00      0.02    diag
+  10      -92.89765877      -0.00000000     0.42D-07     0.44D-07     0     0       0.00      0.02    diag/orth
+
+ Final occupancy:   5   1   1   0
+
+ !RHF STATE 1.1 Energy                -92.897658766663
+  RHF One-electron energy            -172.544034476922
+  RHF Two-electron energy              55.767555260949
+  RHF Kinetic energy                   92.728647806637
+  RHF Nuclear energy                   23.878820449310
+  RHF Virial quotient                  -1.001822640188
+
+ !RHF STATE 1.1 Dipole moment           0.00000000     0.00000000     1.27125136
+ Dipole moment /Debye                   0.00000000     0.00000000     3.23119865
+
+ Orbital energies:
+
+           1.1          2.1          3.1          4.1          5.1          6.1          7.1
+    -15.597882   -11.290379    -1.236001    -0.811592    -0.580349     0.150204     0.298994
+
+           1.2          2.2          3.2
+     -0.494130     0.179094     0.574808
+
+           1.3          2.3          3.3
+     -0.494130     0.179094     0.574808
+
+           1.4          2.4
+      1.499657     2.388025
+
+
+ HOMO      1.3    -0.494130 =     -13.4460eV
+ LUMO      6.1     0.150204 =       4.0873eV
+ LUMO-HOMO         0.644334 =      17.5332eV
+
+ Orbitals saved in record  2100.2
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      18       29.08       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    OPER   
+
+              2       4        0.42       700     1000      520     2100   
+                                         GEOM     BASIS   MCVARS     RHF  
+
+ PROGRAMS   *          TOTAL      HF-SCF         INT
+ CPU TIMES  *           0.42        0.03        0.21
+ REAL TIME  *           0.52 SEC
+ DISK USED  *          29.58 MB (local),      148.85 MB (total)
+ GA USED    *           0.00 MB       (max)       0.00 MB       (current)
+ **********************************************************************************************************************************
+
+
+ PROGRAM * OPT (Geometry optimization)     Authors: F. Eckert and H.-J. Werner
+
+
+ BFGS update of hessian
+
+ *** Long output written to logfile /media/storage_6/lme/nomodeco_c_pp/test_molecules/hcn/hcn.log ***
+
+
+ Geometry optimization using default procedure for command HF-SCF
+
+ Geometry written to block  1 of record 700
+
+ PQS Optimization using delocalized internal coordinates
+
+ Point group c*v. Number of degrees of freedom:    2
+
+ ITER.   ENERGY(OLD)    ENERGY(NEW)      DE          GRADMAX     GRADNORM    GRADRMS     STEPMAX     STEPLEN     STEPRMS   CPU-time
+   1   -92.89765877   -92.89993768    -0.00227891  0.05908052  0.07936146  0.05611703  0.05071223  0.06154998  0.04352241      0.18
+   2   -92.89993768   -92.89995617    -0.00001850  0.00563537  0.00766488  0.00541989  0.00430699  0.00538290  0.00380629      0.34
+   3   -92.89995617   -92.89995635    -0.00000018  0.00058179  0.00072984  0.00051607  0.00048943  0.00051404  0.00036348      0.50
+   4   -92.89995635   -92.89995635    -0.00000000  0.00001219  0.00001239  0.00000876  0.00002276  0.00002740  0.00001938      0.66
+   5   -92.89995635   -92.89995635    -0.00000000  0.00000172  0.00000180  0.00000127  0.00000341  0.00000420  0.00000297      0.82
+   6   -92.89995635   -92.89995635     0.00000000  0.00000029  0.00000029  0.00000021  0.00000053  0.00000063  0.00000045      0.97
+   7   -92.89995635   -92.89995635    -0.00000000  0.00000008  0.00000009  0.00000006  0.00000016  0.00000019  0.00000013      1.13
+
+ END OF GEOMETRY OPTIMIZATION.
+
+ Geometry written to block  1 of record 700
+
+ Recomputing wavefunction for reoriented structure
+
+ Current geometry (xyz format, in Angstrom)
+
+    3
+ HF-SCF000/6-311G(D,P)  ENERGY=-92.89995635
+ C           0.0000000000        0.0000000000        0.5445604462
+ H           0.0000000000        0.0000000000        1.6023452069
+ N           0.0000000000        0.0000000000       -0.5819873008
+
+ **********************************************************************************************************************************
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      18       29.08       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    OPER   
+
+              2       4        0.42       700     1000      520     2100   
+                                         GEOM     BASIS   MCVARS     RHF  
+
+ PROGRAMS   *          TOTAL        OPTG      HF-SCF         INT
+ CPU TIMES  *           1.67        1.24        0.03        0.21
+ REAL TIME  *           1.87 SEC
+ DISK USED  *          29.58 MB (local),      148.85 MB (total)
+ GA USED    *           0.00 MB       (max)       0.00 MB       (current)
+ **********************************************************************************************************************************
+
+
+ PROGRAM * HESSIAN
+
+ PROGRAM * MCKINLEY (Hessian of the energy)     Author: A. Bernhardsson, R. Lindh
+
+ Orbitals from record         2100.2
+
+ Number of closed-shell orbitals:  7 (  5  1  1  0 )
+ Number of occupied orbitals:      7 (  5  1  1  0 )
+
+ Number of electrons= 14     Singlet     Space symmetry=1      Wavefunction type: CLOSED          
+
+
+ McKinley needed      0.21 seconds of CPU time
+
+ Entering CPHF calculation
+
+ CPHF needed  69 iterations for  9 perturbations.  Total CPU time:    0.02 sec
+
+
+ HF-SCF hessian saved to record  5300.2
+
+ PROGRAM * FREQUENCIES (Calculation of harmonic vibrational spectra for HF-SCF)
+
+
+ Projecting out rotations and translations
+
+ Force Constants (Second Derivatives of the Energy) in [a.u.]
+                             CX1         CY1         CZ1         HX2         HY2     
+           CX1           0.0826624
+           CY1           0.0000000   0.0826624
+           CZ1           0.0000000   0.0000000   2.0284095
+           HX2          -0.0426323   0.0000000   0.0000000   0.0219872
+           HY2           0.0000000  -0.0426323   0.0000000   0.0000000   0.0219872
+           HZ2           0.0000000   0.0000000  -0.4545073   0.0000000   0.0000000
+           NX3          -0.0400301   0.0000000   0.0000000   0.0206451   0.0000000
+           NY3           0.0000000  -0.0400301   0.0000000   0.0000000   0.0206451
+           NZ3           0.0000000   0.0000000  -1.5739023   0.0000000   0.0000000
+                             HZ2         NX3         NY3         NZ3     
+           HZ2           0.4403750
+           NX3           0.0000000   0.0193850
+           NY3           0.0000000   0.0000000   0.0193850
+           NZ3           0.0141323   0.0000000   0.0000000   1.5597700
+
+
+ Atomic Masses
+     1-   3   12.000000    1.007825   14.003070
+
+ Mass weighted Second Derivative Matrix
+                             CX1         CY1         CZ1         HX2         HY2     
+           CX1           0.0068885
+           CY1           0.0000000   0.0068885
+           CZ1           0.0000000   0.0000000   0.1690341
+           HX2          -0.0122590   0.0000000   0.0000000   0.0218165
+           HY2           0.0000000  -0.0122590   0.0000000   0.0000000   0.0218165
+           HZ2           0.0000000   0.0000000  -0.1306946   0.0000000   0.0000000
+           NX3          -0.0030880   0.0000000   0.0000000   0.0054956   0.0000000
+           NY3           0.0000000  -0.0030880   0.0000000   0.0000000   0.0054956
+           NZ3           0.0000000   0.0000000  -0.1214159   0.0000000   0.0000000
+                             HZ2         NX3         NY3         NZ3     
+           HZ2           0.4369558
+           NX3           0.0000000   0.0013843
+           NY3           0.0000000   0.0000000   0.0013843
+           NZ3           0.0037619   0.0000000   0.0000000   0.1113877
+
+
+ Mass Weighted 2nd Derivative Matrix Eigenvalues
+     1-   9    0.000000    0.000000    0.000000    0.000000    0.000000    0.030089    0.030089    0.220362    0.497016
+
+ Mass Weighted 2nd Derivative Matrix Eigenvectors
+              1             2             3             4             5             6             7             8
+    1    0.00000000    0.12822385   -0.01319127   -0.02793078    0.86814086    0.00000000   -0.47847253    0.00000000
+    2    0.00000000    0.19293677   -0.53704994    0.66722265   -0.01519041   -0.47847253    0.00000000    0.00000000
+    3    0.66653220    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000   -0.62241188
+    4    0.00000000   -0.16772886   -0.03510317    0.03150585    0.49455605    0.00000000    0.85150249    0.00000000
+    5    0.00000000    0.09397151   -0.47493407    0.20083907   -0.01463447    0.85150249    0.00000000    0.00000000
+    6    0.19316262    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000   -0.38738031
+    7    0.00000000    0.95188400    0.10992760   -0.18737809   -0.02673347    0.00000000    0.21449371    0.00000000
+    8    0.00000000    0.05733488    0.68740431    0.69108199    0.02421093    0.21449371    0.00000000    0.00000000
+    9    0.72001599    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000    0.00000000    0.68010289
+              9
+    1    0.00000000
+    2    0.00000000
+    3   -0.41029047
+    4    0.00000000
+    5    0.00000000
+    6    0.90145699
+    7    0.00000000
+    8    0.00000000
+    9    0.13797475
+
+   Low Vibration      Wavenumber
+        Nr             [1/cm] 
+        1                0.00
+        2                0.00
+        3                0.00
+        4                0.00
+        5                0.00
+
+     Vibration        Wavenumber
+        Nr             [1/cm] 
+        1              891.68
+        2              891.68
+        3             2413.08
+        4             3624.01
+
+ FREQUENCIES * CALCULATION OF NORMAL MODES FOR HF-SCF
+
+
+ Atomic Coordinates
+
+  Nr  Atom  Charge       X              Y              Z
+
+   1   C     6.00    0.000000000    0.000000000    1.029070102
+   2   H     1.00    0.000000000    0.000000000    3.027993598
+   3   N     7.00    0.000000000    0.000000000   -1.099796607
+
+ Gradient norm at reference geometry: 0.87471D-07
+
+ Normal Modes
+
+                              1 B2        2 B1        3 A1        4 A1 
+ Wavenumbers [cm-1]          891.68      891.68     2413.08     3624.01
+ Intensities [km/mol]          0.00        0.00        0.00        0.00
+ Intensities [relative]        0.00        0.00        0.00        0.00
+           CX1             -0.00000    -0.13812     0.00000    -0.00000
+           CY1             -0.13812    -0.00000     0.00000    -0.00000
+           CZ1             -0.00000    -0.00000    -0.17967    -0.11844
+           HX2             -0.00000     0.84819     0.00000    -0.00000
+           HY2              0.84819    -0.00000     0.00000    -0.00000
+           HZ2             -0.00000    -0.00000    -0.38587     0.89795
+           NX3              0.00000     0.05732     0.00000    -0.00000
+           NY3              0.05732    -0.00000     0.00000    -0.00000
+           NZ3             -0.00000    -0.00000     0.18175     0.03687
+
+
+ Normal Modes of low/zero frequencies
+
+                                  1           2           3           4           5
+ Wavenumbers [cm-1]            0.00        0.00        0.00        0.00        0.00
+ Intensities [km/mol]          0.00        0.00        0.00        0.00        0.00
+ Intensities [relative]        0.00        0.00        0.00        0.00        0.00
+           CX1             -0.00000     0.03702    -0.00381    -0.00806     0.25061
+           CY1             -0.00000     0.05570    -0.15503     0.19261    -0.00439
+           CZ1              0.19241     0.00000     0.00000     0.00000     0.00000
+           HX2             -0.00000    -0.16708    -0.03497     0.03138     0.49263
+           HY2             -0.00000     0.09361    -0.47309     0.20006    -0.01458
+           HZ2              0.19241     0.00000     0.00000     0.00000     0.00000
+           NX3             -0.00000     0.25437     0.02938    -0.05007    -0.00714
+           NY3             -0.00000     0.01532     0.18370     0.18468     0.00647
+           NZ3              0.19241     0.00000     0.00000     0.00000     0.00000
+
+
+ Frequencies dumped to record   5400.2
+ Frequency information read from record  5400.2
+
+ Zero point energy:  0.01781632 [H]     3910.23 [1/CM]       46.78 [KJ/MOL]
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      18       29.08       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    OPER   
+
+              2       7        0.43       700     1000      520     2100     5300     5450     5400   
+                                         GEOM     BASIS   MCVARS     RHF     HESS     NMOD     FREQ   
+
+              4       5        0.06      4100     4000     4200     4300     4400   
+
+ PROGRAMS   *          TOTAL        FREQ        OPTG      HF-SCF         INT
+ CPU TIMES  *           1.93        0.26        1.24        0.03        0.21
+ REAL TIME  *           2.22 SEC
+ DISK USED  *          29.59 MB (local),      148.90 MB (total)
+ GA USED    *           0.00 MB       (max)       0.00 MB       (current)
+ **********************************************************************************************************************************
+
+ Dump information in style MOLDEN to hcn.molden                                                                      
+
+ Molecular orbitals read from record     2100.2  Type=RHF/CANONICAL (state 1.1)
+ Occupation numbers read from record     2100.2  Type=RHF/RHF (state 1.1)
+ Orbital energies read from record       2100.2  Type=RHF/CANONICAL (state 1.1)
+ Redundancy group numbers read from rec  2100.2  Type=RHF/RHF (state 1.1)
+
+ DUMP ORBITAL  1.1 AS ORBITAL    1  occ=    2.0000  eig=  -15.5877  GROUP=   2
+ DUMP ORBITAL  2.1 AS ORBITAL    2  occ=    2.0000  eig=  -11.2797  GROUP=   2
+ DUMP ORBITAL  3.1 AS ORBITAL    3  occ=    2.0000  eig=   -1.2502  GROUP=   2
+ DUMP ORBITAL  4.1 AS ORBITAL    4  occ=    2.0000  eig=   -0.8098  GROUP=   2
+ DUMP ORBITAL  5.1 AS ORBITAL    5  occ=    2.0000  eig=   -0.5791  GROUP=   2
+ DUMP ORBITAL  1.2 AS ORBITAL    6  occ=    2.0000  eig=   -0.5034  GROUP=   2
+ DUMP ORBITAL  1.3 AS ORBITAL    7  occ=    2.0000  eig=   -0.5034  GROUP=   2
+
+ Total electronic charge:      14.000000
+ Frequency information read from record  5400.2
+
+ **********************************************************************************************************************************
+
+ HF/6-311G(D,P)//HF/6-311G(D,P) energy=    -92.899956348900
+
+    OPTG(HF-SCF)          HF-SCF
+    -92.89995635    -92.89765877
+ **********************************************************************************************************************************
+ Molpro calculation terminated

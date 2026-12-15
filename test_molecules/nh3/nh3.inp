@@ -1,0 +1,25 @@
+ memory,600,m
+GTHRESH,OPTGRAD=1.D-7,TWOINT=1.D-14,PREFAC=1.D-16,ENERGY=1.D-8,
+ORIENT,MASS
+
+symmetry, nosym
+orient,noorient
+
+geometry={
+   4
+ CCSD(T)-F12B/CC-PVTZ-F12  ENERGY=-56.55567083
+ N           0.0675259527        0.0000000000       -0.0000046698
+ H          -0.3127708234        0.0000000000        0.9371386129
+ H          -0.3127971594        0.8115977384       -0.4685368597
+ H          -0.3127971594       -0.8115977384       -0.4685368597
+}
+mass, iso
+ basis=6-311g(d,p)
+ 
+ {hf
+ start,atden}
+ 
+ optg
+ {frequencies, symm=auto, print=0,analytical}
+ put,molden,nh3.molden
+

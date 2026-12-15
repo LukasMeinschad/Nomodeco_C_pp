@@ -1,0 +1,1481 @@
+<?xml version="1.0"?>
+<molpro xmlns="http://www.molpro.net/schema/molpro-output" xmlns:xsd="http://www.w3.org/1999/XMLSchema"
+  xmlns:cml="http://www.xml-cml.org/schema" xmlns:stm="http://www.xml-cml.org/schema" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+ <job>
+  <stm:metadataList>
+   <stm:metadata name="dc:date" content="2026-12-15T11:25:31+01:00"/>
+   <stm:metadata name="dc:creator" content="lme"/>
+   <stm:metadata name="cmlm:insilico" content="Molpro"/>
+  </stm:metadataList>
+  <platform pid="2188082">
+   <version major="2026" minor="1" SHA="6d9f1312673b6313bee3f063234a8989bae25437" integer_bits="64">
+    2026.1
+    <date year="2026" month="12" day="15" hour="11" minute="25" second="31">
+     2026-12-15T11:25:31
+    </date>
+   </version>
+   <licence id="liedlgroup"/>
+   <parallel processes="1" nodes="1" all_processes="1" omp_get_thread_limit="1" omp_get_max_threads="1" mkl_get_max_threads="1"/>
+   <dimensions natom="400" nvalence="500" nvalence_pno="1000" nbasis="12000" nstate="100" nsymm="16" nrec="1024" nprim="2" ncol="100"/>
+  </platform>
+  <jobstep command="HF-SCF" commandset="SCFPRO">
+   <cml:molecule>
+    <cml:symmetry pointGroup="C1">
+    </cml:symmetry>
+    <cml:atomArray>
+     <cml:atom id="a1" elementType="N" x3="0.675259527E-01" y3="0.0" z3="-0.46698E-05"/>
+     <cml:atom id="a2" elementType="H" x3="-0.3127708234" y3="0.0" z3="0.9371386129"/>
+     <cml:atom id="a3" elementType="H" x3="-0.3127971594" y3="0.8115977384" z3="-0.4685368597"/>
+     <cml:atom id="a4" elementType="H" x3="-0.3127971594" y3="-0.8115977384" z3="-0.4685368597"/>
+    </cml:atomArray>
+    <cml:bondArray>
+     <cml:bond atomRefs2="a1 a2"/>
+     <cml:bond atomRefs2="a1 a3"/>
+     <cml:bond atomRefs2="a1 a4"/>
+    </cml:bondArray>
+   </cml:molecule>
+   <property name="Energy" method="RHF" principal="true" stateSymmetry="1" stateNumber="1" stateMultiplicity="1" value="-56.210123275099"/>
+   <property name="One-electron energy" method="RHF" stateMultiplicity="1" value="-99.6882409922667"/>
+   <property name="Two-electron energy" method="RHF" stateMultiplicity="1" value="31.5122325556792"/>
+   <property name="Kinetic energy" method="RHF" stateMultiplicity="1" value="56.1958254744872"/>
+   <property name="Nuclear energy" method="RHF" stateMultiplicity="1" value="11.9658851614886"/>
+   <property name="Virial quotient" method="RHF" stateMultiplicity="1" value="-1.00025442816243"/>
+   <property name="Dipole moment" method="RHF" principal="true" stateSymmetry="1" stateNumber="1" stateMultiplicity="1"
+     value="-0.694516665074325 0.565736693602936E-14 0.315446459437324E-04"/>
+   <molecule id="MCA54CA" method="HF-SCF" energy="-56.210123275099">
+    <cml:molecule id="MCA54CA" spinMultiplicity="1" formalCharge="0">
+     <cml:symmetry pointGroup="C1" irreducibleRepresentation="1">
+     </cml:symmetry>
+     <cml:atomArray>
+      <cml:atom id="a1" elementType="N" x3="0.675259527E-01" y3="0.0" z3="-0.46698E-05"/>
+      <cml:atom id="a2" elementType="H" x3="-0.3127708234" y3="0.0" z3="0.9371386129"/>
+      <cml:atom id="a3" elementType="H" x3="-0.3127971594" y3="0.8115977384" z3="-0.4685368597"/>
+      <cml:atom id="a4" elementType="H" x3="-0.3127971594" y3="-0.8115977384" z3="-0.4685368597"/>
+     </cml:atomArray>
+     <cml:bondArray>
+      <cml:bond atomRefs2="a1 a2"/>
+      <cml:bond atomRefs2="a1 a3"/>
+      <cml:bond atomRefs2="a1 a4"/>
+     </cml:bondArray>
+    </cml:molecule>
+    <symmetry>
+     <irreducibleRepresentation index="1" id="A" cartesian=""/>
+    </symmetry>
+    <basisSet id="ORBITAL" length="36" angular="spherical" type="gaussian" groups="20" cartesianLength="37" primitives="56">
+     <basisGroup id="1" minL="0" maxL="0" primitives="6" angular="spherical" contractions="1">
+      <basisExponents>
+        6293.48 949.044 218.776 63.6916 18.8282 2.72023
+      </basisExponents>
+      <basisContraction id="1">
+        0.196978814661435E-02 0.149612859228351E-01 0.735005308429034E-01 0.248936765773883 0.602459433142254 0.256201758938206
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="2" minL="0" maxL="0" primitives="3" angular="spherical" contractions="1">
+      <basisExponents>
+        30.6331 7.02614 2.11205
+      </basisExponents>
+      <basisContraction id="1">
+        0.11190607951852 0.921666654920343 -0.256919182562316E-02
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="3" minL="0" maxL="0" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.684009
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="4" minL="0" maxL="0" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.200878
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="5" minL="1" maxL="1" primitives="3" angular="spherical" contractions="1">
+      <basisExponents>
+        30.6331 7.02614 2.11205
+      </basisExponents>
+      <basisContraction id="1">
+        0.383119186396959E-01 0.237403115502487 0.817592397778922
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="6" minL="1" maxL="1" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.684009
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="7" minL="1" maxL="1" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.200878
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="8" minL="2" maxL="2" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.913
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="9" minL="0" maxL="0" primitives="3" angular="spherical" contractions="1">
+      <basisExponents>
+        33.865 5.09479 1.15879
+      </basisExponents>
+      <basisContraction id="1">
+        0.254938145407866E-01 0.190373108582211 0.852161486043321
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="10" minL="0" maxL="0" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.32584
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="11" minL="0" maxL="0" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.102741
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="12" minL="1" maxL="1" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.75
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <association xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="extended">
+      <bases xlink:type="locator" xlink:label="bases"
+        xlink:href="#xpointer(//molecule[@id='MCA54CA']//basisGroup[@id='1' or @id='2' or @id='3' or @id='4' or @id='5' or @id='6' or @id='7' or @id='8'])"/>
+      <atoms xlink:label="atoms" xlink:href="#xpointer(//molecule[@id='MCA54CA']//atom[@id='a1'])"/>
+      <associate xlink:type="arc" xlink:from="atoms" xlink:to="bases"/>
+     </association>
+     <association xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="extended">
+      <bases xlink:type="locator" xlink:label="bases"
+        xlink:href="#xpointer(//molecule[@id='MCA54CA']//basisGroup[@id='9' or @id='10' or @id='11' or @id='12'])"/>
+      <atoms xlink:label="atoms" xlink:href="#xpointer(//molecule[@id='MCA54CA']//atom[@id='a2' or @id='a3' or @id='a4'])"/>
+      <associate xlink:type="arc" xlink:from="atoms" xlink:to="bases"/>
+     </association>
+    </basisSet>
+    <orbitals sidecar="nh3.xml-sidecar" basis="ORBITAL" angular="cartesian" method="RHF" type="CANONICAL" spin="closed" stateID="1"
+      state_symmetry="1" state_nelec="10" state_ms2="0">
+     <orbital occupation="2.0" energy="-15.528189" ID="1.1" symmetryID="1" sidecar_offset="0">
+     </orbital>
+     <orbital occupation="2.0" energy="-1.135984" ID="2.1" symmetryID="1" sidecar_offset="182">
+     </orbital>
+     <orbital occupation="2.0" energy="-0.622409" ID="3.1" symmetryID="1" sidecar_offset="388">
+     </orbital>
+     <orbital occupation="2.0" energy="-0.622396" ID="4.1" symmetryID="1" sidecar_offset="542">
+     </orbital>
+     <orbital occupation="2.0" energy="-0.42291" ID="5.1" symmetryID="1" sidecar_offset="748">
+     </orbital>
+    </orbitals>
+   </molecule>
+   <time start="11:25:31" end="11:25:32" cpu="0.49" system="0.11" real="0.61"/>
+   <storage units="megabyte" memory="4577.64" sf="0.0" df="31.19" eaf="0.0"/>
+   <summary method="HF" basis="6-311G(D,P)" overall_method="HF/6-311G(D,P)"/>
+  </jobstep>
+  <jobstep command="OPTG" commandset="OPT">
+   <gradient name="SCF GRADIENT" stateSymmetry="1" stateNumber="1" virial="0.509156625356264E-01">
+      0.010859085266  -0.000000000000  -0.000009640336
+     -0.003621948198   0.000000000000   0.008113797703
+     -0.003618568534   0.007031003429  -0.004052078684
+     -0.003618568534  -0.007031003429  -0.004052078684
+   </gradient>
+   <opt energy="-56.21012328" type="HF-SCF000" line="0.0" convergence="0.823352240059161" gradient="0.18835307958516E-01"/>
+   <jobstep command="HF-SCF" commandset="SCFPRO">
+    <cml:molecule>
+     <cml:symmetry pointGroup="C1">
+     </cml:symmetry>
+     <cml:atomArray>
+      <cml:atom id="a1" elementType="N" x3="0.280231296821577" y3="0.0" z3="-0.594333589813771E-05"/>
+      <cml:atom id="a2" elementType="H" x3="-0.933893959942415E-01" y3="0.0" z3="0.928767747196024"/>
+      <cml:atom id="a3" elementType="H" x3="-0.934209504136675E-01" y3="0.804331451335999" z3="-0.464380901930063"/>
+      <cml:atom id="a4" elementType="H" x3="-0.934209504136675E-01" y3="-0.804331451335999" z3="-0.464380901930063"/>
+     </cml:atomArray>
+     <cml:bondArray>
+      <cml:bond atomRefs2="a1 a2"/>
+      <cml:bond atomRefs2="a1 a3"/>
+      <cml:bond atomRefs2="a1 a4"/>
+     </cml:bondArray>
+    </cml:molecule>
+    <property name="Energy" method="RHF" principal="true" stateSymmetry="1" stateNumber="1" stateMultiplicity="1" value="-56.2103808819093"/>
+    <property name="One-electron energy" method="RHF" stateMultiplicity="1" value="-99.911395729071"/>
+    <property name="Two-electron energy" method="RHF" stateMultiplicity="1" value="31.613693124309"/>
+    <property name="Kinetic energy" method="RHF" stateMultiplicity="1" value="56.2482894029432"/>
+    <property name="Nuclear energy" method="RHF" stateMultiplicity="1" value="12.0873217228526"/>
+    <property name="Virial quotient" method="RHF" stateMultiplicity="1" value="-0.999326050241949"/>
+    <property name="Dipole moment" method="RHF" principal="true" stateSymmetry="1" stateNumber="1" stateMultiplicity="1"
+      value="-0.690271831418963 -0.324848654920107E-14 0.146439920662316E-04"/>
+    <time start="11:25:32" end="11:25:32" cpu="0.28" system="0.0" real="0.28"/>
+    <storage units="megabyte" memory="4577.64" sf="0.0" df="31.19" eaf="0.0"/>
+    <summary method="HF" basis="6-311G(D,P)" overall_method="HF/6-311G(D,P)"/>
+   </jobstep>
+   <gradient name="SCF GRADIENT" stateSymmetry="1" stateNumber="1" virial="-0.239850218851395E-02">
+      0.001477966052   0.000000000000  -0.000001130500
+     -0.000492964903   0.000000000000  -0.000652427654
+     -0.000492500575  -0.000566935930   0.000326779077
+     -0.000492500575   0.000566935930   0.000326779077
+   </gradient>
+   <opt energy="-56.21038088" type="HF-SCF000" line="0.0" convergence="0.136675158738322E-01" gradient="0.204806655870499E-02"/>
+   <jobstep command="HF-SCF" commandset="SCFPRO">
+    <cml:molecule>
+     <cml:symmetry pointGroup="C1">
+     </cml:symmetry>
+     <cml:atomArray>
+      <cml:atom id="a1" elementType="N" x3="0.275282294904353" y3="0.0" z3="-0.554532413001362E-05"/>
+      <cml:atom id="a2" elementType="H" x3="-0.917395921259427E-01" y3="0.0" z3="0.931325916565904"/>
+      <cml:atom id="a3" elementType="H" x3="-0.917713513892052E-01" y3="0.80654904169943" z3="-0.465660185620887"/>
+      <cml:atom id="a4" elementType="H" x3="-0.917713513892052E-01" y3="-0.80654904169943" z3="-0.465660185620887"/>
+     </cml:atomArray>
+     <cml:bondArray>
+      <cml:bond atomRefs2="a1 a2"/>
+      <cml:bond atomRefs2="a1 a3"/>
+      <cml:bond atomRefs2="a1 a4"/>
+     </cml:bondArray>
+    </cml:molecule>
+    <property name="Energy" method="RHF" principal="true" stateSymmetry="1" stateNumber="1" stateMultiplicity="1" value="-56.2103966293981"/>
+    <property name="One-electron energy" method="RHF" stateMultiplicity="1" value="-99.9105047720486"/>
+    <property name="Two-electron energy" method="RHF" stateMultiplicity="1" value="31.6147968955114"/>
+    <property name="Kinetic energy" method="RHF" stateMultiplicity="1" value="56.2462618637582"/>
+    <property name="Nuclear energy" method="RHF" stateMultiplicity="1" value="12.0853112471391"/>
+    <property name="Virial quotient" method="RHF" stateMultiplicity="1" value="-0.999362353458315"/>
+    <property name="Dipole moment" method="RHF" principal="true" stateSymmetry="1" stateNumber="1" stateMultiplicity="1"
+      value="-0.680560768893561 -0.183507722906207E-13 0.145915096486963E-04"/>
+    <time start="11:25:32" end="11:25:32" cpu="0.26" system="0.0" real="0.26"/>
+    <storage units="megabyte" memory="4577.64" sf="0.0" df="31.19" eaf="0.0"/>
+    <summary method="HF" basis="6-311G(D,P)" overall_method="HF/6-311G(D,P)"/>
+   </jobstep>
+   <gradient name="SCF GRADIENT" stateSymmetry="1" stateNumber="1" virial="-0.149712431933561E-03">
+      0.000228126586  -0.000000000000   0.000000602881
+     -0.000075883911   0.000000000000  -0.000058414715
+     -0.000076121337  -0.000050606273   0.000028905917
+     -0.000076121337   0.000050606273   0.000028905917
+   </gradient>
+   <opt energy="-56.21039663" type="HF-SCF000" line="0.0" convergence="0.211323168805186E-02" gradient="0.28212543179311E-03"/>
+   <jobstep command="HF-SCF" commandset="SCFPRO">
+    <cml:molecule>
+     <cml:symmetry pointGroup="C1">
+     </cml:symmetry>
+     <cml:atomArray>
+      <cml:atom id="a1" elementType="N" x3="0.274484494842158" y3="0.0" z3="-0.619514292594868E-05"/>
+      <cml:atom id="a2" elementType="H" x3="-0.914738254244355E-01" y3="0.0" z3="0.931691388216058"/>
+      <cml:atom id="a3" elementType="H" x3="-0.91505334708861E-01" y3="0.806866667888096" z3="-0.465842596536566"/>
+      <cml:atom id="a4" elementType="H" x3="-0.91505334708861E-01" y3="-0.806866667888096" z3="-0.465842596536566"/>
+     </cml:atomArray>
+     <cml:bondArray>
+      <cml:bond atomRefs2="a1 a2"/>
+      <cml:bond atomRefs2="a1 a3"/>
+      <cml:bond atomRefs2="a1 a4"/>
+     </cml:bondArray>
+    </cml:molecule>
+    <property name="Energy" method="RHF" principal="true" stateSymmetry="1" stateNumber="1" stateMultiplicity="1" value="-56.2103969195962"/>
+    <property name="One-electron energy" method="RHF" stateMultiplicity="1" value="-99.9112248296779"/>
+    <property name="Two-electron energy" method="RHF" stateMultiplicity="1" value="31.6153611863111"/>
+    <property name="Kinetic energy" method="RHF" stateMultiplicity="1" value="56.2461463554599"/>
+    <property name="Nuclear energy" method="RHF" stateMultiplicity="1" value="12.0854667237706"/>
+    <property name="Virial quotient" method="RHF" stateMultiplicity="1" value="-0.999364410929813"/>
+    <property name="Dipole moment" method="RHF" principal="true" stateSymmetry="1" stateNumber="1" stateMultiplicity="1"
+      value="-0.679007028670132 0.462889275520961E-14 0.15323463253484E-04"/>
+    <time start="11:25:32" end="11:25:33" cpu="0.27" system="0.0" real="0.28"/>
+    <storage units="megabyte" memory="4577.64" sf="0.0" df="31.19" eaf="0.0"/>
+    <summary method="HF" basis="6-311G(D,P)" overall_method="HF/6-311G(D,P)"/>
+   </jobstep>
+   <gradient name="SCF GRADIENT" stateSymmetry="1" stateNumber="1" virial="-0.565718029089977E-05">
+     -0.000000386325  -0.000000000000   0.000000013458
+      0.000000132272   0.000000000000  -0.000001037205
+      0.000000127026  -0.000000873133   0.000000511874
+      0.000000127026   0.000000873133   0.000000511874
+   </gradient>
+   <opt energy="-56.21039692" type="HF-SCF000" line="0.0" convergence="0.632543420080448E-05" gradient="0.182311313378954E-05"/>
+   <jobstep command="HF-SCF" commandset="SCFPRO">
+    <cml:molecule>
+     <cml:symmetry pointGroup="C1">
+     </cml:symmetry>
+     <cml:atomArray>
+      <cml:atom id="a1" elementType="N" x3="0.274483126097402" y3="0.0" z3="-0.618839197627141E-05"/>
+      <cml:atom id="a2" elementType="H" x3="-0.914733673772688E-01" y3="0.0" z3="0.931693120150689"/>
+      <cml:atom id="a3" elementType="H" x3="-0.915048793600667E-01" y3="0.806868116187573" z3="-0.465843465879356"/>
+      <cml:atom id="a4" elementType="H" x3="-0.915048793600667E-01" y3="-0.806868116187573" z3="-0.465843465879356"/>
+     </cml:atomArray>
+     <cml:bondArray>
+      <cml:bond atomRefs2="a1 a2"/>
+      <cml:bond atomRefs2="a1 a3"/>
+      <cml:bond atomRefs2="a1 a4"/>
+     </cml:bondArray>
+    </cml:molecule>
+    <property name="Energy" method="RHF" principal="true" stateSymmetry="1" stateNumber="1" stateMultiplicity="1" value="-56.2103969195946"/>
+    <property name="One-electron energy" method="RHF" stateMultiplicity="1" value="-99.9112035619742"/>
+    <property name="Two-electron energy" method="RHF" stateMultiplicity="1" value="31.6153518994204"/>
+    <property name="Kinetic energy" method="RHF" stateMultiplicity="1" value="56.2461404347988"/>
+    <property name="Nuclear energy" method="RHF" stateMultiplicity="1" value="12.0854547429592"/>
+    <property name="Virial quotient" method="RHF" stateMultiplicity="1" value="-0.999364516126299"/>
+    <property name="Dipole moment" method="RHF" principal="true" stateSymmetry="1" stateNumber="1" stateMultiplicity="1"
+      value="-0.679003784625205 0.705815614288063E-14 0.153091066254264E-04"/>
+    <time start="11:25:33" end="11:25:33" cpu="0.26" system="0.0" real="0.26"/>
+    <storage units="megabyte" memory="4577.64" sf="0.0" df="31.19" eaf="0.0"/>
+    <summary method="HF" basis="6-311G(D,P)" overall_method="HF/6-311G(D,P)"/>
+   </jobstep>
+   <gradient name="SCF GRADIENT" stateSymmetry="1" stateNumber="1" virial="0.215583151122036E-06">
+      0.000000036286  -0.000000000000  -0.000000003370
+     -0.000000013024   0.000000000000   0.000000039633
+     -0.000000011631   0.000000029115  -0.000000018131
+     -0.000000011631  -0.000000029115  -0.000000018131
+   </gradient>
+   <opt energy="-56.21039692" type="HF-SCF000" line="0.0" convergence="0.125050154066647E-06" gradient="0.754439475308365E-07"/>
+   <jobstep command="HF-SCF" commandset="SCFPRO">
+    <cml:molecule>
+     <cml:symmetry pointGroup="C1">
+     </cml:symmetry>
+     <cml:atomArray>
+      <cml:atom id="a1" elementType="N" x3="0.2744831090564" y3="0.0" z3="-0.619110976645273E-05"/>
+      <cml:atom id="a2" elementType="H" x3="-0.914733624097206E-01" y3="0.0" z3="0.931693078096341"/>
+      <cml:atom id="a3" elementType="H" x3="-0.915048733233396E-01" y3="0.806868091562643" z3="-0.465843443493287"/>
+      <cml:atom id="a4" elementType="H" x3="-0.915048733233396E-01" y3="-0.806868091562643" z3="-0.465843443493287"/>
+     </cml:atomArray>
+     <cml:bondArray>
+      <cml:bond atomRefs2="a1 a2"/>
+      <cml:bond atomRefs2="a1 a3"/>
+      <cml:bond atomRefs2="a1 a4"/>
+     </cml:bondArray>
+    </cml:molecule>
+    <property name="Energy" method="RHF" principal="true" stateSymmetry="1" stateNumber="1" stateMultiplicity="1" value="-56.2103969195992"/>
+    <property name="One-electron energy" method="RHF" stateMultiplicity="1" value="-99.9112050325432"/>
+    <property name="Two-electron energy" method="RHF" stateMultiplicity="1" value="31.6153528716621"/>
+    <property name="Kinetic energy" method="RHF" stateMultiplicity="1" value="56.2461411686089"/>
+    <property name="Nuclear energy" method="RHF" stateMultiplicity="1" value="12.0854552412819"/>
+    <property name="Virial quotient" method="RHF" stateMultiplicity="1" value="-0.999364503088264"/>
+    <property name="Dipole moment" method="RHF" principal="true" stateSymmetry="1" stateNumber="1" stateMultiplicity="1"
+      value="-0.679003819394131 0.368086637558829E-14 0.153118077011735E-04"/>
+    <time start="11:25:33" end="11:25:33" cpu="0.26" system="0.0" real="0.26"/>
+    <storage units="megabyte" memory="4577.64" sf="0.0" df="31.19" eaf="0.0"/>
+    <summary method="HF" basis="6-311G(D,P)" overall_method="HF/6-311G(D,P)"/>
+   </jobstep>
+   <molecule id="MF7E9AB" method="HF" basis="6-311G(D,P)" energy="-56.2103969195992">
+    <cml:molecule id="MF7E9AB" spinMultiplicity="1" formalCharge="0">
+     <cml:symmetry pointGroup="C1" irreducibleRepresentation="1">
+     </cml:symmetry>
+     <cml:atomArray>
+      <cml:atom id="a1" elementType="N" x3="0.2744831090564" y3="0.0" z3="-0.619110976645273E-05"/>
+      <cml:atom id="a2" elementType="H" x3="-0.914733624097206E-01" y3="0.0" z3="0.931693078096341"/>
+      <cml:atom id="a3" elementType="H" x3="-0.915048733233396E-01" y3="0.806868091562643" z3="-0.465843443493287"/>
+      <cml:atom id="a4" elementType="H" x3="-0.915048733233396E-01" y3="-0.806868091562643" z3="-0.465843443493287"/>
+     </cml:atomArray>
+     <cml:bondArray>
+      <cml:bond atomRefs2="a1 a2"/>
+      <cml:bond atomRefs2="a1 a3"/>
+      <cml:bond atomRefs2="a1 a4"/>
+     </cml:bondArray>
+    </cml:molecule>
+    <symmetry>
+     <irreducibleRepresentation index="1" id="A" cartesian=""/>
+    </symmetry>
+    <basisSet id="ORBITAL" length="36" angular="spherical" type="gaussian" groups="20" cartesianLength="37" primitives="56">
+     <basisGroup id="1" minL="0" maxL="0" primitives="6" angular="spherical" contractions="1">
+      <basisExponents>
+        6293.48 949.044 218.776 63.6916 18.8282 2.72023
+      </basisExponents>
+      <basisContraction id="1">
+        0.196978814661435E-02 0.149612859228351E-01 0.735005308429034E-01 0.248936765773883 0.602459433142254 0.256201758938206
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="2" minL="0" maxL="0" primitives="3" angular="spherical" contractions="1">
+      <basisExponents>
+        30.6331 7.02614 2.11205
+      </basisExponents>
+      <basisContraction id="1">
+        0.11190607951852 0.921666654920343 -0.256919182562316E-02
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="3" minL="0" maxL="0" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.684009
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="4" minL="0" maxL="0" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.200878
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="5" minL="1" maxL="1" primitives="3" angular="spherical" contractions="1">
+      <basisExponents>
+        30.6331 7.02614 2.11205
+      </basisExponents>
+      <basisContraction id="1">
+        0.383119186396959E-01 0.237403115502487 0.817592397778922
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="6" minL="1" maxL="1" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.684009
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="7" minL="1" maxL="1" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.200878
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="8" minL="2" maxL="2" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.913
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="9" minL="0" maxL="0" primitives="3" angular="spherical" contractions="1">
+      <basisExponents>
+        33.865 5.09479 1.15879
+      </basisExponents>
+      <basisContraction id="1">
+        0.254938145407866E-01 0.190373108582211 0.852161486043321
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="10" minL="0" maxL="0" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.32584
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="11" minL="0" maxL="0" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.102741
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <basisGroup id="12" minL="1" maxL="1" primitives="1" angular="spherical" contractions="1">
+      <basisExponents>
+        0.75
+      </basisExponents>
+      <basisContraction id="1">
+        1.0
+      </basisContraction>
+     </basisGroup>
+     <association xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="extended">
+      <bases xlink:type="locator" xlink:label="bases"
+        xlink:href="#xpointer(//molecule[@id='MF7E9AB']//basisGroup[@id='1' or @id='2' or @id='3' or @id='4' or @id='5' or @id='6' or @id='7' or @id='8'])"/>
+      <atoms xlink:label="atoms" xlink:href="#xpointer(//molecule[@id='MF7E9AB']//atom[@id='a1'])"/>
+      <associate xlink:type="arc" xlink:from="atoms" xlink:to="bases"/>
+     </association>
+     <association xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="extended">
+      <bases xlink:type="locator" xlink:label="bases"
+        xlink:href="#xpointer(//molecule[@id='MF7E9AB']//basisGroup[@id='9' or @id='10' or @id='11' or @id='12'])"/>
+      <atoms xlink:label="atoms" xlink:href="#xpointer(//molecule[@id='MF7E9AB']//atom[@id='a2' or @id='a3' or @id='a4'])"/>
+      <associate xlink:type="arc" xlink:from="atoms" xlink:to="bases"/>
+     </association>
+    </basisSet>
+    <orbitals sidecar="nh3.xml-sidecar" basis="ORBITAL" angular="cartesian" method="RHF" type="CANONICAL" spin="closed" stateID="1"
+      state_symmetry="1" state_nelec="10" state_ms2="0">
+     <orbital occupation="2.0" energy="-15.523871" ID="1.1" symmetryID="1" sidecar_offset="954">
+     </orbital>
+     <orbital occupation="2.0" energy="-1.140002" ID="2.1" symmetryID="1" sidecar_offset="1136">
+     </orbital>
+     <orbital occupation="2.0" energy="-0.62759" ID="3.1" symmetryID="1" sidecar_offset="1342">
+     </orbital>
+     <orbital occupation="2.0" energy="-0.62759" ID="4.1" symmetryID="1" sidecar_offset="1520">
+     </orbital>
+     <orbital occupation="2.0" energy="-0.421198" ID="5.1" symmetryID="1" sidecar_offset="1698">
+     </orbital>
+    </orbitals>
+   </molecule>
+   <time start="11:25:32" end="11:25:33" cpu="1.34" system="0.11" real="1.45"/>
+   <storage units="megabyte" memory="0.19" sf="0.0" df="31.19" eaf="0.0"/>
+   <summary method="HF" basis="6-311G(D,P)" geometry_method="HF" geometry_basis="6-311G(D,P)" overall_method="HF/6-311G(D,P)//HF/6-311G(D,P)"/>
+  </jobstep>
+  <jobstep command="FREQ" commandset="FREQ">
+   <cml:molecule>
+    <cml:symmetry pointGroup="C1">
+    </cml:symmetry>
+    <cml:atomArray>
+     <cml:atom id="a1" elementType="N" x3="0.2744831090564" y3="0.0" z3="-0.619110976645273E-05"/>
+     <cml:atom id="a2" elementType="H" x3="-0.914733624097206E-01" y3="0.0" z3="0.931693078096341"/>
+     <cml:atom id="a3" elementType="H" x3="-0.915048733233396E-01" y3="0.806868091562643" z3="-0.465843443493287"/>
+     <cml:atom id="a4" elementType="H" x3="-0.915048733233396E-01" y3="-0.806868091562643" z3="-0.465843443493287"/>
+    </cml:atomArray>
+    <cml:bondArray>
+     <cml:bond atomRefs2="a1 a2"/>
+     <cml:bond atomRefs2="a1 a3"/>
+     <cml:bond atomRefs2="a1 a4"/>
+    </cml:bondArray>
+   </cml:molecule>
+   <vibrations>
+    <normalCoordinate wavenumber="3807.87" units="inverseCentimetre" IRintensity="0.0" IRintensityunits="km/mol" symmetry="A" real_zero_imag="R">
+      0.00000000 -0.07654331  0.00000030
+      0.00000111 -0.01852462 -0.00000289
+     -0.24120224  0.54102326 -0.32304960
+      0.24120113  0.54102070  0.32304827
+    </normalCoordinate>
+    <normalCoordinate wavenumber="3807.87" units="inverseCentimetre" IRintensity="0.0" IRintensityunits="km/mol" symmetry="A" real_zero_imag="R">
+     -0.00000173 -0.00000030 -0.07654331
+     -0.27849089 -0.00000007  0.72754378
+      0.13925649 -0.32305224  0.16798650
+      0.13925840  0.32305654  0.16798906
+    </normalCoordinate>
+    <normalCoordinate wavenumber="3686.37" units="inverseCentimetre" IRintensity="0.0" IRintensityunits="km/mol" symmetry="A" real_zero_imag="R">
+      0.03713569  0.00000000 -0.00000084
+     -0.17197980  0.00000000  0.54293754
+     -0.17199815  0.47019433 -0.27146294
+     -0.17199815 -0.47019433 -0.27146294
+    </normalCoordinate>
+    <normalCoordinate wavenumber="1802.28" units="inverseCentimetre" IRintensity="0.0" IRintensityunits="km/mol" symmetry="A" real_zero_imag="R">
+      0.00000000 -0.06523225 -0.00000015
+     -0.00000055  0.73983329 -0.00000031
+     -0.20554346  0.08326397  0.37907681
+      0.20554401  0.08326222 -0.37907442
+    </normalCoordinate>
+    <normalCoordinate wavenumber="1802.28" units="inverseCentimetre" IRintensity="0.0" IRintensityunits="km/mol" symmetry="A" real_zero_imag="R">
+     -0.00000147  0.00000015 -0.06523225
+     -0.23735439 -0.00000170 -0.13558829
+      0.11868789  0.37907079  0.52097301
+      0.11868694 -0.37907117  0.52097476
+    </normalCoordinate>
+    <normalCoordinate wavenumber="1147.58" units="inverseCentimetre" IRintensity="0.0" IRintensityunits="km/mol" symmetry="A" real_zero_imag="R">
+     -0.10631101  0.00000000  0.00000240
+      0.49237829  0.00000000  0.18964201
+      0.49237188  0.16424441 -0.09483766
+      0.49237188 -0.16424441 -0.09483766
+    </normalCoordinate>
+    <normalCoordinate wavenumber="0.0" units="inverseCentimetre" IRintensity="0.0" IRintensityunits="km/mol" symmetry="Err" real_zero_imag="Z">
+      0.05218699  0.02224151 -0.15162285
+      0.66843545  0.06454734  0.09042962
+     -0.17058351  0.05915491  0.08733522
+     -0.34127459  0.05915491  0.09356571
+    </normalCoordinate>
+    <normalCoordinate wavenumber="0.0" units="inverseCentimetre" IRintensity="0.0" IRintensityunits="km/mol" symmetry="Err" real_zero_imag="Z">
+      0.15888102  0.13655091  0.06584991
+      0.09425524 -0.14721200  0.04046595
+      0.12403615  0.23273768  0.25982933
+      0.25834995  0.23273768 -0.17890181
+    </normalCoordinate>
+    <normalCoordinate wavenumber="0.0" units="inverseCentimetre" IRintensity="0.0" IRintensityunits="km/mol" symmetry="Err" real_zero_imag="Z">
+      0.00261008 -0.09535271  0.16068519
+      0.25698908 -0.01805042  0.26060116
+      0.18271749  0.07506761  0.31436455
+     -0.43186955  0.07506761  0.20685497
+    </normalCoordinate>
+    <normalCoordinate wavenumber="0.0" units="inverseCentimetre" IRintensity="0.0" IRintensityunits="km/mol" symmetry="Err" real_zero_imag="Z">
+      0.08292481  0.03064088  0.06822057
+      0.16613692  0.40152480  0.10090494
+     -0.17080540 -0.29911785 -0.30360369
+      0.25344513 -0.29911785  0.50541920
+    </normalCoordinate>
+    <normalCoordinate wavenumber="0.0" units="inverseCentimetre" IRintensity="0.0" IRintensityunits="km/mol" symmetry="Err" real_zero_imag="Z">
+      0.07259311 -0.01011150 -0.04351044
+     -0.18372880  0.40103689 -0.14418956
+      0.68691767  0.11508870 -0.30930145
+     -0.28541634  0.11508870  0.02090500
+    </normalCoordinate>
+    <normalCoordinate wavenumber="0.0" units="inverseCentimetre" IRintensity="0.0" IRintensityunits="km/mol" symmetry="Err" real_zero_imag="Z">
+     -0.13642604  0.17895448  0.04007684
+     -0.05689383  0.31035945  0.07131581
+     -0.08612060  0.17453416 -0.00710229
+     -0.26626158  0.17453416  0.14973930
+    </normalCoordinate>
+    <masses>
+      14.00307000   1.00782500   1.00782500   1.00782500
+    </masses>
+   </vibrations>
+   <molecule id="M64CF577" method="HF" basis="6-311G(D,P)" energy="-56.2103969195992" geometryMethod="HF" geometryBasis="6-311G(D,P)">
+    <cml:molecule id="M64CF577" spinMultiplicity="1" formalCharge="0">
+     <cml:symmetry pointGroup="C1" irreducibleRepresentation="1">
+     </cml:symmetry>
+     <cml:atomArray>
+      <cml:atom id="a1" elementType="N" x3="0.2744831090564" y3="0.0" z3="-0.619110976645273E-05"/>
+      <cml:atom id="a2" elementType="H" x3="-0.914733624097206E-01" y3="0.0" z3="0.931693078096341"/>
+      <cml:atom id="a3" elementType="H" x3="-0.915048733233396E-01" y3="0.806868091562643" z3="-0.465843443493287"/>
+      <cml:atom id="a4" elementType="H" x3="-0.915048733233396E-01" y3="-0.806868091562643" z3="-0.465843443493287"/>
+     </cml:atomArray>
+     <cml:bondArray>
+      <cml:bond atomRefs2="a1 a2"/>
+      <cml:bond atomRefs2="a1 a3"/>
+      <cml:bond atomRefs2="a1 a4"/>
+     </cml:bondArray>
+    </cml:molecule>
+    <symmetry>
+     <irreducibleRepresentation index="1" id="A" cartesian=""/>
+    </symmetry>
+   </molecule>
+   <time start="11:25:33" end="11:25:34" cpu="0.45" system="0.1" real="0.55"/>
+   <storage units="megabyte" memory="4577.64" sf="0.0" df="31.21" eaf="0.0"/>
+   <summary method="HF" basis="6-311G(D,P)" geometry_method="HF" geometry_basis="6-311G(D,P)" overall_method="HF/6-311G(D,P)//HF/6-311G(D,P)"/>
+  </jobstep>
+  <molecule id="M6F9BCBC" method="HF" basis="6-311G(D,P)" energy="-56.2103969195992" geometryMethod="HF" geometryBasis="6-311G(D,P)">
+   <symmetry>
+    <irreducibleRepresentation index="1" id="A" cartesian=""/>
+   </symmetry>
+   <variables>
+    <variable name="NUMVAR" type="xsd:double" length="1">
+     <value>1088.0</value>
+    </variable>
+    <variable name="AVOGAD" type="xsd:double" units="1/MOL" length="1">
+     <value>0.602214076E+24</value>
+    </variable>
+    <variable name="BOLTZ" type="xsd:double" units="J/K" length="1">
+     <value>0.1380649E-22</value>
+    </variable>
+    <variable name="CLIGHTSI" type="xsd:double" units="m/s" length="1">
+     <value>299792458.0</value>
+    </variable>
+    <variable name="JOULE" type="xsd:double" units="J" length="1">
+     <value>0.43597447222071E-17</value>
+    </variable>
+    <variable name="JPCAL" type="xsd:double" units="J/cal" length="1">
+     <value>4.184</value>
+    </variable>
+    <variable name="PLANCK" type="xsd:double" units="Js" length="1">
+     <value>0.662607015E-33</value>
+    </variable>
+    <variable name="BOHR" type="xsd:double" units="m" length="1">
+     <value>0.529177210903E-10</value>
+    </variable>
+    <variable name="ECHARG" type="xsd:double" units="C" length="1">
+     <value>0.1602176634E-18</value>
+    </variable>
+    <variable name="ENULL" type="xsd:double" units="C/Vm" length="1">
+     <value>0.88541878128E-11</value>
+    </variable>
+    <variable name="MU" type="xsd:double" units="kg" length="1">
+     <value>0.16605390666E-26</value>
+    </variable>
+    <variable name="EMASS" type="xsd:double" units="kg" length="1">
+     <value>0.91093837015E-30</value>
+    </variable>
+    <variable name="AMU2AU" type="xsd:double" units="HARTREE" length="1">
+     <value>1822.88848621731</value>
+    </variable>
+    <variable name="CLIGHT" type="xsd:double" units="cm/s" length="1">
+     <value>29979245800.0</value>
+    </variable>
+    <variable name="EV" type="xsd:double" units="HARTREE" length="1">
+     <value>0.367493221756549E-01</value>
+    </variable>
+    <variable name="KJOULE" type="xsd:double" units="HARTREE" length="1">
+     <value>0.380879884713343E-03</value>
+    </variable>
+    <variable name="KJOULE/MOL" type="xsd:double" units="HARTREE" length="1">
+     <value>0.380879884713343E-03</value>
+    </variable>
+    <variable name="CM" type="xsd:double" units="HARTREE" length="1">
+     <value>0.455633525291201E-05</value>
+    </variable>
+    <variable name="CM-1" type="xsd:double" units="HARTREE" length="1">
+     <value>0.455633525291201E-05</value>
+    </variable>
+    <variable name="DEB2SI" type="xsd:double" units="Cm" length="1">
+     <value>0.333564095198152E-29</value>
+    </variable>
+    <variable name="KCAL" type="xsd:double" units="HARTREE" length="1">
+     <value>0.159360143764063E-02</value>
+    </variable>
+    <variable name="KCAL/MOL" type="xsd:double" units="HARTREE" length="1">
+     <value>0.159360143764063E-02</value>
+    </variable>
+    <variable name="KELVIN" type="xsd:double" units="HARTREE" length="1">
+     <value>0.316681156345561E-05</value>
+    </variable>
+    <variable name="HERTZ" type="xsd:double" units="HARTREE" length="1">
+     <value>0.151982984605704E-15</value>
+    </variable>
+    <variable name="HZ" type="xsd:double" units="HARTREE" length="1">
+     <value>0.151982984605704E-15</value>
+    </variable>
+    <variable name="TOA" type="xsd:double" units="ANGSTROM" length="1">
+     <value>0.529177210903</value>
+    </variable>
+    <variable name="TOANG" type="xsd:double" units="ANGSTROM" length="1">
+     <value>0.529177210903</value>
+    </variable>
+    <variable name="TORAD" type="xsd:double" units="RAD" length="1">
+     <value>0.174532925199433E-01</value>
+    </variable>
+    <variable name="TOCM" type="xsd:double" units="CM-1" length="1">
+     <value>219474.631363197</value>
+    </variable>
+    <variable name="TODEBYE" type="xsd:double" units="DEBYE" length="1">
+     <value>2.54174647319408</value>
+    </variable>
+    <variable name="TOE" type="xsd:double" units="ESU" length="1">
+     <value>0.480320471257026E-09</value>
+    </variable>
+    <variable name="TOEV" type="xsd:double" units="EV" length="1">
+     <value>27.211386245988</value>
+    </variable>
+    <variable name="TOHERTZ" type="xsd:double" units="HZ" length="1">
+     <value>0.657968392050166E+16</value>
+    </variable>
+    <variable name="TOHZ" type="xsd:double" units="HZ" length="1">
+     <value>0.657968392050166E+16</value>
+    </variable>
+    <variable name="TOK" type="xsd:double" units="K" length="1">
+     <value>315775.024804067</value>
+    </variable>
+    <variable name="TOKCAL" type="xsd:double" units="KCAL/MOL" length="1">
+     <value>627.509474063056</value>
+    </variable>
+    <variable name="TOKELVIN" type="xsd:double" units="K" length="1">
+     <value>315775.024804067</value>
+    </variable>
+    <variable name="TOKJ" type="xsd:double" units="KJ/MOL" length="1">
+     <value>2625.49963947983</value>
+    </variable>
+    <variable name="TOKJOULE" type="xsd:double" units="KJ/MOL" length="1">
+     <value>2625.49963947983</value>
+    </variable>
+    <variable name="TOKG" type="xsd:double" units="KG" length="1">
+     <value>0.16605390666E-26</value>
+    </variable>
+    <variable name="ANG" type="xsd:double" units="BOHR" length="1">
+     <value>1.88972612462577</value>
+    </variable>
+    <variable name="ANGSTROM" type="xsd:double" units="BOHR" length="1">
+     <value>1.88972612462577</value>
+    </variable>
+    <variable name="RPAREF" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="RPADISS" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="CPPDONE" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="DKROLL_DONE" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="FNUC_DONE" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="GRADONE" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="HESSDONE" type="xsd:boolean" length="1">
+     <value>true</value>
+    </variable>
+    <variable name="INTDONE" type="xsd:boolean" length="1">
+     <value>true</value>
+    </variable>
+    <variable name="SCFDONE" type="xsd:boolean" length="1">
+     <value>true</value>
+    </variable>
+    <variable name="MODUL_BLOCK" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="MODUL_SLATER" type="xsd:boolean" length="1">
+     <value>true</value>
+    </variable>
+    <variable name="MODUL_MRCC" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="MODUL_NBO6" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="MODUL_NECI" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="MODUL_AIMS" type="xsd:boolean" length="1">
+     <value>true</value>
+    </variable>
+    <variable name="MODUL_GECCO" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="ISWINDOWS" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="MRCC_EXEC" type="xsd:string" length="1">
+     <value></value>
+    </variable>
+    <variable name="FITC_AO_SAVED" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="FITC_MO_SAVED" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="GEOMTYP" type="xsd:string" length="1">
+     <value>XYZ</value>
+    </variable>
+    <variable name="BASIS" type="xsd:string" length="1">
+     <value>6-311G(D,P)</value>
+    </variable>
+    <variable name="ZCENTRE" type="xsd:string" length="1">
+     <value>MASS</value>
+    </variable>
+    <variable name="ZORIENT" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="NCEN" type="xsd:double" length="1">
+     <value>4.0</value>
+    </variable>
+    <variable name="CPUTOT" type="xsd:double" units="SEC" length="1">
+     <value>2.285313</value>
+    </variable>
+    <variable name="DFTEXFAC" type="xsd:double" units="AU" length="1">
+     <value>1.0</value>
+    </variable>
+    <variable name="DMX" type="xsd:double" units="AU" length="1">
+     <value>-0.679003819394131</value>
+    </variable>
+    <variable name="DMY" type="xsd:double" units="AU" length="1">
+     <value>0.368086637558829E-14</value>
+    </variable>
+    <variable name="DMZ" type="xsd:double" units="AU" length="1">
+     <value>0.153118077011735E-04</value>
+    </variable>
+    <variable name="DMX_SCF" type="xsd:double" units="AU" length="1">
+     <value>-0.679003819394131</value>
+    </variable>
+    <variable name="DMY_SCF" type="xsd:double" units="AU" length="1">
+     <value>0.368086637558829E-14</value>
+    </variable>
+    <variable name="DMZ_SCF" type="xsd:double" units="AU" length="1">
+     <value>0.153118077011735E-04</value>
+    </variable>
+    <variable name="FREQUENCIES" type="xsd:double" units="CM-1" length="12">
+     <value>0.386985806549806E-04</value>
+     <value>0.286260166450174E-04</value>
+     <value>0.230359275423509E-04</value>
+     <value>0.352490214430627E-04</value>
+     <value>0.406589736811422E-04</value>
+     <value>0.568570999299257E-04</value>
+     <value>1147.58373559669</value>
+     <value>1802.28223909253</value>
+     <value>1802.28226922821</value>
+     <value>3686.36575305094</value>
+     <value>3807.87137697367</value>
+     <value>3807.87138546883</value>
+    </variable>
+    <variable name="HOMO" type="xsd:double" length="1">
+     <value>5.1</value>
+    </variable>
+    <variable name="EHOMO" type="xsd:double" length="1">
+     <value>-0.421197778988856</value>
+    </variable>
+    <variable name="LUMO" type="xsd:double" length="1">
+     <value>6.1</value>
+    </variable>
+    <variable name="ELUMO" type="xsd:double" length="1">
+     <value>0.158068805593469</value>
+    </variable>
+    <variable name="ENERGY" type="xsd:double" units="AU" length="1">
+     <value>-56.2103969195992</value>
+    </variable>
+    <variable name="ENERGY_METHOD" type="xsd:string" length="1">
+     <value>HF</value>
+    </variable>
+    <variable name="ENERGY_BASIS" type="xsd:string" length="1">
+     <value>6-311G(D,P)</value>
+    </variable>
+    <variable name="ENUC" type="xsd:double" units="AU" length="1">
+     <value>12.0854552412819</value>
+    </variable>
+    <variable name="GRADENERG" type="xsd:double" units="AU" length="1">
+     <value>-56.2103969195946</value>
+    </variable>
+    <variable name="GRADEXFAC" type="xsd:double" length="1">
+     <value>9999.0</value>
+    </variable>
+    <variable name="GRADMETHOD" type="xsd:double" length="1">
+     <value>1.0</value>
+    </variable>
+    <variable name="NMRMETHOD" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="NMRMAGNET" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="VIRIAL" type="xsd:double" length="1">
+     <value>0.215583151122036E-06</value>
+    </variable>
+    <variable name="ITERATIONS" type="xsd:double" length="1">
+     <value>2.0</value>
+    </variable>
+    <variable name="LASTNELEC" type="xsd:double" length="1">
+     <value>10.0</value>
+    </variable>
+    <variable name="LASTSPIN" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="LASTSYM" type="xsd:double" length="1">
+     <value>1.0</value>
+    </variable>
+    <variable name="MSNSTATES" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="RS2PHASE" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="NPROC_MPP" type="xsd:double" length="1">
+     <value>1.0</value>
+    </variable>
+    <variable name="NUMSTEP" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="OPTCONVMX" type="xsd:double" length="1">
+     <value>0.115200776031665E-06</value>
+    </variable>
+    <variable name="OPTCONVRMS" type="xsd:double" length="1">
+     <value>0.692637489246683E-07</value>
+    </variable>
+    <variable name="OPTGRAD" type="xsd:double" length="1">
+     <value>0.662299109888099E-07</value>
+    </variable>
+    <variable name="OPTGRADMX" type="xsd:double" length="1">
+     <value>0.474960373877997E-07</value>
+    </variable>
+    <variable name="OPTGRADRMS" type="xsd:double" length="1">
+     <value>0.33114955494405E-07</value>
+    </variable>
+    <variable name="OPTSTEP" type="xsd:double" units="STEPS" length="1">
+     <value>5.0</value>
+    </variable>
+    <variable name="ORBITAL" type="xsd:double" length="1">
+     <value>2100.2</value>
+    </variable>
+    <variable name="PI" type="xsd:double" length="1">
+     <value>3.14159265358979</value>
+    </variable>
+    <variable name="SEIG_MIN" type="xsd:double" length="1">
+     <value>0.114013207094546E-01</value>
+    </variable>
+    <variable name="STATUS" type="xsd:double" length="1">
+     <value>1.0</value>
+    </variable>
+    <variable name="SYSTOT" type="xsd:double" units="SEC" length="1">
+     <value>0.321687958</value>
+    </variable>
+    <variable name="WALLTOT" type="xsd:double" units="SEC" length="1">
+     <value>2.61</value>
+    </variable>
+    <variable name="ZPE" type="xsd:double" units="HARTREE" length="1">
+     <value>0.365742880161023E-01</value>
+    </variable>
+    <variable name="DATE" type="xsd:string" length="1">
+     <value>15-Dec-26</value>
+    </variable>
+    <variable name="LASTORB" type="xsd:string" length="1">
+     <value>0</value>
+    </variable>
+    <variable name="OUTPUT" type="xsd:string" length="1">
+     <value>/media/storage_6/lme/nomodeco_c_pp/test_molecules/nh3/nh3.out</value>
+    </variable>
+    <variable name="PGROUP" type="xsd:string" length="1">
+     <value>C1</value>
+    </variable>
+    <variable name="TIME" type="xsd:string" length="1">
+     <value>11:25:31</value>
+    </variable>
+    <variable name="LIBMOL" type="xsd:string" length="1">
+     <value>/usr/local/molpro/molpro_2026.1.0_mkl/lib/</value>
+    </variable>
+    <variable name="SIN" type="xsd:string" length="1">
+     <value>SIN</value>
+    </variable>
+    <variable name="COS" type="xsd:string" length="1">
+     <value>COS</value>
+    </variable>
+    <variable name="TAN" type="xsd:string" length="1">
+     <value>TAN</value>
+    </variable>
+    <variable name="ACOS" type="xsd:string" length="1">
+     <value>ACOS</value>
+    </variable>
+    <variable name="ASIN" type="xsd:string" length="1">
+     <value>ASIN</value>
+    </variable>
+    <variable name="ATAN" type="xsd:string" length="1">
+     <value>ATAN</value>
+    </variable>
+    <variable name="COSH" type="xsd:string" length="1">
+     <value>COSH</value>
+    </variable>
+    <variable name="SINH" type="xsd:string" length="1">
+     <value>SINH</value>
+    </variable>
+    <variable name="TANH" type="xsd:string" length="1">
+     <value>TANH</value>
+    </variable>
+    <variable name="ABS" type="xsd:string" length="1">
+     <value>ABS</value>
+    </variable>
+    <variable name="MOD" type="xsd:string" length="1">
+     <value>MOD</value>
+    </variable>
+    <variable name="ERF" type="xsd:string" length="1">
+     <value>ERF</value>
+    </variable>
+    <variable name="REFC" type="xsd:string" length="1">
+     <value>REFC</value>
+    </variable>
+    <variable name="ERFC" type="xsd:string" length="1">
+     <value>ERFC</value>
+    </variable>
+    <variable name="HYPOT" type="xsd:string" length="1">
+     <value>HYPOT</value>
+    </variable>
+    <variable name="J0" type="xsd:string" length="1">
+     <value>J0</value>
+    </variable>
+    <variable name="J1" type="xsd:string" length="1">
+     <value>J1</value>
+    </variable>
+    <variable name="JN" type="xsd:string" length="1">
+     <value>JN</value>
+    </variable>
+    <variable name="GAMMA" type="xsd:string" length="1">
+     <value>GAMMA</value>
+    </variable>
+    <variable name="LGAMMA" type="xsd:string" length="1">
+     <value>LGAMMA</value>
+    </variable>
+    <variable name="Y0" type="xsd:string" length="1">
+     <value>Y0</value>
+    </variable>
+    <variable name="Y1" type="xsd:string" length="1">
+     <value>Y1</value>
+    </variable>
+    <variable name="YN" type="xsd:string" length="1">
+     <value>YN</value>
+    </variable>
+    <variable name="EXP" type="xsd:string" length="1">
+     <value>EXP</value>
+    </variable>
+    <variable name="LOG" type="xsd:string" length="1">
+     <value>LOG</value>
+    </variable>
+    <variable name="LOG10" type="xsd:string" length="1">
+     <value>LOG10</value>
+    </variable>
+    <variable name="SQRT" type="xsd:string" length="1">
+     <value>SQRT</value>
+    </variable>
+    <variable name="INT" type="xsd:string" length="1">
+     <value>INT</value>
+    </variable>
+    <variable name="NINT" type="xsd:string" length="1">
+     <value>NINT</value>
+    </variable>
+    <variable name="MAX" type="xsd:string" length="1">
+     <value>MAX</value>
+    </variable>
+    <variable name="MIN" type="xsd:string" length="1">
+     <value>MIN</value>
+    </variable>
+    <variable name="COSMO" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="COSMOES" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="COSMOEDS" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="COSMOEC" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="COSMOEDCORR" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="FEPSI" type="xsd:double" length="1">
+     <value>1.0</value>
+    </variable>
+    <variable name="SL_IsMM" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_NSYM" type="xsd:double" length="1">
+     <value>1.0</value>
+    </variable>
+    <variable name="SL_System_BitSw" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_Unique_atoms" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_GRAD" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_MAXUPD_Hess" type="xsd:double" length="1">
+     <value>5.0</value>
+    </variable>
+    <variable name="SL_N_PRINT_COD" type="xsd:double" length="1">
+     <value>5.0</value>
+    </variable>
+    <variable name="SL_PRINT_CODES" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_BasType" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_Energy_Pred" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_New_Coords" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_Total_Nuclea" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_Highest_Mltp" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_Ref_Geom" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_Symmetry_ope" type="xsd:double" length="1">
+     <value>1.0</value>
+    </variable>
+    <variable name="SL_agrad" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_GrdMax" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_GrdNorm" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_GrdRMS" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_Hss_Q" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_Hss_X" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_BMxOld" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_KtB" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_TROld" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_No_of_Intern" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_Hess" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SL_K" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="RIDOM" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="SVDDEL" type="xsd:double" length="1">
+     <value>-1.0</value>
+    </variable>
+    <variable name="SVDDELA" type="xsd:double" length="1">
+     <value>-1.0</value>
+    </variable>
+    <variable name="SVDDELP" type="xsd:double" length="1">
+     <value>-1.0</value>
+    </variable>
+    <variable name="SVDDELF" type="xsd:double" length="1">
+     <value>-1.0</value>
+    </variable>
+    <variable name="SVDDELS" type="xsd:double" length="1">
+     <value>-1.0</value>
+    </variable>
+    <variable name="SVDDEL_ABS" type="xsd:double" length="1">
+     <value>-1.0</value>
+    </variable>
+    <variable name="SVDDELA_ABS" type="xsd:double" length="1">
+     <value>-1.0</value>
+    </variable>
+    <variable name="SVDDELP_ABS" type="xsd:double" length="1">
+     <value>-1.0</value>
+    </variable>
+    <variable name="SVDDELF_ABS" type="xsd:double" length="1">
+     <value>-1.0</value>
+    </variable>
+    <variable name="SVDDELS_ABS" type="xsd:double" length="1">
+     <value>-1.0</value>
+    </variable>
+    <variable name="GRDHYBR" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="STATEGRAD" type="xsd:double" length="1">
+     <value>1.0</value>
+    </variable>
+    <variable name="EMBEDENERGY" type="xsd:double" units="AU" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="IBODY" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="EMBE_CORR" type="xsd:double" units="AU" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="CHANGE_BASIS" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="RESTORE_BASIS" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="FIX_EMBED_GUESS" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="EMBED_SCF" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="NEOBAS" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="NEOOVE" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="PRINEO" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="PRINEODFT" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="NEONUCDEN" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="USEEPC" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="GRIDEPC" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="NEOSG" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="NEOLIBXC" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="NEOXCGRID" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="NEOUKS" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="HUZINAGA_T" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="HUZINAGA_F" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="HUZINAGA" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="HUZINAGA_CORRECT" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="SINDEX" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="AVDOM_OSV" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="AVDOM_PNO" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="AVDOM_PNOCC" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="AVDOM_TNO" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="AVDOM_TNOIT" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="AVDOM_PAO" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="AVDOM_LMO" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="EOMCCSD_CONV" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="TMADC2_FLAG" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="PROPADC2_FLAG" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="LEN_VirQ" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="GRDCC2LR_FLAG" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="GRDADC2_FLAG" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="RO_VGLOBAL" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="CMRCC_callName" type="xsd:string" length="1">
+     <value>EMPTY</value>
+    </variable>
+    <variable name="CMRCC_callCount" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="GECCO_CIROOT" type="xsd:double" length="1">
+     <value>1.0</value>
+    </variable>
+    <variable name="SYM_CATION" type="xsd:double" length="1">
+     <value>1.0</value>
+    </variable>
+    <variable name="MON_A" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="MON_B" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="MAXGEOM" type="xsd:double" length="1">
+     <value>100.0</value>
+    </variable>
+    <variable name="NCORE" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="NLARGECORE" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="ERHF" type="xsd:double" length="1">
+     <value>-56.2103969195992</value>
+    </variable>
+    <variable name="EUHF" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="ERKS" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="EUKS" type="xsd:double" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="RECOMPUTE_WF" type="xsd:boolean" length="1">
+     <value>false</value>
+    </variable>
+    <variable name="GX1" type="xsd:double" units="ANGSTROM" length="1">
+     <value>0.2744831090564</value>
+    </variable>
+    <variable name="GY1" type="xsd:double" units="ANGSTROM" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="GZ1" type="xsd:double" units="ANGSTROM" length="1">
+     <value>-0.619110976645273E-05</value>
+    </variable>
+    <variable name="GX2" type="xsd:double" units="ANGSTROM" length="1">
+     <value>-0.914733624097206E-01</value>
+    </variable>
+    <variable name="GY2" type="xsd:double" units="ANGSTROM" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="GZ2" type="xsd:double" units="ANGSTROM" length="1">
+     <value>0.931693078096341</value>
+    </variable>
+    <variable name="GX3" type="xsd:double" units="ANGSTROM" length="1">
+     <value>-0.915048733233396E-01</value>
+    </variable>
+    <variable name="GY3" type="xsd:double" units="ANGSTROM" length="1">
+     <value>0.806868091562643</value>
+    </variable>
+    <variable name="GZ3" type="xsd:double" units="ANGSTROM" length="1">
+     <value>-0.465843443493287</value>
+    </variable>
+    <variable name="GX4" type="xsd:double" units="ANGSTROM" length="1">
+     <value>-0.915048733233396E-01</value>
+    </variable>
+    <variable name="GY4" type="xsd:double" units="ANGSTROM" length="1">
+     <value>-0.806868091562643</value>
+    </variable>
+    <variable name="GZ4" type="xsd:double" units="ANGSTROM" length="1">
+     <value>-0.465843443493287</value>
+    </variable>
+    <variable name="NX1" type="xsd:double" units="BOHR" length="1">
+     <value>0.518697901952383</value>
+    </variable>
+    <variable name="NY1" type="xsd:double" units="BOHR" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="NZ1" type="xsd:double" units="BOHR" length="1">
+     <value>-0.116995018660915E-04</value>
+    </variable>
+    <variable name="HX2" type="xsd:double" units="BOHR" length="1">
+     <value>-0.17285960265301</value>
+    </variable>
+    <variable name="HY2" type="xsd:double" units="BOHR" length="1">
+     <value>0.0</value>
+    </variable>
+    <variable name="HZ2" type="xsd:double" units="BOHR" length="1">
+     <value>1.76064474981165</value>
+    </variable>
+    <variable name="HX3" type="xsd:double" units="BOHR" length="1">
+     <value>-0.172919149649686</value>
+    </variable>
+    <variable name="HY3" type="xsd:double" units="BOHR" length="1">
+     <value>1.52475971175287</value>
+    </variable>
+    <variable name="HZ3" type="xsd:double" units="BOHR" length="1">
+     <value>-0.880316525154894</value>
+    </variable>
+    <variable name="HX4" type="xsd:double" units="BOHR" length="1">
+     <value>-0.172919149649686</value>
+    </variable>
+    <variable name="HY4" type="xsd:double" units="BOHR" length="1">
+     <value>-1.52475971175287</value>
+    </variable>
+    <variable name="HZ4" type="xsd:double" units="BOHR" length="1">
+     <value>-0.880316525154894</value>
+    </variable>
+   </variables>
+  </molecule>
+  <input>
+   <p> memory,600,m</p>
+   <p>GTHRESH,OPTGRAD=1.D-7,TWOINT=1.D-14,PREFAC=1.D-16,ENERGY=1.D-8,</p>
+   <p>ORIENT,MASS</p>
+   <p>symmetry, nosym</p>
+   <p>orient,noorient</p>
+   <p>geometry={</p>
+   <p>   4</p>
+   <p> CCSD(T)-F12B/CC-PVTZ-F12  ENERGY=-56.55567083</p>
+   <p> N           0.0675259527        0.0000000000       -0.0000046698</p>
+   <p> H          -0.3127708234        0.0000000000        0.9371386129</p>
+   <p> H          -0.3127971594        0.8115977384       -0.4685368597</p>
+   <p> H          -0.3127971594       -0.8115977384       -0.4685368597</p>
+   <p>}</p>
+   <p>mass, iso</p>
+   <p> basis=6-311g(d,p)</p>
+   <p> {hf</p>
+   <p> start,atden}</p>
+   <p> optg</p>
+   <p> {frequencies, symm=auto, print=0,analytical}</p>
+   <p> put,molden,nh3.molden</p>
+  </input>
+  <diagnostics warnings="0"/>
+ </job>
+</molpro>
