@@ -1,7 +1,9 @@
+#pragma once
 // Generation of primitive internal coordinates (basically a port of the methods of
 // the original nomodeco_classes.py; no symmetry and no topology here)
 
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
@@ -15,16 +17,16 @@ namespace nomodeco {
     using Neighbors = std::vector<std::vector<int>>; // list of neighbours for each atom
 
 // ------ definition of elements
-std::string element_of(const std::string& symbol);
+std::string element_of(std::string_view symbol);
 
-// Pyykko covelent radius in Angstrom
+// Pyykko covalent radius in Angstrom
 // throws an std::invalid_argument if the element is not known
-double covalent_radius(const std::string& symbol);
+double covalent_radius(std::string_view symbol);
 
 // ------ connectivity
-// (n x x) symmetrix matrix, diagonal is 0; off diagonal matrix
+// (n x n) symmetric matrix, diagonal is 0; off diagonal matrix
 // is the degree of covalence: exp(-(r_ij / (R_i + R_j) - 1))
-Eigen::MatrixXd degree_of_covalence(const Coords& coords, const std::vectory<std::string>& symbols);
+Eigen::MatrixXd degree_of_covalence(const Coords& coords, const std::vector<std::string>& symbols);
 
 // all pairs i < j with degofc(i, j) > threshold ordered by (i, j)
 std::vector<Bond> covalent_bonds(const Eigen::MatrixXd& degofc, double threshold = 0.75);

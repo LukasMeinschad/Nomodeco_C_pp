@@ -87,6 +87,18 @@ install/strip/fast: preinstall/fast
 	/usr/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
 .PHONY : install/strip/fast
 
+# Special rule for the target install
+install: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Install the project..."
+	/usr/bin/cmake -P cmake_install.cmake
+.PHONY : install
+
+# Special rule for the target install
+install/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Install the project..."
+	/usr/bin/cmake -P cmake_install.cmake
+.PHONY : install/fast
+
 # Special rule for the target install/local
 install/local: preinstall
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
@@ -141,18 +153,6 @@ list_install_components:
 list_install_components/fast: list_install_components
 
 .PHONY : list_install_components/fast
-
-# Special rule for the target install
-install: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Install the project..."
-	/usr/bin/cmake -P cmake_install.cmake
-.PHONY : install
-
-# Special rule for the target install
-install/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Install the project..."
-	/usr/bin/cmake -P cmake_install.cmake
-.PHONY : install/fast
 
 # The main all target
 all: cmake_check_build_system
@@ -250,6 +250,19 @@ test_bmatrix_fd: cmake_check_build_system
 test_bmatrix_fd/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_fd.dir/build.make CMakeFiles/test_bmatrix_fd.dir/build
 .PHONY : test_bmatrix_fd/fast
+
+#=============================================================================
+# Target rules for targets named test_ic_generation
+
+# Build rule for target.
+test_ic_generation: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_ic_generation
+.PHONY : test_ic_generation
+
+# fast build rule for target.
+test_ic_generation/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_ic_generation.dir/build.make CMakeFiles/test_ic_generation.dir/build
+.PHONY : test_ic_generation/fast
 
 #=============================================================================
 # Target rules for targets named test_geometry
@@ -410,6 +423,33 @@ src/bmatrix_fd.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.s
 .PHONY : src/bmatrix_fd.cpp.s
 
+src/ic_generation.o: src/ic_generation.cpp.o
+
+.PHONY : src/ic_generation.o
+
+# target to build an object file
+src/ic_generation.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/ic_generation.cpp.o
+.PHONY : src/ic_generation.cpp.o
+
+src/ic_generation.i: src/ic_generation.cpp.i
+
+.PHONY : src/ic_generation.i
+
+# target to preprocess a source file
+src/ic_generation.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/ic_generation.cpp.i
+.PHONY : src/ic_generation.cpp.i
+
+src/ic_generation.s: src/ic_generation.cpp.s
+
+.PHONY : src/ic_generation.s
+
+# target to generate assembly for a file
+src/ic_generation.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/ic_generation.cpp.s
+.PHONY : src/ic_generation.cpp.s
+
 tests/cpp/test_bmatrix.o: tests/cpp/test_bmatrix.cpp.o
 
 .PHONY : tests/cpp/test_bmatrix.o
@@ -518,6 +558,33 @@ tests/cpp/test_geometry.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_geometry.dir/build.make CMakeFiles/test_geometry.dir/tests/cpp/test_geometry.cpp.s
 .PHONY : tests/cpp/test_geometry.cpp.s
 
+tests/cpp/test_ic_generation.o: tests/cpp/test_ic_generation.cpp.o
+
+.PHONY : tests/cpp/test_ic_generation.o
+
+# target to build an object file
+tests/cpp/test_ic_generation.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_ic_generation.dir/build.make CMakeFiles/test_ic_generation.dir/tests/cpp/test_ic_generation.cpp.o
+.PHONY : tests/cpp/test_ic_generation.cpp.o
+
+tests/cpp/test_ic_generation.i: tests/cpp/test_ic_generation.cpp.i
+
+.PHONY : tests/cpp/test_ic_generation.i
+
+# target to preprocess a source file
+tests/cpp/test_ic_generation.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_ic_generation.dir/build.make CMakeFiles/test_ic_generation.dir/tests/cpp/test_ic_generation.cpp.i
+.PHONY : tests/cpp/test_ic_generation.cpp.i
+
+tests/cpp/test_ic_generation.s: tests/cpp/test_ic_generation.cpp.s
+
+.PHONY : tests/cpp/test_ic_generation.s
+
+# target to generate assembly for a file
+tests/cpp/test_ic_generation.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_ic_generation.dir/build.make CMakeFiles/test_ic_generation.dir/tests/cpp/test_ic_generation.cpp.s
+.PHONY : tests/cpp/test_ic_generation.cpp.s
+
 tests/cpp/test_internal_coords.o: tests/cpp/test_internal_coords.cpp.o
 
 .PHONY : tests/cpp/test_internal_coords.o
@@ -568,6 +635,7 @@ help:
 	@echo "... test_bmatrix_fd"
 	@echo "... test_finite_difference"
 	@echo "... test_geometry"
+	@echo "... test_ic_generation"
 	@echo "... test_internal_coords"
 	@echo "... main.o"
 	@echo "... main.i"
@@ -578,6 +646,9 @@ help:
 	@echo "... src/bmatrix_fd.o"
 	@echo "... src/bmatrix_fd.i"
 	@echo "... src/bmatrix_fd.s"
+	@echo "... src/ic_generation.o"
+	@echo "... src/ic_generation.i"
+	@echo "... src/ic_generation.s"
 	@echo "... tests/cpp/test_bmatrix.o"
 	@echo "... tests/cpp/test_bmatrix.i"
 	@echo "... tests/cpp/test_bmatrix.s"
@@ -590,6 +661,9 @@ help:
 	@echo "... tests/cpp/test_geometry.o"
 	@echo "... tests/cpp/test_geometry.i"
 	@echo "... tests/cpp/test_geometry.s"
+	@echo "... tests/cpp/test_ic_generation.o"
+	@echo "... tests/cpp/test_ic_generation.i"
+	@echo "... tests/cpp/test_ic_generation.s"
 	@echo "... tests/cpp/test_internal_coords.o"
 	@echo "... tests/cpp/test_internal_coords.i"
 	@echo "... tests/cpp/test_internal_coords.s"

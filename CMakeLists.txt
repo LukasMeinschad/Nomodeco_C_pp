@@ -20,7 +20,7 @@ add_executable(nomodeco main.cpp)
 target_link_libraries(nomodeco PRIVATE nomodeco_headers)
 
 # TODO: once src/bmatrix.cpp compiles, add it as a library:
-add_library(nomodeco_core src/bmatrix.cpp src/bmatrix_fd.cpp)
+add_library(nomodeco_core src/bmatrix.cpp src/bmatrix_fd.cpp src/ic_generation.cpp)
 target_link_libraries(nomodeco_core PUBLIC nomodeco_headers)
 
 
@@ -44,9 +44,12 @@ add_executable(test_finite_difference tests/cpp/test_finite_difference.cpp)
 target_link_libraries(test_finite_difference PRIVATE nomodeco_core GTest::gtest_main)
 add_executable(test_bmatrix_fd tests/cpp/test_bmatrix_fd.cpp)
 target_link_libraries(test_bmatrix_fd PRIVATE nomodeco_core GTest::gtest_main)
+add_executable(test_ic_generation tests/cpp/test_ic_generation.cpp)
+target_link_libraries(test_ic_generation PRIVATE nomodeco_core GTest::gtest_main)
 include(GoogleTest)
 gtest_discover_tests(test_geometry)
 gtest_discover_tests(test_bmatrix)
 gtest_discover_tests(test_internal_coords)
 gtest_discover_tests(test_finite_difference)
 gtest_discover_tests(test_bmatrix_fd)
+gtest_discover_tests(test_ic_generation)

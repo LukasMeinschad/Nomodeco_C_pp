@@ -1,6 +1,7 @@
 file(REMOVE_RECURSE
   "CMakeFiles/nomodeco_core.dir/src/bmatrix.cpp.o"
   "CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.o"
+  "CMakeFiles/nomodeco_core.dir/src/ic_generation.cpp.o"
   "libnomodeco_core.a"
   "libnomodeco_core.pdb"
 )

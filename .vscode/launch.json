@@ -23,6 +23,7 @@
             "type": "pickString",
             "description": "Executable to debug",
             "options": [
+                "test_ic_generation",
                 "test_bmatrix_fd",
                 "test_bmatrix",
                 "test_internal_coords",

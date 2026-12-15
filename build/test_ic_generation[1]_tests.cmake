@@ -1,0 +1,7 @@
+add_test( Elements.StripsNumbering /media/storage_6/lme/nomodeco_c_pp/build/test_ic_generation [==[--gtest_filter=Elements.StripsNumbering]==] --gtest_also_run_disabled_tests)
+set_tests_properties( Elements.StripsNumbering PROPERTIES WORKING_DIRECTORY /media/storage_6/lme/nomodeco_c_pp/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test( Elements.PyykkoRadii /media/storage_6/lme/nomodeco_c_pp/build/test_ic_generation [==[--gtest_filter=Elements.PyykkoRadii]==] --gtest_also_run_disabled_tests)
+set_tests_properties( Elements.PyykkoRadii PROPERTIES WORKING_DIRECTORY /media/storage_6/lme/nomodeco_c_pp/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test( DegreeOfCovalence.IsOneAtTheSumOfTheRadii /media/storage_6/lme/nomodeco_c_pp/build/test_ic_generation [==[--gtest_filter=DegreeOfCovalence.IsOneAtTheSumOfTheRadii]==] --gtest_also_run_disabled_tests)
+set_tests_properties( DegreeOfCovalence.IsOneAtTheSumOfTheRadii PROPERTIES WORKING_DIRECTORY /media/storage_6/lme/nomodeco_c_pp/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set( test_ic_generation_TESTS Elements.StripsNumbering Elements.PyykkoRadii DegreeOfCovalence.IsOneAtTheSumOfTheRadii)
