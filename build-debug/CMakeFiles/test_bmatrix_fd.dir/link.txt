@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/test_bmatrix_fd.dir/tests/cpp/test_bmatrix_fd.cpp.o -o test_bmatrix_fd  libnomodeco_core.a lib/libgtest_main.a lib/libgtest.a -lpthread 

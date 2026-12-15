@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/test_internal_coords.dir/tests/cpp/test_internal_coords.cpp.o -o test_internal_coords  libnomodeco_core.a lib/libgtest_main.a lib/libgtest.a -lpthread 

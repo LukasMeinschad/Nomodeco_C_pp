@@ -21,6 +21,29 @@ status = (age >= 18) ? "Adult" : "Minor";
 + `#pragma once` is a preprocessor directive in C++ which ensures that a header file is included only once during a single compilation. This helps to prevent issues related to multiple inclusions of the same header file, such as redefinition errors.
 
 
++ `using` keyword inc ++ simplifies the access to namespace members, creates type aliases and makes base-class members available in derived classes.
+
+```cpp
+// this is used the following way
+// using namespace namespace_name;
+
+using namespace std; // allows you to use standard library names without the std:: prefix
+```
+
+```cpp
+using namespace std;
+
+// Create a type alias
+using LongInt = long long; // LongInt can now be used as an alias for long long
+
+int main() { 
+    LongInt cout = 1234567890123456789; // Using the alias LongInt
+    cout << "Value: " << cout << endl; // Using std::cout without the std:: prefix
+    return 0;
+}
+```
+
+
 
 # Some Notes about Special Python Code
 

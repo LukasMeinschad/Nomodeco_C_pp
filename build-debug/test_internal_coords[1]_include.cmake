@@ -1,0 +1,5 @@
+if(EXISTS "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_internal_coords[1]_tests.cmake")
+  include("/media/storage_6/lme/nomodeco_c_pp/build-debug/test_internal_coords[1]_tests.cmake")
+else()
+  add_test(test_internal_coords_NOT_BUILT test_internal_coords_NOT_BUILT)
+endif()
