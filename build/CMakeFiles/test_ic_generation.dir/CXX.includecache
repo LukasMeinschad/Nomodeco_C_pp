@@ -29,7 +29,11 @@ nomodeco/bmatrix.hpp
 /media/storage_6/lme/nomodeco_c_pp/tests/cpp/test_ic_generation.cpp
 gtest/gtest.h
 -
+array
+-
 cmath
+-
+set
 -
 stdexcept
 -

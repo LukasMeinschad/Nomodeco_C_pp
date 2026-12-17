@@ -46,6 +46,10 @@ AngleLists generate_angles(const Coords& X, const Neighbors& nb);
 // keep only if both angles a-b-c and b-c-d are > 15 deg
 Idx4 generate_dihedrals(const Coords& X, const Neighbors& nb);
 
+
+// (center, wag, c, d): 3 per neighbor triple of every atom
+Idx4 generate_out_of_plane(const Neighbors& nb);
+
 // build the IC set
 ICSet generate_ic_set(const Coords& X, const std::vector<Bond>& bonds);
 
