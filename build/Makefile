@@ -75,18 +75,6 @@ CMAKE_BINARY_DIR = /media/storage_6/lme/nomodeco_c_pp/build
 #=============================================================================
 # Targets provided globally by CMake.
 
-# Special rule for the target install/strip
-install/strip: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing the project stripped..."
-	/usr/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
-.PHONY : install/strip
-
-# Special rule for the target install/strip
-install/strip/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing the project stripped..."
-	/usr/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
-.PHONY : install/strip/fast
-
 # Special rule for the target install
 install: preinstall
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Install the project..."
@@ -99,6 +87,16 @@ install/fast: preinstall/fast
 	/usr/bin/cmake -P cmake_install.cmake
 .PHONY : install/fast
 
+# Special rule for the target list_install_components
+list_install_components:
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Available install components are: \"gmock\" \"gtest\""
+.PHONY : list_install_components
+
+# Special rule for the target list_install_components
+list_install_components/fast: list_install_components
+
+.PHONY : list_install_components/fast
+
 # Special rule for the target install/local
 install/local: preinstall
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
@@ -110,6 +108,18 @@ install/local/fast: preinstall/fast
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
 	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
 .PHONY : install/local/fast
+
+# Special rule for the target install/strip
+install/strip: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing the project stripped..."
+	/usr/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
+.PHONY : install/strip
+
+# Special rule for the target install/strip
+install/strip/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing the project stripped..."
+	/usr/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
+.PHONY : install/strip/fast
 
 # Special rule for the target test
 test:
@@ -143,16 +153,6 @@ rebuild_cache:
 rebuild_cache/fast: rebuild_cache
 
 .PHONY : rebuild_cache/fast
-
-# Special rule for the target list_install_components
-list_install_components:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Available install components are: \"gmock\" \"gtest\""
-.PHONY : list_install_components
-
-# Special rule for the target list_install_components
-list_install_components/fast: list_install_components
-
-.PHONY : list_install_components/fast
 
 # The main all target
 all: cmake_check_build_system
@@ -200,6 +200,19 @@ test_finite_difference/fast:
 .PHONY : test_finite_difference/fast
 
 #=============================================================================
+# Target rules for targets named nomodeco_core
+
+# Build rule for target.
+nomodeco_core: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nomodeco_core
+.PHONY : nomodeco_core
+
+# fast build rule for target.
+nomodeco_core/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/build
+.PHONY : nomodeco_core/fast
+
+#=============================================================================
 # Target rules for targets named test_bmatrix
 
 # Build rule for target.
@@ -224,6 +237,19 @@ test_internal_coords: cmake_check_build_system
 test_internal_coords/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_internal_coords.dir/build.make CMakeFiles/test_internal_coords.dir/build
 .PHONY : test_internal_coords/fast
+
+#=============================================================================
+# Target rules for targets named test_bmatrix_sparse
+
+# Build rule for target.
+test_bmatrix_sparse: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_bmatrix_sparse
+.PHONY : test_bmatrix_sparse
+
+# fast build rule for target.
+test_bmatrix_sparse/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_sparse.dir/build.make CMakeFiles/test_bmatrix_sparse.dir/build
+.PHONY : test_bmatrix_sparse/fast
 
 #=============================================================================
 # Target rules for targets named nomodeco
@@ -276,19 +302,6 @@ test_geometry: cmake_check_build_system
 test_geometry/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_geometry.dir/build.make CMakeFiles/test_geometry.dir/build
 .PHONY : test_geometry/fast
-
-#=============================================================================
-# Target rules for targets named nomodeco_core
-
-# Build rule for target.
-nomodeco_core: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nomodeco_core
-.PHONY : nomodeco_core
-
-# fast build rule for target.
-nomodeco_core/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/build
-.PHONY : nomodeco_core/fast
 
 #=============================================================================
 # Target rules for targets named gmock_main
@@ -423,6 +436,33 @@ src/bmatrix_fd.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/bmatrix_fd.cpp.s
 .PHONY : src/bmatrix_fd.cpp.s
 
+src/bmatrix_sparse.o: src/bmatrix_sparse.cpp.o
+
+.PHONY : src/bmatrix_sparse.o
+
+# target to build an object file
+src/bmatrix_sparse.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/bmatrix_sparse.cpp.o
+.PHONY : src/bmatrix_sparse.cpp.o
+
+src/bmatrix_sparse.i: src/bmatrix_sparse.cpp.i
+
+.PHONY : src/bmatrix_sparse.i
+
+# target to preprocess a source file
+src/bmatrix_sparse.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/bmatrix_sparse.cpp.i
+.PHONY : src/bmatrix_sparse.cpp.i
+
+src/bmatrix_sparse.s: src/bmatrix_sparse.cpp.s
+
+.PHONY : src/bmatrix_sparse.s
+
+# target to generate assembly for a file
+src/bmatrix_sparse.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/src/bmatrix_sparse.cpp.s
+.PHONY : src/bmatrix_sparse.cpp.s
+
 src/ic_generation.o: src/ic_generation.cpp.o
 
 .PHONY : src/ic_generation.o
@@ -503,6 +543,33 @@ tests/cpp/test_bmatrix_fd.s: tests/cpp/test_bmatrix_fd.cpp.s
 tests/cpp/test_bmatrix_fd.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_fd.dir/build.make CMakeFiles/test_bmatrix_fd.dir/tests/cpp/test_bmatrix_fd.cpp.s
 .PHONY : tests/cpp/test_bmatrix_fd.cpp.s
+
+tests/cpp/test_bmatrix_sparse.o: tests/cpp/test_bmatrix_sparse.cpp.o
+
+.PHONY : tests/cpp/test_bmatrix_sparse.o
+
+# target to build an object file
+tests/cpp/test_bmatrix_sparse.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_sparse.dir/build.make CMakeFiles/test_bmatrix_sparse.dir/tests/cpp/test_bmatrix_sparse.cpp.o
+.PHONY : tests/cpp/test_bmatrix_sparse.cpp.o
+
+tests/cpp/test_bmatrix_sparse.i: tests/cpp/test_bmatrix_sparse.cpp.i
+
+.PHONY : tests/cpp/test_bmatrix_sparse.i
+
+# target to preprocess a source file
+tests/cpp/test_bmatrix_sparse.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_sparse.dir/build.make CMakeFiles/test_bmatrix_sparse.dir/tests/cpp/test_bmatrix_sparse.cpp.i
+.PHONY : tests/cpp/test_bmatrix_sparse.cpp.i
+
+tests/cpp/test_bmatrix_sparse.s: tests/cpp/test_bmatrix_sparse.cpp.s
+
+.PHONY : tests/cpp/test_bmatrix_sparse.s
+
+# target to generate assembly for a file
+tests/cpp/test_bmatrix_sparse.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_sparse.dir/build.make CMakeFiles/test_bmatrix_sparse.dir/tests/cpp/test_bmatrix_sparse.cpp.s
+.PHONY : tests/cpp/test_bmatrix_sparse.cpp.s
 
 tests/cpp/test_finite_difference.o: tests/cpp/test_finite_difference.cpp.o
 
@@ -633,6 +700,7 @@ help:
 	@echo "... nomodeco_core"
 	@echo "... test_bmatrix"
 	@echo "... test_bmatrix_fd"
+	@echo "... test_bmatrix_sparse"
 	@echo "... test_finite_difference"
 	@echo "... test_geometry"
 	@echo "... test_ic_generation"
@@ -646,6 +714,9 @@ help:
 	@echo "... src/bmatrix_fd.o"
 	@echo "... src/bmatrix_fd.i"
 	@echo "... src/bmatrix_fd.s"
+	@echo "... src/bmatrix_sparse.o"
+	@echo "... src/bmatrix_sparse.i"
+	@echo "... src/bmatrix_sparse.s"
 	@echo "... src/ic_generation.o"
 	@echo "... src/ic_generation.i"
 	@echo "... src/ic_generation.s"
@@ -655,6 +726,9 @@ help:
 	@echo "... tests/cpp/test_bmatrix_fd.o"
 	@echo "... tests/cpp/test_bmatrix_fd.i"
 	@echo "... tests/cpp/test_bmatrix_fd.s"
+	@echo "... tests/cpp/test_bmatrix_sparse.o"
+	@echo "... tests/cpp/test_bmatrix_sparse.i"
+	@echo "... tests/cpp/test_bmatrix_sparse.s"
 	@echo "... tests/cpp/test_finite_difference.o"
 	@echo "... tests/cpp/test_finite_difference.i"
 	@echo "... tests/cpp/test_finite_difference.s"

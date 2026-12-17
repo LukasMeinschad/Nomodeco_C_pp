@@ -42,7 +42,52 @@ int main() {
     return 0;
 }
 ```
++ The `std::string_view` class is more light-weight than the `std::string` class
 
+Typicall problem of the string class:
+
+```cpp 
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    char str_1[]{"Hello !!, GeeksforGeeks"};
+
+    string str_2{ str_1 }; // Copying the string into str_2
+    string str_3{ str_2 }; // Copying the string into str_3
+
+    cout << str_1 << '\n';
+        <<  str_2 << '\n';
+        << str_3 << '\n';
+    return 0;
+}
+```
+
+This has overhead in the memory, both for `str_1` and `str_2` and `str_3` because each string is copied into a new memory location, by static memory allocation. This can be avoided by using `std::string_view`, this provides essentialy a view into the string without copying it, which can save memory and improve performance, especially when dealing with large strings or when passing strings to functions.
+
+```cpp
+#include <iostream>
+using namespace std;
+#include <string_view>
+
+// Driver code
+int main()
+{
+    // View the text "hello", which is
+    // stored in the binary
+    string_view str_1{ "Hello !!, GeeksforGeeks" };
+
+    // View of the same "hello"
+    string_view str_2{ str_1 };
+
+    // View of the same "hello"
+    string_view str_3{ str_2 };
+
+    std::cout << str_1 << '\n' << str_2 << '\n' << str_3 << '\n';
+    return 0;
+}
+```
 
 
 # Some Notes about Special Python Code
