@@ -92,6 +92,12 @@ int main()
 + `vector.emplace_back()` construct an element in-place at the end of a vector, avoiding unnecessary copies of moves. This means that the element is created directly in the memory allocated for the vector. This leads to improved performance
 
 
+A efficient way to pass command-line arguments into a `main()` function is via
+
+
+
+
+
 # Some Notes about Special Python Code
 
 Einstein Summation omits the $(\Sigma)$ symbol whenever an index appears twice in a single term. Core rules are:
