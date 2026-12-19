@@ -73,12 +73,15 @@ CMAKE_BINARY_DIR = /media/storage_6/lme/nomodeco_c_pp/build-debug
 
 # The main recursive "all" target.
 all: CMakeFiles/test_finite_difference.dir/all
+all: CMakeFiles/nomodeco_core.dir/all
+all: CMakeFiles/dump_generated_ic_sets.dir/all
+all: CMakeFiles/test_geometry.dir/all
 all: CMakeFiles/test_bmatrix.dir/all
 all: CMakeFiles/test_internal_coords.dir/all
+all: CMakeFiles/test_ic_generation.dir/all
+all: CMakeFiles/test_bmatrix_sparse.dir/all
 all: CMakeFiles/nomodeco.dir/all
 all: CMakeFiles/test_bmatrix_fd.dir/all
-all: CMakeFiles/test_geometry.dir/all
-all: CMakeFiles/nomodeco_core.dir/all
 all: _deps/googletest-build/all
 
 .PHONY : all
@@ -90,12 +93,15 @@ preinstall: _deps/googletest-build/preinstall
 
 # The main recursive "clean" target.
 clean: CMakeFiles/test_finite_difference.dir/clean
+clean: CMakeFiles/nomodeco_core.dir/clean
+clean: CMakeFiles/dump_generated_ic_sets.dir/clean
+clean: CMakeFiles/test_geometry.dir/clean
 clean: CMakeFiles/test_bmatrix.dir/clean
 clean: CMakeFiles/test_internal_coords.dir/clean
+clean: CMakeFiles/test_ic_generation.dir/clean
+clean: CMakeFiles/test_bmatrix_sparse.dir/clean
 clean: CMakeFiles/nomodeco.dir/clean
 clean: CMakeFiles/test_bmatrix_fd.dir/clean
-clean: CMakeFiles/test_geometry.dir/clean
-clean: CMakeFiles/nomodeco_core.dir/clean
 clean: _deps/googletest-build/clean
 
 .PHONY : clean
@@ -169,12 +175,12 @@ CMakeFiles/test_finite_difference.dir/all: _deps/googletest-build/googletest/CMa
 CMakeFiles/test_finite_difference.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_finite_difference.dir/build.make CMakeFiles/test_finite_difference.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_finite_difference.dir/build.make CMakeFiles/test_finite_difference.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=18,19 "Built target test_finite_difference"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=24,25 "Built target test_finite_difference"
 .PHONY : CMakeFiles/test_finite_difference.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/test_finite_difference.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 9
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 11
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_finite_difference.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 0
 .PHONY : CMakeFiles/test_finite_difference.dir/rule
@@ -190,6 +196,88 @@ CMakeFiles/test_finite_difference.dir/clean:
 .PHONY : CMakeFiles/test_finite_difference.dir/clean
 
 #=============================================================================
+# Target rules for target CMakeFiles/nomodeco_core.dir
+
+# All Build rule for target.
+CMakeFiles/nomodeco_core.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=13,14,15,16,17 "Built target nomodeco_core"
+.PHONY : CMakeFiles/nomodeco_core.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/nomodeco_core.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 5
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/nomodeco_core.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 0
+.PHONY : CMakeFiles/nomodeco_core.dir/rule
+
+# Convenience name for target.
+nomodeco_core: CMakeFiles/nomodeco_core.dir/rule
+
+.PHONY : nomodeco_core
+
+# clean rule for target.
+CMakeFiles/nomodeco_core.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/clean
+.PHONY : CMakeFiles/nomodeco_core.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/dump_generated_ic_sets.dir
+
+# All Build rule for target.
+CMakeFiles/dump_generated_ic_sets.dir/all: CMakeFiles/nomodeco_core.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/dump_generated_ic_sets.dir/build.make CMakeFiles/dump_generated_ic_sets.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/dump_generated_ic_sets.dir/build.make CMakeFiles/dump_generated_ic_sets.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=1,2 "Built target dump_generated_ic_sets"
+.PHONY : CMakeFiles/dump_generated_ic_sets.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/dump_generated_ic_sets.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 7
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/dump_generated_ic_sets.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 0
+.PHONY : CMakeFiles/dump_generated_ic_sets.dir/rule
+
+# Convenience name for target.
+dump_generated_ic_sets: CMakeFiles/dump_generated_ic_sets.dir/rule
+
+.PHONY : dump_generated_ic_sets
+
+# clean rule for target.
+CMakeFiles/dump_generated_ic_sets.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/dump_generated_ic_sets.dir/build.make CMakeFiles/dump_generated_ic_sets.dir/clean
+.PHONY : CMakeFiles/dump_generated_ic_sets.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/test_geometry.dir
+
+# All Build rule for target.
+CMakeFiles/test_geometry.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
+CMakeFiles/test_geometry.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_geometry.dir/build.make CMakeFiles/test_geometry.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_geometry.dir/build.make CMakeFiles/test_geometry.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=26,27 "Built target test_geometry"
+.PHONY : CMakeFiles/test_geometry.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/test_geometry.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 6
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_geometry.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 0
+.PHONY : CMakeFiles/test_geometry.dir/rule
+
+# Convenience name for target.
+test_geometry: CMakeFiles/test_geometry.dir/rule
+
+.PHONY : test_geometry
+
+# clean rule for target.
+CMakeFiles/test_geometry.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_geometry.dir/build.make CMakeFiles/test_geometry.dir/clean
+.PHONY : CMakeFiles/test_geometry.dir/clean
+
+#=============================================================================
 # Target rules for target CMakeFiles/test_bmatrix.dir
 
 # All Build rule for target.
@@ -198,12 +286,12 @@ CMakeFiles/test_bmatrix.dir/all: _deps/googletest-build/googletest/CMakeFiles/gt
 CMakeFiles/test_bmatrix.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix.dir/build.make CMakeFiles/test_bmatrix.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix.dir/build.make CMakeFiles/test_bmatrix.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=14,15 "Built target test_bmatrix"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=18,19 "Built target test_bmatrix"
 .PHONY : CMakeFiles/test_bmatrix.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/test_bmatrix.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 9
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 11
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_bmatrix.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 0
 .PHONY : CMakeFiles/test_bmatrix.dir/rule
@@ -227,12 +315,12 @@ CMakeFiles/test_internal_coords.dir/all: _deps/googletest-build/googletest/CMake
 CMakeFiles/test_internal_coords.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_internal_coords.dir/build.make CMakeFiles/test_internal_coords.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_internal_coords.dir/build.make CMakeFiles/test_internal_coords.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=22,23 "Built target test_internal_coords"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=30,31 "Built target test_internal_coords"
 .PHONY : CMakeFiles/test_internal_coords.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/test_internal_coords.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 9
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 11
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_internal_coords.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 0
 .PHONY : CMakeFiles/test_internal_coords.dir/rule
@@ -248,13 +336,71 @@ CMakeFiles/test_internal_coords.dir/clean:
 .PHONY : CMakeFiles/test_internal_coords.dir/clean
 
 #=============================================================================
+# Target rules for target CMakeFiles/test_ic_generation.dir
+
+# All Build rule for target.
+CMakeFiles/test_ic_generation.dir/all: CMakeFiles/nomodeco_core.dir/all
+CMakeFiles/test_ic_generation.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
+CMakeFiles/test_ic_generation.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_ic_generation.dir/build.make CMakeFiles/test_ic_generation.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_ic_generation.dir/build.make CMakeFiles/test_ic_generation.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=28,29 "Built target test_ic_generation"
+.PHONY : CMakeFiles/test_ic_generation.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/test_ic_generation.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 11
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_ic_generation.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 0
+.PHONY : CMakeFiles/test_ic_generation.dir/rule
+
+# Convenience name for target.
+test_ic_generation: CMakeFiles/test_ic_generation.dir/rule
+
+.PHONY : test_ic_generation
+
+# clean rule for target.
+CMakeFiles/test_ic_generation.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_ic_generation.dir/build.make CMakeFiles/test_ic_generation.dir/clean
+.PHONY : CMakeFiles/test_ic_generation.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/test_bmatrix_sparse.dir
+
+# All Build rule for target.
+CMakeFiles/test_bmatrix_sparse.dir/all: CMakeFiles/nomodeco_core.dir/all
+CMakeFiles/test_bmatrix_sparse.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
+CMakeFiles/test_bmatrix_sparse.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_sparse.dir/build.make CMakeFiles/test_bmatrix_sparse.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_sparse.dir/build.make CMakeFiles/test_bmatrix_sparse.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=22,23 "Built target test_bmatrix_sparse"
+.PHONY : CMakeFiles/test_bmatrix_sparse.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/test_bmatrix_sparse.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 11
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_bmatrix_sparse.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 0
+.PHONY : CMakeFiles/test_bmatrix_sparse.dir/rule
+
+# Convenience name for target.
+test_bmatrix_sparse: CMakeFiles/test_bmatrix_sparse.dir/rule
+
+.PHONY : test_bmatrix_sparse
+
+# clean rule for target.
+CMakeFiles/test_bmatrix_sparse.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_sparse.dir/build.make CMakeFiles/test_bmatrix_sparse.dir/clean
+.PHONY : CMakeFiles/test_bmatrix_sparse.dir/clean
+
+#=============================================================================
 # Target rules for target CMakeFiles/nomodeco.dir
 
 # All Build rule for target.
 CMakeFiles/nomodeco.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco.dir/build.make CMakeFiles/nomodeco.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco.dir/build.make CMakeFiles/nomodeco.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=9,10 "Built target nomodeco"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=11,12 "Built target nomodeco"
 .PHONY : CMakeFiles/nomodeco.dir/all
 
 # Build rule for subdir invocation for target.
@@ -283,12 +429,12 @@ CMakeFiles/test_bmatrix_fd.dir/all: _deps/googletest-build/googletest/CMakeFiles
 CMakeFiles/test_bmatrix_fd.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_fd.dir/build.make CMakeFiles/test_bmatrix_fd.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_bmatrix_fd.dir/build.make CMakeFiles/test_bmatrix_fd.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=16,17 "Built target test_bmatrix_fd"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=20,21 "Built target test_bmatrix_fd"
 .PHONY : CMakeFiles/test_bmatrix_fd.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/test_bmatrix_fd.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 9
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 11
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_bmatrix_fd.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 0
 .PHONY : CMakeFiles/test_bmatrix_fd.dir/rule
@@ -304,61 +450,6 @@ CMakeFiles/test_bmatrix_fd.dir/clean:
 .PHONY : CMakeFiles/test_bmatrix_fd.dir/clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/test_geometry.dir
-
-# All Build rule for target.
-CMakeFiles/test_geometry.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
-CMakeFiles/test_geometry.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_geometry.dir/build.make CMakeFiles/test_geometry.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_geometry.dir/build.make CMakeFiles/test_geometry.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=20,21 "Built target test_geometry"
-.PHONY : CMakeFiles/test_geometry.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/test_geometry.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 6
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_geometry.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 0
-.PHONY : CMakeFiles/test_geometry.dir/rule
-
-# Convenience name for target.
-test_geometry: CMakeFiles/test_geometry.dir/rule
-
-.PHONY : test_geometry
-
-# clean rule for target.
-CMakeFiles/test_geometry.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_geometry.dir/build.make CMakeFiles/test_geometry.dir/clean
-.PHONY : CMakeFiles/test_geometry.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/nomodeco_core.dir
-
-# All Build rule for target.
-CMakeFiles/nomodeco_core.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=11,12,13 "Built target nomodeco_core"
-.PHONY : CMakeFiles/nomodeco_core.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/nomodeco_core.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 3
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/nomodeco_core.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles 0
-.PHONY : CMakeFiles/nomodeco_core.dir/rule
-
-# Convenience name for target.
-nomodeco_core: CMakeFiles/nomodeco_core.dir/rule
-
-.PHONY : nomodeco_core
-
-# clean rule for target.
-CMakeFiles/nomodeco_core.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/nomodeco_core.dir/build.make CMakeFiles/nomodeco_core.dir/clean
-.PHONY : CMakeFiles/nomodeco_core.dir/clean
-
-#=============================================================================
 # Target rules for target _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir
 
 # All Build rule for target.
@@ -366,7 +457,7 @@ _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/all: _deps/googletes
 _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/depend
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=3,4 "Built target gmock_main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=5,6 "Built target gmock_main"
 .PHONY : _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/all
 
 # Build rule for subdir invocation for target.
@@ -393,7 +484,7 @@ _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/clean:
 _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/depend
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=1,2 "Built target gmock"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=3,4 "Built target gmock"
 .PHONY : _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/all
 
 # Build rule for subdir invocation for target.
@@ -420,7 +511,7 @@ _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/clean:
 _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/depend
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=7,8 "Built target gtest_main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=9,10 "Built target gtest_main"
 .PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
 
 # Build rule for subdir invocation for target.
@@ -447,7 +538,7 @@ _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/clean:
 _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all:
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/depend
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=5,6 "Built target gtest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/storage_6/lme/nomodeco_c_pp/build-debug/CMakeFiles --progress-num=7,8 "Built target gtest"
 .PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
 
 # Build rule for subdir invocation for target.

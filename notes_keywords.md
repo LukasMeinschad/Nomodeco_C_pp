@@ -159,3 +159,32 @@ The decorates `@njit` compiles a python function into machine code without Pytho
 + `cache=True` allows the compiled function to be stored (typically inside `__pycache__` folder) so that it can be reused in future runs without recompilation, which can save time if the function is called multiple times.
 
 + `inline=True`instruct numba to inline the function at the IR level, this can improve performance by eliminating function call overhead, especially for small functions that are called frequently.
+
+
+# JSON File format 
+
+Is plain-text file formatted in JavaScript Object Notation.
+Data is build from objects ({}-key value pairs) and arrays [] ordered lists which can be nested
+
+```json
+{
+  "firstName": "Hannah",
+  "isActive": true,
+  "age": 29,
+  "address": {
+    "city": "Innsbruck",
+    "country": "Austria"
+  },
+  "tags": ["developer", "hiking"],
+  "middleName": null
+}
+```
+
+Some supported types and strict rules:
+
++ String uses double quotes
++ Number with decimal notation only
++ Boolean with `true, false`
++ Null `null` representing an empty/absent value
++ Object like `{ "key": "value" }` again using double-quoted string
++ Array `[1,2,3]`with comma separated values

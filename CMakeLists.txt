@@ -23,6 +23,11 @@ target_link_libraries(nomodeco PRIVATE nomodeco_headers)
 add_library(nomodeco_core src/bmatrix.cpp src/bmatrix_fd.cpp src/bmatrix_sparse.cpp src/ic_generation.cpp)
 target_link_libraries(nomodeco_core PUBLIC nomodeco_headers)
 
+# ---------- Tools ----------
+# dump_generated_ic_sets <molecule.xyz> [-o <output.json>]: IC set of a molecule as JSON
+add_executable(dump_generated_ic_sets tools/dump_generated_ic_sets.cpp)
+target_link_libraries(dump_generated_ic_sets PRIVATE nomodeco_core)
+
 
 # ---------- Tests (GoogleTest) ----------
 include(FetchContent)
