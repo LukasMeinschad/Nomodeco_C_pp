@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20261219-0909-Experimental"
+	Name="(empty)"
+	Generator="ctest-3.18.4"
+	CompilerName=""
+	CompilerVersion=""
+	OSName="Linux"
+	Hostname="sv1-c724"
+	OSRelease="7.2.8"
+	OSVersion="#1 SMP PREEMPT_DYNAMIC Mon Sep 28 15:19:25 CEST 2026"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="79"
+	ProcessorCacheSize="56320"
+	NumberOfLogicalCPU="44"
+	NumberOfPhysicalCPU="22"
+	TotalVirtualMemory="32767"
+	TotalPhysicalMemory="128653"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="1200.04"
+	>
+	<Testing>
+		<StartDateTime>Dec 19 10:09 CET</StartDateTime>
+		<StartTestTime>1797671379</StartTestTime>
+		<TestList/>
+		<EndDateTime>Dec 19 10:09 CET</EndDateTime>
+		<EndTestTime>1797671379</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>
