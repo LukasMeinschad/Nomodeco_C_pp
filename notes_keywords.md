@@ -194,3 +194,69 @@ Some supported types and strict rules:
 + Null `null` representing an empty/absent value
 + Object like `{ "key": "value" }` again using double-quoted string
 + Array `[1,2,3]`with comma separated values
+
+
+## Python JSON Module
+
+If one has a JSON string, this can be parsed in using `json.load()`.
+An example of this is:
+
+```python
+import json
+
+# example JSON:
+x =  '{ "name":"John", "age":30, "city":"New York"}'
+
+# parse x:
+y = json.loads(x)
+
+# the result is a Python dictionary:
+print(y["age"])
+```
+
+With this given module Python can also be really easily converted into a JSON string
+using the `json.dumps()` command
+
+```python
+import json
+
+# a Python object
+x = {
+  "name": "John",
+  "age": 30,
+  "city": "New York"
+}
+
+# convert into JSON:
+y = json.dumps(x)
+
+# the result is a JSON string:
+print(y)
+``` 
+
+## Python functools
+
+Another decorator i use quite heavily in python is the  `functools.lru_cache` 
+which memoizes a function's return values using a **Least Recently Used** (LRU) eviction policy.
+
+Basically a repeat call with the same arugments returns the stored result instead of running the function again
+
+```python
+from functools import lru_cache
+
+@lru_cache(maxsize=128)
+def fib(n):
+    return n if n < 2 else fib(n - 1) + fib(n - 2)
+
+fib(100)            # instant; without the cache it would never finish
+fib.cache_info()    # CacheInfo(hits=98, misses=101, maxsize=128, currsize=101)
+```
+
++ In this example the arguments are combined in a hashable key
++ If the key is in the dictionary (a hit), the stored result is returned and the entry is marked as most recently used
++ If i isn't in the dictorny the function runs and the result is stored. If the cache is already full, the least recently used entry is dropped this stayes effectively $O(1)$
+
+
+
+
+
