@@ -105,8 +105,8 @@ def torsion_entries(
 
     d_b = -x_a / (r_ab * sin2_a)
     d_d = -x_c / (r_cd * sin2_c)
-    d_a = x_a / (r_ab * sin2_a) - cos_a / (r_ac * sin2_a) * x_a - cos_c / (r_ac * sin2_c) * x_c
-    d_c = x_c / (r_cd * sin2_c) - cos_c / (r_ac * sin2_c) * x_c - cos_a / (r_ac * sin2_a) * x_a
+    d_a = x_a / (r_ab * sin2_a) - cos_a / (r_ac * sin2_a) * x_a + cos_c / (r_ac * sin2_c) * x_c  # cross-plane term is + (Wilson)
+    d_c = x_c / (r_cd * sin2_c) - cos_c / (r_ac * sin2_c) * x_c + cos_a / (r_ac * sin2_a) * x_a  # cross-plane term is + (Wilson)
     return d_a, d_b, d_c, d_d
 
 
