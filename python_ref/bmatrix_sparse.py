@@ -1,7 +1,7 @@
 """ 
 Wilson B-Matrix -- sparse version (with NumPy + scipy.sparse CSR)
 
-Same values as bmatrix_numpy.b_matrix() but no dense (n_ic, 3*n_atoms) array is ever creted
+Same values as bmatrix_numpy.b_matrix() but no dense (n_ic, 3*n_atoms) array is ever created
 
     bond 2 atoms -> 6,   angle / linear angle 3 atoms -> 9,
     out-of-plane / dihedral 4 atoms -> 12 entries per row
@@ -19,7 +19,7 @@ def _rows(atoms, vectors):
 
     atoms : (n, k) int, atom of each of the k blocks of every row
     vectors : list of k (n, 3) arrays, the derivative vectors for those atoms
-    returns : data (3 * 3k), columns (n * 3k,)
+    returns : data (n * 3k,), columns (n * 3k,)
     """
     n, k = atoms.shape
     cols = 3 * atoms[:, :, None] + np.arange(3) # (n, k ,3) x, y, z column
@@ -27,7 +27,13 @@ def _rows(atoms, vectors):
     return vals.reshape(n * 3 * k), cols.reshape(n * 3 * k)
 
 def b_matrix_sparse(coords, bonds, angles, linear_angles, out_of_plane, dihedrals):
-    X = np.asarray(coords, dtype=float)
+    """
+    Wilson B-matrix as a scipy.sparse CSR matrix of shape (n_internal, 3 * n_atoms).
+
+    Same arguments and row order as bmatrix_numpy.b_matrix (bonds, angles,
+    linear angles, out-of-plane, dihedrals); only the x, y, z entries of the
+    atoms of each coordinate are stored, columns sorted within every row.
+    """
     X = np.asarray(coords, dtype=float)
     bonds, angles = _as_idx(bonds, 2), _as_idx(angles, 3)
     linear_angles = _as_idx(linear_angles, 3)
@@ -60,10 +66,10 @@ def b_matrix_sparse(coords, bonds, angles, linear_angles, out_of_plane, dihedral
         d_a, d_b, d_c = linear_angle_entries(X[t1], X[t0], X[t2], second)
         add(linear_angles, [d_b, d_a, d_c])
 
-    # Out-of-plane (t0, t1, t2, t3): A=t1, B=t0, C=t2, D=t3 (as in bmatrix.py)
+    # Out-of-plane (t0, t1, t2, t3): A=t0 (central), B=t1 (wagging), C=t2, D=t3
     if len(out_of_plane):
         t0, t1, t2, t3 = out_of_plane.T
-        d_a, d_b, d_c, d_d = out_of_plane_entries(X[t1], X[t0], X[t2], X[t3])
+        d_a, d_b, d_c, d_d = out_of_plane_entries(X[t0], X[t1], X[t2], X[t3])
         add(out_of_plane, [d_a, d_b, d_c, d_d])
 
     # Dihedrals (t0, t1, t2, t3): A=t1, B=t0, C=t2, D=t3 (as in bmatrix.py)

@@ -75,11 +75,12 @@ SparseBMatrix b_matrix_sparse(const Eigen::Ref<const Coords>& X, const ICSet& ic
         insert3(B, off_lin + k, t2, e.c);
     }
 
-    // Out-of-plane (t0, t1, t2, t3), t0 = central atom.  Python: A=t1, B=t0, C=t2, D=t3.
+    // Out-of-plane (t0, t1, t2, t3): A = t0 (central), B = t1 (wagging), C = t2, D = t3
+    // (same as the dense b_matrix in bmatrix.cpp)
     for (Eigen::Index k = 0; k < ics.out_of_plane.rows(); ++k) {
         const int t0 = ics.out_of_plane(k, 0), t1 = ics.out_of_plane(k, 1),
                   t2 = ics.out_of_plane(k, 2), t3 = ics.out_of_plane(k, 3);
-        const auto e = out_of_plane_entries(atom(X, t1), atom(X, t0), atom(X, t2), atom(X, t3));
+        const auto e = out_of_plane_entries(atom(X, t0), atom(X, t1), atom(X, t2), atom(X, t3));
         insert3(B, off_oop + k, t0, e.a);
         insert3(B, off_oop + k, t1, e.b);
         insert3(B, off_oop + k, t2, e.c);

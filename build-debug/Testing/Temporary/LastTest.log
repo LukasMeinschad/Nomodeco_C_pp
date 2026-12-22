@@ -1,0 +1,1110 @@
+Start testing: Dec 22 13:17 CET
+----------------------------------------------------------
+1/41 Testing: Unit.PointsFromPtoQ
+1/41 Test: Unit.PointsFromPtoQ
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_geometry" "--gtest_filter=Unit.PointsFromPtoQ" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"Unit.PointsFromPtoQ" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Unit.PointsFromPtoQ
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Unit
+[ RUN      ] Unit.PointsFromPtoQ
+[       OK ] Unit.PointsFromPtoQ (0 ms)
+[----------] 1 test from Unit (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Unit.PointsFromPtoQ" end time: Dec 22 13:17 CET
+"Unit.PointsFromPtoQ" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/41 Testing: Unit.HasLengthOne
+2/41 Test: Unit.HasLengthOne
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_geometry" "--gtest_filter=Unit.HasLengthOne" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"Unit.HasLengthOne" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Unit.HasLengthOne
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Unit
+[ RUN      ] Unit.HasLengthOne
+[       OK ] Unit.HasLengthOne (0 ms)
+[----------] 1 test from Unit (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Unit.HasLengthOne" end time: Dec 22 13:17 CET
+"Unit.HasLengthOne" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/41 Testing: CosAngle.RightAngle
+3/41 Test: CosAngle.RightAngle
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_geometry" "--gtest_filter=CosAngle.RightAngle" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"CosAngle.RightAngle" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CosAngle.RightAngle
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CosAngle
+[ RUN      ] CosAngle.RightAngle
+[       OK ] CosAngle.RightAngle (0 ms)
+[----------] 1 test from CosAngle (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CosAngle.RightAngle" end time: Dec 22 13:17 CET
+"CosAngle.RightAngle" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/41 Testing: CosAngle.KnownAngles
+4/41 Test: CosAngle.KnownAngles
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_geometry" "--gtest_filter=CosAngle.KnownAngles" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"CosAngle.KnownAngles" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CosAngle.KnownAngles
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CosAngle
+[ RUN      ] CosAngle.KnownAngles
+[       OK ] CosAngle.KnownAngles (0 ms)
+[----------] 1 test from CosAngle (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CosAngle.KnownAngles" end time: Dec 22 13:17 CET
+"CosAngle.KnownAngles" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/41 Testing: SinFromCos.MatchesStdSin
+5/41 Test: SinFromCos.MatchesStdSin
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_geometry" "--gtest_filter=SinFromCos.MatchesStdSin" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"SinFromCos.MatchesStdSin" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SinFromCos.MatchesStdSin
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SinFromCos
+[ RUN      ] SinFromCos.MatchesStdSin
+[       OK ] SinFromCos.MatchesStdSin (0 ms)
+[----------] 1 test from SinFromCos (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SinFromCos.MatchesStdSin" end time: Dec 22 13:17 CET
+"SinFromCos.MatchesStdSin" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/41 Testing: Atom.ReturnsRowOfCoordinateMatrix
+6/41 Test: Atom.ReturnsRowOfCoordinateMatrix
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_geometry" "--gtest_filter=Atom.ReturnsRowOfCoordinateMatrix" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"Atom.ReturnsRowOfCoordinateMatrix" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Atom.ReturnsRowOfCoordinateMatrix
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Atom
+[ RUN      ] Atom.ReturnsRowOfCoordinateMatrix
+[       OK ] Atom.ReturnsRowOfCoordinateMatrix (0 ms)
+[----------] 1 test from Atom (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Atom.ReturnsRowOfCoordinateMatrix" end time: Dec 22 13:17 CET
+"Atom.ReturnsRowOfCoordinateMatrix" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/41 Testing: Put.WritesIntoCorrectColumns
+7/41 Test: Put.WritesIntoCorrectColumns
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_geometry" "--gtest_filter=Put.WritesIntoCorrectColumns" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"Put.WritesIntoCorrectColumns" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Put.WritesIntoCorrectColumns
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Put
+[ RUN      ] Put.WritesIntoCorrectColumns
+[       OK ] Put.WritesIntoCorrectColumns (0 ms)
+[----------] 1 test from Put (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Put.WritesIntoCorrectColumns" end time: Dec 22 13:17 CET
+"Put.WritesIntoCorrectColumns" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/41 Testing: Put.OverwritesInsteadOfAdding
+8/41 Test: Put.OverwritesInsteadOfAdding
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_geometry" "--gtest_filter=Put.OverwritesInsteadOfAdding" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"Put.OverwritesInsteadOfAdding" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Put.OverwritesInsteadOfAdding
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Put
+[ RUN      ] Put.OverwritesInsteadOfAdding
+[       OK ] Put.OverwritesInsteadOfAdding (0 ms)
+[----------] 1 test from Put (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Put.OverwritesInsteadOfAdding" end time: Dec 22 13:17 CET
+"Put.OverwritesInsteadOfAdding" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/41 Testing: AngleEntries.RightAngleKnownValues
+9/41 Test: AngleEntries.RightAngleKnownValues
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix" "--gtest_filter=AngleEntries.RightAngleKnownValues" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"AngleEntries.RightAngleKnownValues" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AngleEntries.RightAngleKnownValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AngleEntries
+[ RUN      ] AngleEntries.RightAngleKnownValues
+[       OK ] AngleEntries.RightAngleKnownValues (0 ms)
+[----------] 1 test from AngleEntries (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AngleEntries.RightAngleKnownValues" end time: Dec 22 13:17 CET
+"AngleEntries.RightAngleKnownValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/41 Testing: AngleEntries.ScalesWithOneOverBondLength
+10/41 Test: AngleEntries.ScalesWithOneOverBondLength
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix" "--gtest_filter=AngleEntries.ScalesWithOneOverBondLength" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"AngleEntries.ScalesWithOneOverBondLength" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AngleEntries.ScalesWithOneOverBondLength
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AngleEntries
+[ RUN      ] AngleEntries.ScalesWithOneOverBondLength
+[       OK ] AngleEntries.ScalesWithOneOverBondLength (0 ms)
+[----------] 1 test from AngleEntries (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AngleEntries.ScalesWithOneOverBondLength" end time: Dec 22 13:17 CET
+"AngleEntries.ScalesWithOneOverBondLength" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/41 Testing: AngleEntries.SumIsZero
+11/41 Test: AngleEntries.SumIsZero
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix" "--gtest_filter=AngleEntries.SumIsZero" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"AngleEntries.SumIsZero" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AngleEntries.SumIsZero
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AngleEntries
+[ RUN      ] AngleEntries.SumIsZero
+[       OK ] AngleEntries.SumIsZero (0 ms)
+[----------] 1 test from AngleEntries (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AngleEntries.SumIsZero" end time: Dec 22 13:17 CET
+"AngleEntries.SumIsZero" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/41 Testing: AngleEntries.MatchesFiniteDifferences
+12/41 Test: AngleEntries.MatchesFiniteDifferences
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix" "--gtest_filter=AngleEntries.MatchesFiniteDifferences" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"AngleEntries.MatchesFiniteDifferences" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AngleEntries.MatchesFiniteDifferences
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AngleEntries
+[ RUN      ] AngleEntries.MatchesFiniteDifferences
+[       OK ] AngleEntries.MatchesFiniteDifferences (0 ms)
+[----------] 1 test from AngleEntries (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AngleEntries.MatchesFiniteDifferences" end time: Dec 22 13:17 CET
+"AngleEntries.MatchesFiniteDifferences" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/41 Testing: LinearAngleEntries.KnownValuesFirstPlane
+13/41 Test: LinearAngleEntries.KnownValuesFirstPlane
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix" "--gtest_filter=LinearAngleEntries.KnownValuesFirstPlane" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"LinearAngleEntries.KnownValuesFirstPlane" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LinearAngleEntries.KnownValuesFirstPlane
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LinearAngleEntries
+[ RUN      ] LinearAngleEntries.KnownValuesFirstPlane
+[       OK ] LinearAngleEntries.KnownValuesFirstPlane (0 ms)
+[----------] 1 test from LinearAngleEntries (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LinearAngleEntries.KnownValuesFirstPlane" end time: Dec 22 13:17 CET
+"LinearAngleEntries.KnownValuesFirstPlane" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/41 Testing: LinearAngleEntries.KnownValuesSecondPlane
+14/41 Test: LinearAngleEntries.KnownValuesSecondPlane
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix" "--gtest_filter=LinearAngleEntries.KnownValuesSecondPlane" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"LinearAngleEntries.KnownValuesSecondPlane" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LinearAngleEntries.KnownValuesSecondPlane
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LinearAngleEntries
+[ RUN      ] LinearAngleEntries.KnownValuesSecondPlane
+[       OK ] LinearAngleEntries.KnownValuesSecondPlane (0 ms)
+[----------] 1 test from LinearAngleEntries (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LinearAngleEntries.KnownValuesSecondPlane" end time: Dec 22 13:17 CET
+"LinearAngleEntries.KnownValuesSecondPlane" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/41 Testing: LinearAngleEntries.SumIsZero
+15/41 Test: LinearAngleEntries.SumIsZero
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix" "--gtest_filter=LinearAngleEntries.SumIsZero" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"LinearAngleEntries.SumIsZero" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LinearAngleEntries.SumIsZero
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LinearAngleEntries
+[ RUN      ] LinearAngleEntries.SumIsZero
+[       OK ] LinearAngleEntries.SumIsZero (0 ms)
+[----------] 1 test from LinearAngleEntries (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LinearAngleEntries.SumIsZero" end time: Dec 22 13:17 CET
+"LinearAngleEntries.SumIsZero" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/41 Testing: LinearAngleEntries.MatchesFiniteDifferences
+16/41 Test: LinearAngleEntries.MatchesFiniteDifferences
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix" "--gtest_filter=LinearAngleEntries.MatchesFiniteDifferences" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"LinearAngleEntries.MatchesFiniteDifferences" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LinearAngleEntries.MatchesFiniteDifferences
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LinearAngleEntries
+[ RUN      ] LinearAngleEntries.MatchesFiniteDifferences
+[       OK ] LinearAngleEntries.MatchesFiniteDifferences (0 ms)
+[----------] 1 test from LinearAngleEntries (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LinearAngleEntries.MatchesFiniteDifferences" end time: Dec 22 13:17 CET
+"LinearAngleEntries.MatchesFiniteDifferences" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/41 Testing: TorsionEntries.KnownValuesOuterAtoms
+17/41 Test: TorsionEntries.KnownValuesOuterAtoms
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix" "--gtest_filter=TorsionEntries.KnownValuesOuterAtoms" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"TorsionEntries.KnownValuesOuterAtoms" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TorsionEntries.KnownValuesOuterAtoms
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TorsionEntries
+[ RUN      ] TorsionEntries.KnownValuesOuterAtoms
+[       OK ] TorsionEntries.KnownValuesOuterAtoms (0 ms)
+[----------] 1 test from TorsionEntries (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TorsionEntries.KnownValuesOuterAtoms" end time: Dec 22 13:17 CET
+"TorsionEntries.KnownValuesOuterAtoms" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/41 Testing: TorsionEntries.OuterAtomsPerpendicularToTheirPlane
+18/41 Test: TorsionEntries.OuterAtomsPerpendicularToTheirPlane
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix" "--gtest_filter=TorsionEntries.OuterAtomsPerpendicularToTheirPlane" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"TorsionEntries.OuterAtomsPerpendicularToTheirPlane" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TorsionEntries.OuterAtomsPerpendicularToTheirPlane
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TorsionEntries
+[ RUN      ] TorsionEntries.OuterAtomsPerpendicularToTheirPlane
+[       OK ] TorsionEntries.OuterAtomsPerpendicularToTheirPlane (0 ms)
+[----------] 1 test from TorsionEntries (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TorsionEntries.OuterAtomsPerpendicularToTheirPlane" end time: Dec 22 13:17 CET
+"TorsionEntries.OuterAtomsPerpendicularToTheirPlane" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/41 Testing: TorsionEntries.OuterAtomsMatchFiniteDifferences
+19/41 Test: TorsionEntries.OuterAtomsMatchFiniteDifferences
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix" "--gtest_filter=TorsionEntries.OuterAtomsMatchFiniteDifferences" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"TorsionEntries.OuterAtomsMatchFiniteDifferences" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TorsionEntries.OuterAtomsMatchFiniteDifferences
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TorsionEntries
+[ RUN      ] TorsionEntries.OuterAtomsMatchFiniteDifferences
+[       OK ] TorsionEntries.OuterAtomsMatchFiniteDifferences (0 ms)
+[----------] 1 test from TorsionEntries (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TorsionEntries.OuterAtomsMatchFiniteDifferences" end time: Dec 22 13:17 CET
+"TorsionEntries.OuterAtomsMatchFiniteDifferences" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/41 Testing: BondLength.Basic
+20/41 Test: BondLength.Basic
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_internal_coords" "--gtest_filter=BondLength.Basic" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"BondLength.Basic" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BondLength.Basic
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BondLength
+[ RUN      ] BondLength.Basic
+[       OK ] BondLength.Basic (0 ms)
+[----------] 1 test from BondLength (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BondLength.Basic" end time: Dec 22 13:17 CET
+"BondLength.Basic" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/41 Testing: BondLength.Symmetric
+21/41 Test: BondLength.Symmetric
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_internal_coords" "--gtest_filter=BondLength.Symmetric" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"BondLength.Symmetric" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BondLength.Symmetric
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BondLength
+[ RUN      ] BondLength.Symmetric
+[       OK ] BondLength.Symmetric (0 ms)
+[----------] 1 test from BondLength (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BondLength.Symmetric" end time: Dec 22 13:17 CET
+"BondLength.Symmetric" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/41 Testing: BondAngle.KnownAngles
+22/41 Test: BondAngle.KnownAngles
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_internal_coords" "--gtest_filter=BondAngle.KnownAngles" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"BondAngle.KnownAngles" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BondAngle.KnownAngles
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BondAngle
+[ RUN      ] BondAngle.KnownAngles
+[       OK ] BondAngle.KnownAngles (0 ms)
+[----------] 1 test from BondAngle (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BondAngle.KnownAngles" end time: Dec 22 13:17 CET
+"BondAngle.KnownAngles" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/41 Testing: Dihedral.KnownAnglesIncludingSign
+23/41 Test: Dihedral.KnownAnglesIncludingSign
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_internal_coords" "--gtest_filter=Dihedral.KnownAnglesIncludingSign" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"Dihedral.KnownAnglesIncludingSign" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Dihedral.KnownAnglesIncludingSign
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Dihedral
+[ RUN      ] Dihedral.KnownAnglesIncludingSign
+[       OK ] Dihedral.KnownAnglesIncludingSign (0 ms)
+[----------] 1 test from Dihedral (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Dihedral.KnownAnglesIncludingSign" end time: Dec 22 13:17 CET
+"Dihedral.KnownAnglesIncludingSign" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/41 Testing: FiniteDifference.DerivativeOfSine
+24/41 Test: FiniteDifference.DerivativeOfSine
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_finite_difference" "--gtest_filter=FiniteDifference.DerivativeOfSine" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"FiniteDifference.DerivativeOfSine" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FiniteDifference.DerivativeOfSine
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FiniteDifference
+[ RUN      ] FiniteDifference.DerivativeOfSine
+[       OK ] FiniteDifference.DerivativeOfSine (0 ms)
+[----------] 1 test from FiniteDifference (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FiniteDifference.DerivativeOfSine" end time: Dec 22 13:17 CET
+"FiniteDifference.DerivativeOfSine" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/41 Testing: FiniteDifference.ExactForPolynomials
+25/41 Test: FiniteDifference.ExactForPolynomials
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_finite_difference" "--gtest_filter=FiniteDifference.ExactForPolynomials" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"FiniteDifference.ExactForPolynomials" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FiniteDifference.ExactForPolynomials
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FiniteDifference
+[ RUN      ] FiniteDifference.ExactForPolynomials
+[       OK ] FiniteDifference.ExactForPolynomials (0 ms)
+[----------] 1 test from FiniteDifference (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FiniteDifference.ExactForPolynomials" end time: Dec 22 13:17 CET
+"FiniteDifference.ExactForPolynomials" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/41 Testing: FiniteDifference.ConvergenceOrder
+26/41 Test: FiniteDifference.ConvergenceOrder
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_finite_difference" "--gtest_filter=FiniteDifference.ConvergenceOrder" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"FiniteDifference.ConvergenceOrder" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FiniteDifference.ConvergenceOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FiniteDifference
+[ RUN      ] FiniteDifference.ConvergenceOrder
+[       OK ] FiniteDifference.ConvergenceOrder (0 ms)
+[----------] 1 test from FiniteDifference (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FiniteDifference.ConvergenceOrder" end time: Dec 22 13:17 CET
+"FiniteDifference.ConvergenceOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/41 Testing: WaterFD.GeometryValues
+27/41 Test: WaterFD.GeometryValues
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix_fd" "--gtest_filter=WaterFD.GeometryValues" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"WaterFD.GeometryValues" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = WaterFD.GeometryValues
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WaterFD
+[ RUN      ] WaterFD.GeometryValues
+[       OK ] WaterFD.GeometryValues (0 ms)
+[----------] 1 test from WaterFD (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"WaterFD.GeometryValues" end time: Dec 22 13:17 CET
+"WaterFD.GeometryValues" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/41 Testing: WaterFD.MatchesAnalyticBMatrix
+28/41 Test: WaterFD.MatchesAnalyticBMatrix
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix_fd" "--gtest_filter=WaterFD.MatchesAnalyticBMatrix" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"WaterFD.MatchesAnalyticBMatrix" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = WaterFD.MatchesAnalyticBMatrix
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WaterFD
+[ RUN      ] WaterFD.MatchesAnalyticBMatrix
+[       OK ] WaterFD.MatchesAnalyticBMatrix (0 ms)
+[----------] 1 test from WaterFD (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"WaterFD.MatchesAnalyticBMatrix" end time: Dec 22 13:17 CET
+"WaterFD.MatchesAnalyticBMatrix" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/41 Testing: WaterFD.BondRowIsUnit
+29/41 Test: WaterFD.BondRowIsUnit
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix_fd" "--gtest_filter=WaterFD.BondRowIsUnit" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"WaterFD.BondRowIsUnit" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = WaterFD.BondRowIsUnit
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WaterFD
+[ RUN      ] WaterFD.BondRowIsUnit
+[       OK ] WaterFD.BondRowIsUnit (0 ms)
+[----------] 1 test from WaterFD (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"WaterFD.BondRowIsUnit" end time: Dec 22 13:17 CET
+"WaterFD.BondRowIsUnit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/41 Testing: Elements.StripsNumbering
+30/41 Test: Elements.StripsNumbering
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_ic_generation" "--gtest_filter=Elements.StripsNumbering" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"Elements.StripsNumbering" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Elements.StripsNumbering
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Elements
+[ RUN      ] Elements.StripsNumbering
+[       OK ] Elements.StripsNumbering (0 ms)
+[----------] 1 test from Elements (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Elements.StripsNumbering" end time: Dec 22 13:17 CET
+"Elements.StripsNumbering" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/41 Testing: Elements.PyykkoRadii
+31/41 Test: Elements.PyykkoRadii
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_ic_generation" "--gtest_filter=Elements.PyykkoRadii" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"Elements.PyykkoRadii" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Elements.PyykkoRadii
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Elements
+[ RUN      ] Elements.PyykkoRadii
+[       OK ] Elements.PyykkoRadii (0 ms)
+[----------] 1 test from Elements (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Elements.PyykkoRadii" end time: Dec 22 13:17 CET
+"Elements.PyykkoRadii" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/41 Testing: DegreeOfCovalence.IsOneAtTheSumOfTheRadii
+32/41 Test: DegreeOfCovalence.IsOneAtTheSumOfTheRadii
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_ic_generation" "--gtest_filter=DegreeOfCovalence.IsOneAtTheSumOfTheRadii" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"DegreeOfCovalence.IsOneAtTheSumOfTheRadii" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DegreeOfCovalence.IsOneAtTheSumOfTheRadii
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DegreeOfCovalence
+[ RUN      ] DegreeOfCovalence.IsOneAtTheSumOfTheRadii
+[       OK ] DegreeOfCovalence.IsOneAtTheSumOfTheRadii (0 ms)
+[----------] 1 test from DegreeOfCovalence (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DegreeOfCovalence.IsOneAtTheSumOfTheRadii" end time: Dec 22 13:17 CET
+"DegreeOfCovalence.IsOneAtTheSumOfTheRadii" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/41 Testing: CovalentBonds.Water
+33/41 Test: CovalentBonds.Water
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_ic_generation" "--gtest_filter=CovalentBonds.Water" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"CovalentBonds.Water" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CovalentBonds.Water
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CovalentBonds
+[ RUN      ] CovalentBonds.Water
+[       OK ] CovalentBonds.Water (0 ms)
+[----------] 1 test from CovalentBonds (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CovalentBonds.Water" end time: Dec 22 13:17 CET
+"CovalentBonds.Water" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/41 Testing: CovalentBonds.H2O2
+34/41 Test: CovalentBonds.H2O2
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_ic_generation" "--gtest_filter=CovalentBonds.H2O2" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"CovalentBonds.H2O2" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CovalentBonds.H2O2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CovalentBonds
+[ RUN      ] CovalentBonds.H2O2
+[       OK ] CovalentBonds.H2O2 (0 ms)
+[----------] 1 test from CovalentBonds (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CovalentBonds.H2O2" end time: Dec 22 13:17 CET
+"CovalentBonds.H2O2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/41 Testing: CovalentBonds.IsolatedAtomsGiveNoBonds
+35/41 Test: CovalentBonds.IsolatedAtomsGiveNoBonds
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_ic_generation" "--gtest_filter=CovalentBonds.IsolatedAtomsGiveNoBonds" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"CovalentBonds.IsolatedAtomsGiveNoBonds" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = CovalentBonds.IsolatedAtomsGiveNoBonds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CovalentBonds
+[ RUN      ] CovalentBonds.IsolatedAtomsGiveNoBonds
+[       OK ] CovalentBonds.IsolatedAtomsGiveNoBonds (0 ms)
+[----------] 1 test from CovalentBonds (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CovalentBonds.IsolatedAtomsGiveNoBonds" end time: Dec 22 13:17 CET
+"CovalentBonds.IsolatedAtomsGiveNoBonds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/41 Testing: SparseBMatrix.ShapeMatchesDense
+36/41 Test: SparseBMatrix.ShapeMatchesDense
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix_sparse" "--gtest_filter=SparseBMatrix.ShapeMatchesDense" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"SparseBMatrix.ShapeMatchesDense" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SparseBMatrix.ShapeMatchesDense
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SparseBMatrix
+[ RUN      ] SparseBMatrix.ShapeMatchesDense
+[       OK ] SparseBMatrix.ShapeMatchesDense (0 ms)
+[----------] 1 test from SparseBMatrix (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SparseBMatrix.ShapeMatchesDense" end time: Dec 22 13:17 CET
+"SparseBMatrix.ShapeMatchesDense" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/41 Testing: SparseBMatrix.IsCompressed
+37/41 Test: SparseBMatrix.IsCompressed
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix_sparse" "--gtest_filter=SparseBMatrix.IsCompressed" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"SparseBMatrix.IsCompressed" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SparseBMatrix.IsCompressed
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SparseBMatrix
+[ RUN      ] SparseBMatrix.IsCompressed
+[       OK ] SparseBMatrix.IsCompressed (0 ms)
+[----------] 1 test from SparseBMatrix (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SparseBMatrix.IsCompressed" end time: Dec 22 13:17 CET
+"SparseBMatrix.IsCompressed" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/41 Testing: SparseBMatrix.WaterMatchesDense
+38/41 Test: SparseBMatrix.WaterMatchesDense
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix_sparse" "--gtest_filter=SparseBMatrix.WaterMatchesDense" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"SparseBMatrix.WaterMatchesDense" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SparseBMatrix.WaterMatchesDense
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SparseBMatrix
+[ RUN      ] SparseBMatrix.WaterMatchesDense
+[       OK ] SparseBMatrix.WaterMatchesDense (0 ms)
+[----------] 1 test from SparseBMatrix (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SparseBMatrix.WaterMatchesDense" end time: Dec 22 13:17 CET
+"SparseBMatrix.WaterMatchesDense" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/41 Testing: SparseBMatrix.GenericMatchesDense
+39/41 Test: SparseBMatrix.GenericMatchesDense
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix_sparse" "--gtest_filter=SparseBMatrix.GenericMatchesDense" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"SparseBMatrix.GenericMatchesDense" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SparseBMatrix.GenericMatchesDense
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SparseBMatrix
+[ RUN      ] SparseBMatrix.GenericMatchesDense
+[       OK ] SparseBMatrix.GenericMatchesDense (0 ms)
+[----------] 1 test from SparseBMatrix (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SparseBMatrix.GenericMatchesDense" end time: Dec 22 13:17 CET
+"SparseBMatrix.GenericMatchesDense" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/41 Testing: SparseBMatrix.NonZerosPerRowType
+40/41 Test: SparseBMatrix.NonZerosPerRowType
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix_sparse" "--gtest_filter=SparseBMatrix.NonZerosPerRowType" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"SparseBMatrix.NonZerosPerRowType" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SparseBMatrix.NonZerosPerRowType
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SparseBMatrix
+[ RUN      ] SparseBMatrix.NonZerosPerRowType
+[       OK ] SparseBMatrix.NonZerosPerRowType (0 ms)
+[----------] 1 test from SparseBMatrix (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SparseBMatrix.NonZerosPerRowType" end time: Dec 22 13:17 CET
+"SparseBMatrix.NonZerosPerRowType" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/41 Testing: SparseBMatrix.TranslationInvariance
+41/41 Test: SparseBMatrix.TranslationInvariance
+Command: "/media/storage_6/lme/nomodeco_c_pp/build-debug/test_bmatrix_sparse" "--gtest_filter=SparseBMatrix.TranslationInvariance" "--gtest_also_run_disabled_tests"
+Directory: /media/storage_6/lme/nomodeco_c_pp/build-debug
+"SparseBMatrix.TranslationInvariance" start time: Dec 22 13:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /media/storage_6/lme/nomodeco_c_pp/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SparseBMatrix.TranslationInvariance
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SparseBMatrix
+[ RUN      ] SparseBMatrix.TranslationInvariance
+[       OK ] SparseBMatrix.TranslationInvariance (0 ms)
+[----------] 1 test from SparseBMatrix (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SparseBMatrix.TranslationInvariance" end time: Dec 22 13:17 CET
+"SparseBMatrix.TranslationInvariance" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 22 13:17 CET

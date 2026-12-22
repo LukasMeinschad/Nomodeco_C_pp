@@ -97,6 +97,18 @@ TEST(SparseBMatrix, WaterMatchesDense) {
     EXPECT_LT((BMatrix(S.toDense()) - D).cwiseAbs().maxCoeff(), TOL);
 }
 
+TEST(SparseBMatrix, GenericMatchesDense) {
+    // One coordinate of every type on a geometry without symmetry: every row
+    // (bond, angle, both linear planes, out-of-plane, dihedral) must equal the dense one
+    const SparseBMatrix S = b_matrix_sparse(generic4(), generic4_ics());
+    const BMatrix D = b_matrix(generic4(), generic4_ics());
+    ASSERT_EQ(S.rows(), D.rows());
+    ASSERT_EQ(S.cols(), D.cols());
+    const BMatrix diff = BMatrix(S.toDense()) - D;
+    for (Eigen::Index r = 0; r < D.rows(); ++r)
+        EXPECT_LT(diff.row(r).cwiseAbs().maxCoeff(), TOL) << "row " << r;
+}
+
 TEST(SparseBMatrix, NonZerosPerRowType) {
     const SparseBMatrix B = b_matrix_sparse(generic4(), generic4_ics());
     ASSERT_TRUE(B.isCompressed());
